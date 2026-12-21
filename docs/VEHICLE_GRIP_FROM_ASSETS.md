@@ -183,6 +183,56 @@ The per-car differentiation comes from the handling traction curves and the
 game-computed performance/rating maps. The tyre table is the next place to
 look for surface-dependent grip once the compound assignment is resolved.
 
+### Does the tyre asset model changing conditions?
+
+Yes. The asset contains explicit state-dependent parameters rather than one
+fixed grip number:
+
+| Condition axis | Stored behaviour | Strength of evidence for gameplay effect |
+| --- | --- | --- |
+| Road versus off-road surface | Separate `roadPerformance` and `offRoadPerformance` slip/force curves and separate material traction-loss/drag penalties. | Strong in assets; Gellhorn racing is normally on tarmac, and a track cut can expose the loose-surface path. |
+| Wetness | Per-compound `fWetTractionLoss` and `fWetDragGain` in both road and off-road penalty sets. Road wet-loss parameter spans 0.05 (all-terrain) through 0.25 (default/average), 0.50 (Track1), 0.75 (Track2) to 1.0 (Track3). | Asset parameters and live weather wetness systems exist. Exact resulting lateral-force multiplier and on-track observability are not yet measured. |
+| Load / speed | `fLoadSensitivity`, `fLoadStability`, load-shape variance, speed-dependent traction-stiffness multiplier/cap. | Parameters exist per compound; exact transfer equations still need reverse engineering. |
+| Tyre temperature | All compounds store optimum temperature 100 and range 100; 39 use grip drop-off coefficient 0.01, PlaneTyre uses 0.05. | A temperature model is parameterised, but we have not logged wheel/tyre temperature or shown that ordinary weather moves it into a material range. |
+| Tyre damage | 39 compounds store punctured and burst grip reductions of 0.3 and 0.5. | Direct damage-state mechanism; material to off-road/mud events and collisions, not clean dry racing. |
+
+The common car road curve has peak force coefficient **1.78** and sliding
+coefficient **1.74**. Its common off-road curve is lower at peak **1.29** and
+sliding **1.39**, before material penalties are applied. For example, the
+default/average compound carries `offRoadPenalties.fMaterialTractionLoss=0.75`,
+while all-terrain variants carry lower loose-surface losses and much higher
+road penalties. This is the clearest asset evidence that leaving tarmac can
+substantially change grip.
+
+Wetness also has a live game-side state machine. `weather.xml` defines
+per-weather `Rain` and `VehWetnessAccumulationRate`; weather modules expose
+accumulation, drying and soak rates with a `temporal_wetness` axis. Independent
+1.0.2.1 reverse engineering under `cache/VISE-source` identifies live global
+surface/puddle wetness values and a per-vehicle `_SET_VEHICLE_WET_LEVEL` native.
+Our own dry native bursts reported `get_vehicle_wheel_traction = 1.0`, which
+is consistent with no wet or damaged-tyre reduction in those samples.
+
+That still leaves three unproven links:
+
+1. Which tyre preset each car model uses. We have the 40 material/preset
+   records and names, but not yet a model-to-preset table. It is therefore not
+   known whether the observed Gellhorn cars use default/Average or one of the
+   Track1--3 compounds.
+2. The engine formula converting `fWetTractionLoss` and global wetness into an
+   instantaneous lateral-force multiplier. Do not assume wet grip is literally
+   `1 - loss` until measured.
+3. Whether ordinary race weather reaches a wetness/temperature state that
+   changes lap pace materially. Gellhorn sessions so far look dry and no tyre
+   temperature or wetness channel was logged.
+
+`vehicleperformancedata_nonwater.meta` has only one baseline road result per
+car, not dry/wet variants. Treat `maxGforceLateral` as the dry/standard asset
+baseline. Do not add a weather multiplier to the controller prior yet. A
+controlled dry-versus-forced-wetness run in the same car, sampling
+`get_vehicle_wheel_traction` and lateral acceleration at matched speed, would
+settle the active effect directly. The machine-readable summary is
+`vehicles/game_catalog/grip_conditions.json`.
+
 ## Sanity checks and limits
 
 The user read six stock-looking asphalt-handling bars from the game UI:
@@ -220,6 +270,8 @@ Under `vehicles/game_catalog/`:
 - `handling_numeric.json`: 319 named handling records with all 121,424
   flattened scalar/vector/list values under original schema tags.
 - `tyre_compounds.json`: all 40 tyre/terrain records.
+- `grip_conditions.json`: explicit surface, wetness, temperature, load and
+  damage parameters with the runtime-evidence caveats.
 - `grip_analysis.json`: correlations, regressions, references and the v0.64
   sanity check.
 - `grip_priors.json` and `grip_priors.csv`: all 206 road models with direct

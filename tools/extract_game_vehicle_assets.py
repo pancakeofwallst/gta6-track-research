@@ -201,6 +201,63 @@ def extract(handling_xml: Path, metadata_dir: Path, output_dir: Path) -> None:
     id_by_name = {entry["name"].lower(): entry for entry in model_names}
 
     (output_dir / "tyre_compounds.json").write_text(json.dumps(tyres, indent=2) + "\n", encoding="utf-8")
+    tyre_by_key = {record["key"]: record for record in tyres["entries"]}
+    wet_examples = {
+        key: {
+            "road_wet_traction_loss_parameter": tyre_by_key[key]["roadPenalties"]["fWetTractionLoss"],
+            "road_wet_drag_gain_parameter": tyre_by_key[key]["roadPenalties"]["fWetDragGain"],
+            "road_peak_force_dry": tyre_by_key[key]["roadPerformance"]["fPeakForceCoefficient"],
+            "offroad_wet_traction_loss_parameter": tyre_by_key[key]["offRoadPenalties"]["fWetTractionLoss"],
+        }
+        for key in ("default", "AverageA", "Track1A", "Track2A", "Track3A", "AllTerrain3A", "SuperBike", "MotocrossBike")
+    }
+    condition_summary = {
+        "schema": "gta6-tyre-condition-parameters-v1",
+        "source": "common.rpf/data/vehicles/handling/tyredata.meta",
+        "compound_count": tyres["count"],
+        "explicit_condition_axes": {
+            "surface": {
+                "roadPerformance": "Dry road force/slip curve: peak slip angle/ratio, adhesion limits, lateral/longitudinal multipliers and peak/sliding force coefficients.",
+                "offRoadPerformance": "Separate loose/off-road force/slip curve.",
+                "roadPenalties": "Road-material traction loss and rolling/sink/surface drag gains.",
+                "offRoadPenalties": "Off-road material traction loss and drag gains.",
+                "common_car_value": "Most car compounds use dry road peak force 1.78 and sliding force 1.74, but the common off-road curve is lower: peak 1.29 and sliding 1.39, with additional off-road traction-loss penalties.",
+            },
+            "water": {
+                "fields": ["fWetTractionLoss", "fWetDragGain"],
+                "range": "Road wet-traction-loss parameter spans 0.05 for all-terrain tyres to 1.0 for Track3; wet drag gain spans 0.35 to 1.0.",
+                "formula_caveat": "The asset names identify these as loss/gain parameters. The engine transfer function that converts them into instantaneous lateral force was not recovered, so do not assume wet grip is literally 1-loss.",
+            },
+            "temperature": {
+                "common_optimum_tyre_temp": 100.0,
+                "common_optimum_range": 100.0,
+                "grip_drop_off_with_temp": "0.01 for 39 compounds; 0.05 for PlaneTyre",
+                "caveat": "A tyre-temperature model is parameterised in assets, but we have not logged tyre temperature or proven how strongly ordinary ambient weather moves it.",
+            },
+            "load": {
+                "fields": ["fLoadSensitivity", "fLoadStability", "fLoadShapeVarianceScale", "fTractionStiffnessSpeedMult", "fTractionStiffnessSpeedCap"],
+                "meaning": "Load-dependent deformation/stability and speed-dependent traction stiffness parameters exist per compound; exact engine equations are not decoded.",
+            },
+            "damage": {
+                "fields": ["fPuncturedTyreGripReduction", "fBurstTyreGripReduction"],
+                "values": "39 compounds store 0.3 punctured and 0.5 burst reductions.",
+            },
+        },
+        "wet_parameter_examples": wet_examples,
+        "runtime_wetness_evidence": [
+            "common.rpf/data/levels/americas/weather.xml contains per-weather Rain and VehWetnessAccumulationRate values.",
+            "common.rpf/data/timecycle/tc_mods_weather_modules.xml exposes temporal_wetness and separate accumulation/dry/soak rates.",
+            "Independent 1.0.2.1 reverse-engineering in cache/VISE-source documents live CWeather wetness globals and a VEHICLE::_SET_VEHICLE_WET_LEVEL native taking a float per vehicle.",
+            "Our dry-burst native captures show get_vehicle_wheel_traction returning 1.0, consistent with no wet or damaged-tyre penalty in those dry samples.",
+        ],
+        "not_yet_proven": [
+            "Which tyre preset each car model uses, and whether any road car in the tested races used Track1/2/3 rather than the default/Average road profile.",
+            "The exact instantaneous lateral-force multiplier produced by CWeather wetness or by tyredata wet parameters.",
+            "Whether ambient rain/temperature during ordinary Leonida races changes grip enough to be observable relative to driver error and surface/contact effects.",
+        ],
+        "assessment": "Condition-dependent grip is real in the data model, especially tyre damage, road versus loose surface, and wet loss parameters. It is not yet demonstrated to be an active or material factor in the dry Gellhorn races. Keep maxGforceLateral as a dry/baseline grip prior and do not add weather scaling until measured in-game.",
+    }
+    (output_dir / "grip_conditions.json").write_text(json.dumps(condition_summary, indent=2) + "\n", encoding="utf-8")
     (output_dir / "handling_numeric.json").write_text(
         json.dumps({
             "schema": "gta6-vehicle-handling-numeric-v1",

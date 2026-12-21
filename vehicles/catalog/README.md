@@ -7,6 +7,8 @@ Decoded from GTA VI Xbox Series `1.0.2.1` with `vicerpf` 0.9.4.
 - `handling_numeric.json`: numeric fields from 319 named records among the 1097
   records in `vehiclehandling.zmt`; original schema tag hashes are retained.
 - `tyre_compounds.json`: all 40 tyre/terrain compounds.
+- `grip_conditions.json`: explicit road/off-road, wetness, temperature, load
+  and tyre-damage parameters, plus what is and is not proven about live use.
 - `grip_priors.json` / `.csv`: 206 joined road models with asset and derived
   grip metrics.
 - `grip_analysis.json`: correlations, fitted formulas, references and limits.

@@ -106,6 +106,8 @@ its first observed race.
   metrics, physical lateral limits and candidate normalized grip scales.
 - `vehicles/catalog/grip_analysis.json`: correlations, regressions, limits and
   validation checks.
+- `vehicles/catalog/grip_conditions.json`: road/off-road, wetness,
+  temperature, load and tyre-damage parameters from `tyredata.meta`.
 
 The main direct metric is `maxGforceLateral` from the game's road performance
 map. Its value is in g and corresponds to `maxGforceLateral * 9.80665` m/s² of
@@ -129,6 +131,17 @@ about1.447. This is a calibration choice and an offline prior only; no live
 controller code was changed in this pass. The v0.64 online grip/slide counts
 are too noisy to validate it directly. Full reasoning is in
 `docs/VEHICLE_GRIP_FROM_ASSETS.md`.
+
+The tyre asset does model changing conditions: separate road and loose-surface
+curves, wet traction-loss/drag parameters, load sensitivity, a tyre
+temperature drop-off model and punctured/burst grip reductions. For road
+wet-loss parameters, default/average is 0.25, Track1 0.50, Track2 0.75,
+Track3 1.0 and all-terrain 0.05--0.18. The game separately simulates vehicle
+wetness (`VehWetnessAccumulationRate` in `weather.xml`). This proves the data
+model supports condition-dependent grip. It does not yet prove that ordinary
+dry Gellhorn races invoke it materially, which tyre preset each car uses, or
+the exact engine force formula. `maxGforceLateral` is best treated as the
+dry/standard baseline pending a controlled dry-versus-wet test.
 
 ## Folder map
 
