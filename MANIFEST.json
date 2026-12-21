@@ -1,15 +1,22 @@
 {
-  "schema": "gellhorn-track-research-bundle-v1",
+  "schema": "gta6-track-research-bundle-v2",
   "source_build": "GTA VI Xbox Series 1.0.2.1",
-  "file_count_excluding_manifest": 1341,
-  "total_bytes_excluding_manifest": 101025948,
-  "files_by_top_level": {
-    "derived": 16,
-    "docs": 1,
-    "map": 71,
-    "race": 1248,
+  "file_count_excluding_manifest": 1623,
+  "total_bytes_excluding_manifest": 160416317,
+  "files_by_area": {
+    "derived": 1,
+    "derived/empirical_tracks": 3,
+    "derived/game_seeds": 12,
+    "derived/racetrack_catalog": 142,
+    "docs": 2,
+    "map/collision": 6,
+    "map/navmesh": 64,
+    "map/world": 1,
+    "race": 1,
+    "race/racetracks_xml": 136,
+    "race/waypoint_recordings": 1247,
     "README.md": 1,
-    "tools": 4
+    "tools": 7
   },
   "files": [
     {
@@ -91,6 +98,721 @@
       "path": "derived/game_seeds/waypoint_recording_index.json",
       "bytes": 675127,
       "sha256": "e0303cc5dd26a6c60ddf11ab1ec6e9c8cef779db11a748b5c7e6ad9babb7513e"
+    },
+    {
+      "path": "derived/racetrack_catalog/catalog.json",
+      "bytes": 122200,
+      "sha256": "44eafb3e610c4b854ba327d08572afaafdc68c2838f23ddf467b2b9df744143a"
+    },
+    {
+      "path": "derived/racetrack_catalog/empirical_crosscheck.json",
+      "bytes": 6638,
+      "sha256": "31776c88ea6599eec8bc892abd53471748b206db391580a9e942fe2242f8a830"
+    },
+    {
+      "path": "derived/racetrack_catalog/race_localization.json",
+      "bytes": 38828,
+      "sha256": "0234820fae8308cd3e39161574ddb7219de90151eb0ba4f0eff43cb22448c7b9"
+    },
+    {
+      "path": "derived/racetrack_catalog/race_menu_descriptors.json",
+      "bytes": 13412,
+      "sha256": "27da5798890af0c3dfb3ba04ce8e5f9428260971793b396d23b7d0b46186871e"
+    },
+    {
+      "path": "derived/racetrack_catalog/README.md",
+      "bytes": 1526,
+      "sha256": "2f34d44c5dece8e545cfb875f90ffc63bcc6028bbaa4dbaee04a98920219524d"
+    },
+    {
+      "path": "derived/racetrack_catalog/route_index.csv",
+      "bytes": 32754,
+      "sha256": "54a79c1cf50c622663c4e2bdbb12508bd8bb8b9d2ec748df136b7f4499182c08"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/038615219542c8fb.json",
+      "bytes": 111026,
+      "sha256": "fdbbdac30b69a9c3b0892b369c6eb70156d001745cc42005139c609fcc202db0"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/04d203ad6a53fb90.json",
+      "bytes": 192544,
+      "sha256": "7267ca63683e89a31fcc6d303f134d28d061833105345efc1e6c36731b3f5843"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/06c4ad69339842ce.json",
+      "bytes": 38343,
+      "sha256": "7b15b7d2ad5ff7603dfb5311290fb7d8d7107c0c393cee52ab6d965669fccf39"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/07a652d316974a66.json",
+      "bytes": 44161,
+      "sha256": "c6580b450d4b8979987fb0efdb6167cfbf5064b886eff010094eb7e53fde168a"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/081ff68bdb655e57.json",
+      "bytes": 65230,
+      "sha256": "6fc750e9896c42bac9e8abc989af70e1f756c4ae98b212de4bbb5b90649aee95"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/09b926b6c3e48e5f.json",
+      "bytes": 38149,
+      "sha256": "d872dbcd2aab9acb3de660be24b5f7ed6774a93127feede21650bb80dad3411e"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/0a94550da07246ac.json",
+      "bytes": 33437,
+      "sha256": "ac9bc9e1454bd6d50a58eecbecf9ebb6f1b89d572b184313bf6cb85754fcbdbb"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/0e577cf2939f8d71.json",
+      "bytes": 37497,
+      "sha256": "7d360b56842c326556807b60277b92367bdb8bb3a8561c53d6e8cdfd8e68c0cb"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/0e9ae241519c39b5.json",
+      "bytes": 15228,
+      "sha256": "ff76d1667719f42d0b90751613ff3f2ac8f516f911f18e0ca38ce9420a8ea81e"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/0f647168d325d97e.json",
+      "bytes": 40259,
+      "sha256": "d3eadeae979c3de91418755ec4cf3654cb2f6d8c66ec5f2d36623d28c2fb5b52"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/15d0ba2da639ff50.json",
+      "bytes": 72854,
+      "sha256": "5e4afc835488cff6098b3b9ab2a369f86f2f0e079606c8b4f6fd44faaec2e865"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/1762c9a9f5f4143d.json",
+      "bytes": 24449,
+      "sha256": "ee0c026d2eeec6e323f86f1b1702a0b178cf15935228a5cbc48b27e914268c17"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/1a928b11350217e4.json",
+      "bytes": 19539,
+      "sha256": "c9581d821cc5febfe6a1ba35e6b0cff843ed4033b6ef7565bbbf854ceaa0f1e3"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/1aba9931003a3ee8.json",
+      "bytes": 5224,
+      "sha256": "b57a81800eb76a3359a8a43d9890cfbfe362f21c082968598f01d9346057b8c0"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/1d4c689cbf5c6bbd.json",
+      "bytes": 20606,
+      "sha256": "24fe9d272071a86030379ae47b50def22b725d1a9aa8068647409ddeb83f04b0"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/2146eaaba181bf7f.json",
+      "bytes": 24917,
+      "sha256": "cf607390b3d7d3f1157df868c69fcc60c682d88e720c26d622b1d59f6752b029"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/21c276b767f8b6e9.json",
+      "bytes": 201217,
+      "sha256": "b5fb27ff08691f4cc8bbdb4073424a0041b81127bf0c92270da69ab6ba93b152"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/227640a2230c4533.json",
+      "bytes": 16454,
+      "sha256": "df0b76b547bcd86ecd9f7d880df74a062a4ad0ef5a4a048acd15fa0dcb315d71"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/26ceb7a6ec4226bb.json",
+      "bytes": 258316,
+      "sha256": "38ccbea4e2a7b7f47ef7c6ea49f3a002efdd38d28f49f11dc4578d3ea18a808f"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/388743748482540b.json",
+      "bytes": 300046,
+      "sha256": "d43aed09fd84048bb731f52710012d7b7becb54873e71fc691a24ef91e4abcea"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/3a0f9112e358529c.json",
+      "bytes": 45850,
+      "sha256": "d0345af836c6d05a2cf1c3bdf165db628efe62490c4fc78e0082f1ab4b71f960"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/3c4dcb469eb819a2.json",
+      "bytes": 139566,
+      "sha256": "a2c27312a462cbace7f91d6aa5d6f66f295c7cb3692e8be3a074f343694db871"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/3c981ae83aeb35b1.json",
+      "bytes": 14851,
+      "sha256": "5ba58a60a91c605e3138553cf314e1822df69618920086cd9bbf645c65a951c9"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/4111b1582a7ded5b.json",
+      "bytes": 36729,
+      "sha256": "c11429eed19a7c1b164172d40f3baeaaa5a093e37264bd889e1db0f95b7ef335"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/426400cb5da2bebc.json",
+      "bytes": 48298,
+      "sha256": "08758ee4b73154a7e3667b1d362acab7e20a41f048e0f6295f6c45e800f80529"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/435dc1a231306ec3.json",
+      "bytes": 13438,
+      "sha256": "1ad2a1167cc8453278d6add2244f0ee52f0f839e964f3d802f7b4f657b715d74"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/44c78376f951501c.json",
+      "bytes": 111587,
+      "sha256": "9d8d5cd280bb8f2358018b8a1f037094889c9efd29080a5e387ca401355488af"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/44e942cc18720e73.json",
+      "bytes": 87637,
+      "sha256": "7dd9bca3f72d8caadf10630fe13552f781767039c3865a751f2bc6aa8252c1e4"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/451000375ef89136.json",
+      "bytes": 184147,
+      "sha256": "dd3f0529e07c4e22278306a6ed9ae2de3a804146b57c0ca8fade9aa1822bc0a1"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/453f21be70918bdb.json",
+      "bytes": 20320,
+      "sha256": "43e3f7170e0ec01d07df3ff264b50472eb1e5adbfbac5ef028b101f49eda4a61"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/474ce4c5f0bdece2.json",
+      "bytes": 41402,
+      "sha256": "0e62dc4e95866bf8aae41a47e84eebe325bab276eaf0294879c9e14d5b43d591"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/505b53ed88d3de64.json",
+      "bytes": 161106,
+      "sha256": "2e4742b8442d2bd1aa759594cfc7f663b131be58c96f89c4f9d39c8859e1150e"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/506776033f343ba1.json",
+      "bytes": 23766,
+      "sha256": "98bdf36f6840fc0bfd34b562547343d5f1145a43fb9475727defd2144c900a65"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/508ff1d25525f6c2.json",
+      "bytes": 142971,
+      "sha256": "5e52b1fe15bff23e7cb965a9a9ee41cd2ac246e13f8e7821ef8e532befc85f4b"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/50aa9e8c09198698.json",
+      "bytes": 238758,
+      "sha256": "ea8930ac74a8a5d2d72c8c6dc8a1e7dfbd1eeee0ba2ecb043481ccc100bd4ca1"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/53f7f3124c50eeeb.json",
+      "bytes": 161197,
+      "sha256": "0c9165186137da22cea15632aa6ddb8720e650c31074757694ba2740be1cd299"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/55109207f0b4464b.json",
+      "bytes": 37908,
+      "sha256": "7f01297b8e6d8eb52674dec321cf8853e4bf77853c085bf83c28f85e5d7172b8"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/568593adfcd7f549.json",
+      "bytes": 134364,
+      "sha256": "37df9fd06e1ac2046a303b88bf01a666bf6e6bd50c7170298289f21a084d2465"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/57a6d53e643edbef.json",
+      "bytes": 147302,
+      "sha256": "e2811508f30507d1dfc369e69243595fc6831d707c560115d30a58a3a28c6830"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/5933b41fe3fad6c9.json",
+      "bytes": 125465,
+      "sha256": "f48e3facf4581f36242173c83519fdccc5d969f6e6404599669c25741fe91074"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/5a4686c8ae4e8923.json",
+      "bytes": 13016,
+      "sha256": "4ee374e7328e83c42782f6ae515fdc73e6c1e223bd1c97d0f8e8816d07a60403"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/60548e4156068072.json",
+      "bytes": 44824,
+      "sha256": "49465bc167910c8174c2c4e82503aa1a95421b61665aef7ec1d8d7eb7154549d"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/628acaf91a9c54a6.json",
+      "bytes": 131695,
+      "sha256": "d02a47fe0705aa6c5afe124e134dccbbccf6c03aebca791c1de374a736e8d1e4"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/66f3ebbee71e58f6.json",
+      "bytes": 36068,
+      "sha256": "91bb5c7c198ba599dd354db59ea76a964d1e000d053e186b9483816dfc14b02e"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/673f88cec4208952.json",
+      "bytes": 109136,
+      "sha256": "72697b716debb1d4c114d4c3264db393019471c252c771cd370f742a24e73473"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/67d60748643c2489.json",
+      "bytes": 211438,
+      "sha256": "598f9096de3bc7595c728c709868a98d721b3ab3ea751fa2f1b654b06f1fb56d"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/6d752d5bb924d586.json",
+      "bytes": 97932,
+      "sha256": "9f0aefdfc3d95c829fc68fd716ee5f4b032f890ea878d1dbbdd88ef2e36d2b17"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/6fbe3e76e551823f.json",
+      "bytes": 215799,
+      "sha256": "7507f5c2c38e8aca823abef028d18782eca5baf191d444c340ca395ae72b32f6"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/6fc3122755e97b8e.json",
+      "bytes": 41577,
+      "sha256": "79438b9e768c5bba40ae84aea849d5b28dd86cb10e6242e3431c5ffd7ca02c0d"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/719d55a1025d7faf.json",
+      "bytes": 155556,
+      "sha256": "266511803b98a4565dce40162453c071b356d790df30eaf77be966e93ddbe400"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/72ea11fa2bd2ca08.json",
+      "bytes": 44245,
+      "sha256": "1575a2df46d26318155bfc0be2e0b1501f7b2093510396d5b04fbeb8174dab1e"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/75d3f14aa63fb4da.json",
+      "bytes": 21714,
+      "sha256": "4a2ebe8faaf948330d0251bb3da47710aefcbfddcbfb380c47d435109b5cbd4f"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/768ba2093509a8e8.json",
+      "bytes": 122589,
+      "sha256": "e23eee7412400eedc51293c9bf1547d45b2ae0962cdc1aedc49e81306134e259"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/78e7a3b284306aa6.json",
+      "bytes": 176661,
+      "sha256": "e639b0185e9723a24c613b1f95090fd69e95615d07611287b9d6e4aafbcace83"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/79ff59a538b1e564.json",
+      "bytes": 60651,
+      "sha256": "64f6d9651e7566f463e2670b8abbce1072b81280ac593374485648e9a779c76c"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/7c27d04a807bdf86.json",
+      "bytes": 92882,
+      "sha256": "aefafab9fa839633c278cba4c9a483f639ceac8e5ca9c36e2bfd7b13353dc458"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/806f82706741f63e.json",
+      "bytes": 104131,
+      "sha256": "8ff7e64a8dfde25174715f3b2c4b19bd9bd821e3a97aacf8b0e39235c6e09d69"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/82281f1702d6ec3c.json",
+      "bytes": 34901,
+      "sha256": "ffd1e28b1977803a17517508db3868d8184763dffb4761fa89ea5476a0acc205"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/8488a282ae7b4b0c.json",
+      "bytes": 162606,
+      "sha256": "17d3c883dc16790f533dd23bafe662a9f4f5c34d5b5344c1068aa7334a285f6b"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/84c0b534f6caea7d.json",
+      "bytes": 112352,
+      "sha256": "1c0b7137c1028797abc10d31ef94deb7232371e953c6a4de6bd99c8a685f5ba5"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/84c1bad5660ed509.json",
+      "bytes": 95951,
+      "sha256": "e925acbe16ae0449acf9ee6772eaba4c741f145dda5e90a0d8d7ac01e80e94ad"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/864e4257ea6f3045.json",
+      "bytes": 69384,
+      "sha256": "299f8f6eabffef58ec7978202e08be9a22bc74e2f8db216b4d52375c74dfebaa"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/8697a26cdf9dd747.json",
+      "bytes": 35439,
+      "sha256": "8cf48eba220d757bb49d43f697e9e46bf6316b3d1328f79c42aef84ee40b6cdd"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/87bbb4b800b13d67.json",
+      "bytes": 153013,
+      "sha256": "a94dcaa1e0d888788c0b3ea2a846beeb98d71ec8e83d06adeebd833a1883ebd8"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/8a5d238040e371d7.json",
+      "bytes": 165227,
+      "sha256": "be4bfc47cefd3ee066a6f49c05c0e2d0cb0434af5f959e3bbf78bef1518932a5"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/8a73027d6af872c6.json",
+      "bytes": 124400,
+      "sha256": "cf1f302630641970aa65b7a4cf17d82a9deb4693e4b57e31375fe5ccb1f3dc0a"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/8b7f1cdccb8db893.json",
+      "bytes": 69134,
+      "sha256": "c0736b53672c5ef6c5464d39ac9e73d8f30d4e7dec1b2d38cea44a0da9955710"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/8b943bbb07bb736b.json",
+      "bytes": 82284,
+      "sha256": "af1e15303b48c574268de2a8f11dd6225df1e59ab6ab20fbaaab20f0ebae52c4"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/8cd02f3a088d1af8.json",
+      "bytes": 131742,
+      "sha256": "3401ffabc73717100285f177ffc95156cf63a43dd871ea2edff016a2c2739bd6"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/8ce1b56092539ae2.json",
+      "bytes": 109003,
+      "sha256": "328837c7e566ec79991aba59be47dab5ce1917b42ddafd7e4fa2963094df33e3"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/8e75f1ec8fea60fa.json",
+      "bytes": 105117,
+      "sha256": "8bd985c856d5068daf2a356f1a73e7a5e03704628cceb8e0ede38848694c0244"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/8efd1afe43cadafd.json",
+      "bytes": 32677,
+      "sha256": "5199f94d46e65f7aeb861cffa320ba6b9e2beac6cc93dc28390cabeaada5e8fa"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/8f1bd6ce150d8c40.json",
+      "bytes": 264508,
+      "sha256": "b6d06d3a942a7cbe2a28a224f2ff887ab2e3914c0ff18a1d2fb5932483fd3115"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/8fdc0388507d1a8f.json",
+      "bytes": 146731,
+      "sha256": "17d806f57731c0fa63333d9337076109ec2f073be55b1dc77f2ab283ecba337b"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/910186654339b08e.json",
+      "bytes": 24814,
+      "sha256": "1b5b37eb1500baa2c7522b6f3838d6a4cfcc5c5bddd45af27df742f445843cef"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/9187dd18090c20cd.json",
+      "bytes": 15464,
+      "sha256": "bbbd50767ccb03793108df6001354260920d834fd5ebc800aafe9caa631b0b8a"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/920bb8d8d2127622.json",
+      "bytes": 13774,
+      "sha256": "863f274d9e0ac0f76df28fa1faaabf251445c9ff20b21be1cbfe15dfbab89e60"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/94c5862dcdc8c131.json",
+      "bytes": 115819,
+      "sha256": "41835fa456084ac2b51c7100f4495215088f8e9337a8abe601001d052abbd88c"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/98acce214adca48c.json",
+      "bytes": 28732,
+      "sha256": "fcf93e4cc03c900a69786b4fa83c287e20515e3199a520043284479d2e11ca32"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/9d0756cb662aea93.json",
+      "bytes": 47033,
+      "sha256": "d6772f4509b138b5080c24d5f1a5511d792d9a32e4c37b6eaf3a99fa46f7622a"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/9d9d1cad111a6158.json",
+      "bytes": 130935,
+      "sha256": "040c21b7a92e4e686dac582495a0f3ab03eb155a012eb4ab088b2d55e1b85bd4"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/a0a21b4fae1f629a.json",
+      "bytes": 36892,
+      "sha256": "011c9b9b91ce7a95abc481430e520f4f9f57cb055b6853254a52ab29f273c824"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/a12c9c9a8f8c060a.json",
+      "bytes": 29123,
+      "sha256": "a1aa890224c2a21c8571cdba238e9c451e15783e1a716b764ff8d2d761dccafb"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/a1abd7cdb3c62247.json",
+      "bytes": 45918,
+      "sha256": "c9b5671c7c684562acc1f14659375ebd82e097e2ff519344960254c79253a8b5"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/a2ed019f8dd7683d.json",
+      "bytes": 50225,
+      "sha256": "17a763b05138c1434b8be6c8e2721d3fde5c926126101555e48e779dfe71b545"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/a3e85a66c1d4f0fb.json",
+      "bytes": 28298,
+      "sha256": "e44fb731178aed3ad6bf26453a01f46c568bf3a7b54c7b1d44064e900764310d"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/a86f3f9375f65b31.json",
+      "bytes": 24271,
+      "sha256": "8c33105ba003221872145065acd96e209e199f5e166b3de9844560206b2cf2e8"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/a93581f389848d35.json",
+      "bytes": 162612,
+      "sha256": "af9891cfe3e83c766503192e2bef55484db252d55a396edd0585daaeb5e7d135"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/aa75593dc8b8e051.json",
+      "bytes": 86087,
+      "sha256": "bbad95f5b868a24abde205fb00c7282b38f0080fb993a87f61cf00a4c690e849"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/aaf599eb7e8d42a2.json",
+      "bytes": 103797,
+      "sha256": "f898b1f8b9a362f7666c5b7fdd77b3f413c4c0493bda8947aec9bfaeeb302ea9"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/ab5a8495e7cd49f2.json",
+      "bytes": 51656,
+      "sha256": "b3bbc41fe20903d1bfe3dd81f6d85e7d901a6c81fae23f5eb6ccbf33dd4a499d"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/abb6b9100a9654c8.json",
+      "bytes": 72472,
+      "sha256": "4aa88cf7023feccf366580d42a6631cb84c6d8175612d75e342a1f5e01ee6a55"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/ad0028ec63786dbb.json",
+      "bytes": 111555,
+      "sha256": "fbc55ceb942f023363c8e5a78273444bb68e478164dc68887d81f9c55118c291"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/ad5328d75ecdc41c.json",
+      "bytes": 134786,
+      "sha256": "215223d13b2bc563948a5012eff7f7bc4d792766ba5d3c1565ba8e2aa3b09bcd"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/ad5a6afed22a7262.json",
+      "bytes": 33608,
+      "sha256": "672757a32cad50f3c5ff225069610c79a78629d42704cb5750777983dd344078"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/ade5f39c92aab6f1.json",
+      "bytes": 18164,
+      "sha256": "445234d9418e8600d584b64044a2358a1e64da92958cc9df41a594c4957f736d"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/b412696cd724d14f.json",
+      "bytes": 35856,
+      "sha256": "2076861363bba8a1d032dba0b2e852ed2743e3dd740a22ef42c8c0238f695b94"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/b4a92a014c4cd86b.json",
+      "bytes": 46042,
+      "sha256": "0d55433b56e97ce8dc95dae3f77d9611412b44ea804774f08dcd8af3c05ee714"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/b8267e1cd41ccfaa.json",
+      "bytes": 32937,
+      "sha256": "2d1877fc919c36c787112c72af51aed43e763f8d1954bcd7d99f69b777306896"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/b82d641180342f2d.json",
+      "bytes": 115711,
+      "sha256": "0f17b917f1cb0fbe9d17ad80b73c675000e2f070a3be456845ebe9954f506439"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/ba4a3bd3d3ca9bc1.json",
+      "bytes": 61538,
+      "sha256": "1f42b4c58608c516fdd6fa547054786c55b0bc569a9cbf3999d5b7516243e007"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/ba9a5453da9b2f2f.json",
+      "bytes": 13420,
+      "sha256": "3e67a9f43bf2d5960beed49f3df40125df8c651c502db1dc6cb60db8a38d7e09"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/bd2a0386e3e70200.json",
+      "bytes": 241905,
+      "sha256": "f025b6f182f5a439a8265d8f0eb3049fce9bb0dea5aaaf0a6188717d0909e482"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/bf6bf0588df46b59.json",
+      "bytes": 37079,
+      "sha256": "aecbadfde0e535aeacac00a3ca02be2d04dec9d36a6aef2531a8e1a774a63d22"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/c0d8816a23d6ea47.json",
+      "bytes": 55310,
+      "sha256": "4e1b2ff6424186e11791f75fc8e9e299e28b7350aca6845237f65608204c6812"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/c14ab0b400481e7b.json",
+      "bytes": 50002,
+      "sha256": "6b3b1bb4aed869911fa393c6cb8bf33ce0be7bf641be9420e89b0ae4ede5e52d"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/c418110677ef1965.json",
+      "bytes": 264019,
+      "sha256": "a2d1362a9bc2aeebb3ad1ce9bfe4e8fac5445e9098c9060a8367ad6e79312e87"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/c588040095f1d630.json",
+      "bytes": 28977,
+      "sha256": "3eecaf4f079913babfb4babbe3effd4574dc2b208ad538129c3167a698f73316"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/c6d364a5e8118cfc.json",
+      "bytes": 27123,
+      "sha256": "2adbe5ccfcb51c86a44df662e6201a908670ec72aa7e4cc68ca9674492bedd51"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/c826d62bec14fe2d.json",
+      "bytes": 36381,
+      "sha256": "3cb7826d89cbd3e570c95055921b7da795d1017651c587ee3154c0de20e1e259"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/d09b9023dad3dcc2.json",
+      "bytes": 17811,
+      "sha256": "0327559dd713bd20a6990f77c13b99cbb71432c26e72387cb3a29d76c25578e5"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/d201a080f541e53b.json",
+      "bytes": 147380,
+      "sha256": "70b3a2383e39df294affbbcc7af1c480dec70f09602547fa734780b6b50e19aa"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/d40cd1053e9e245f.json",
+      "bytes": 1859,
+      "sha256": "1dc9eeecb6e989c5248551d750f683f53b0e0d94089f1ac750213864067f6ec9"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/d449f8733744b19f.json",
+      "bytes": 195784,
+      "sha256": "8234ff3eb73e9c75fe8036340060bdd0f84f1fb2e409d207a1ec74b66344fac9"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/d57916630e0e66ab.json",
+      "bytes": 121638,
+      "sha256": "39848e36dc24e247a98bcffa5f26b85689b66f94166a07280131fd12f12f8143"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/d631b06f58fd7e76.json",
+      "bytes": 30516,
+      "sha256": "5cb598fda069ea93fb8501488b2e599f9d7c8408542aa6aa859e6b12467a84f9"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/daed126c6a105a33.json",
+      "bytes": 39431,
+      "sha256": "9106264e5becbe5788f289c8341e2d34f0c805f6e71650bf3a726c2b060f993b"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/dd4b98c7a5391882.json",
+      "bytes": 29769,
+      "sha256": "ba6ec1de952b0d7b5354541e3c90f951fdb3cc04347794a54438695e6534b3be"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/dd99990caeb82500.json",
+      "bytes": 40253,
+      "sha256": "3f68650f35f4f471197fae3ac25a7410a043c0c1e6e1da631335b2e3a9d9e154"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/e5608470457a9fdf.json",
+      "bytes": 46548,
+      "sha256": "45c7802ecd96bbc323782627c5102ac22295a00a1b4edf43228fb7ecb434e284"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/e7f7bddaea17d238.json",
+      "bytes": 67985,
+      "sha256": "263ac8a54313087d78a7ab27abf7c88555e292117a6b6c856cfc6bb666dc4902"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/ea05bb5a0c50135b.json",
+      "bytes": 100362,
+      "sha256": "3c9d9088efb53533cb334cee10354e3e7851e10528318e859ad4f9384c891c5c"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/eb44a8a54c04dbdd.json",
+      "bytes": 189978,
+      "sha256": "95bf17d1123fcad3648aa1f924eaff2dd58d3dd491612feefd9ffb3638ae4d49"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/ed424e690d230b4a.json",
+      "bytes": 59738,
+      "sha256": "1bae816256d56c017bf884fd4322ea4dd2ea4a3a45f2f47b65c7d3ff1e192d74"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/ee6a96ef081dbb25.json",
+      "bytes": 26748,
+      "sha256": "a51426a1dccfa2090fd71938021a293b59b3aca19af9fe7d21b3bde8e45511b1"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/eee24694be70ce95.json",
+      "bytes": 25782,
+      "sha256": "b73c8390d29aa2278e3b685f59108372da900d8627ab8652a07d96e9d934b2ee"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/efcdcf62f83d5dab.json",
+      "bytes": 32752,
+      "sha256": "ec0d8b90c79b2f7c9a4a98c1118d9f06424334372977977e3499d82df10bb51b"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/f03c21e78d769f61.json",
+      "bytes": 20842,
+      "sha256": "7a205fe87f02c3a3402079e873476438ed440aa4f758915ff02b58d2910fe358"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/f458f1e781c19469.json",
+      "bytes": 27199,
+      "sha256": "21458d524543d8bb1a7563d17271699406f4b9b2a2ddc6471c843eaa5a37dc3a"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/f62a3f1f9c10ffbf.json",
+      "bytes": 54230,
+      "sha256": "6563f24a11ea91423af296c5e62861c8cc3fa1efc767988a184e97bdcbe7ffcd"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/f687cc36ec2c50ca.json",
+      "bytes": 7550,
+      "sha256": "1fc83b8b879c752f385892788600cc97c9112533e236a09a9a0745b1e3cfb167"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/f6f4fa768e65502d.json",
+      "bytes": 71593,
+      "sha256": "34ed8f6ff7518adcf67fdf7a04fe77417b50aecaa173342a2515609ed2aaec4f"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/fb87e4bd7d906c69.json",
+      "bytes": 15025,
+      "sha256": "020c3ae3ad1090c05c15153aa719bdd2c6f17db5d932e20d874a57979dfab01a"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/fc057b1a12010cdc.json",
+      "bytes": 287272,
+      "sha256": "f4d17aee6b65fd8934a332755b9d63c04f367f35996430b6192d39efb8aa2cc7"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/fff61a405a944c33.json",
+      "bytes": 20445,
+      "sha256": "20f6fdc84437b83b5faf3c9892a2515b4de884bbf29bff4520751e4528155038"
+    },
+    {
+      "path": "derived/racetrack_catalog/routes/fffff969b1dae076.json",
+      "bytes": 137291,
+      "sha256": "2399b37b24c7a64bb0240372eb99ac237c354016d933e4699b054d26915555ba"
+    },
+    {
+      "path": "docs/ALL_RACETRACK_CATALOG.md",
+      "bytes": 9082,
+      "sha256": "3b7a993377a4ec974351b2a1734a6a51b0add16ae98fb33ef105871a23569098"
     },
     {
       "path": "docs/GAME_FILE_TRACK_SOURCES.md",
@@ -456,6 +1178,686 @@
       "path": "race/race_program_0x3B87E6A5.c",
       "bytes": 1240030,
       "sha256": "6ba8ef7a27b32b615db843e960ff5ca6e13d4ae9193f153a75601d3f3950f524"
+    },
+    {
+      "path": "race/racetracks_xml/038615219542c8fb.zmt.xml",
+      "bytes": 472367,
+      "sha256": "f2a5799eb7f1674aedde41960e230802f0dd76204371381ef58c14a205190bd1"
+    },
+    {
+      "path": "race/racetracks_xml/04d203ad6a53fb90.zmt.xml",
+      "bytes": 833267,
+      "sha256": "fd89d4809083711820bdc34d75a43ad80c3a0604c791be63f337a900ee451148"
+    },
+    {
+      "path": "race/racetracks_xml/06c4ad69339842ce.zmt.xml",
+      "bytes": 164187,
+      "sha256": "101b09bde5b24917229049ecbb9d1d38fccb09964c2b349aa4c9b5db7654908b"
+    },
+    {
+      "path": "race/racetracks_xml/07a652d316974a66.zmt.xml",
+      "bytes": 188686,
+      "sha256": "49b23e8e971ad9293755da70d3a9b0c9a98fd50f4c8f49d82e6a7323b18440c8"
+    },
+    {
+      "path": "race/racetracks_xml/081ff68bdb655e57.zmt.xml",
+      "bytes": 285097,
+      "sha256": "e8e31d0d16bfaa3f48e8731ddd994a91c2298ee55bb5052349dd94f8045a0102"
+    },
+    {
+      "path": "race/racetracks_xml/09b926b6c3e48e5f.zmt.xml",
+      "bytes": 161235,
+      "sha256": "cd58e1b2d18a4bd661a56e726244e8155ac7f38703550b4855752debba5a6a69"
+    },
+    {
+      "path": "race/racetracks_xml/0a94550da07246ac.zmt.xml",
+      "bytes": 142313,
+      "sha256": "c4fb911187a871efb3372e46690b96c0c98308a7b8f80e99f4b871ec07f858eb"
+    },
+    {
+      "path": "race/racetracks_xml/0e577cf2939f8d71.zmt.xml",
+      "bytes": 155784,
+      "sha256": "3588e74fb7741014d14781b48cd0327087df279901057a513d7205b69defc43f"
+    },
+    {
+      "path": "race/racetracks_xml/0e9ae241519c39b5.zmt.xml",
+      "bytes": 59758,
+      "sha256": "f4b869e7fa52d48eb12b567d616de519d038369557e6538a1b96c6c6e777ac26"
+    },
+    {
+      "path": "race/racetracks_xml/0f647168d325d97e.zmt.xml",
+      "bytes": 172372,
+      "sha256": "a3eea702aa823a3aadb64f01c3275e716466d178f72bbda61175e05155a7448a"
+    },
+    {
+      "path": "race/racetracks_xml/15d0ba2da639ff50.zmt.xml",
+      "bytes": 318574,
+      "sha256": "856fe871da6f17a8d9c8fe4525c446bae22c5249c7b8733a331271f41bc05cad"
+    },
+    {
+      "path": "race/racetracks_xml/1762c9a9f5f4143d.zmt.xml",
+      "bytes": 102664,
+      "sha256": "5bcbeec524515a0f1e9a2a6afba2ce3deec9dd2763e72dc92c46305c2512a38f"
+    },
+    {
+      "path": "race/racetracks_xml/1a928b11350217e4.zmt.xml",
+      "bytes": 79914,
+      "sha256": "9eab0eb39a9193dc5ea1109daa871b71c3dcff94f26abbfa9f18ac72daa11c4d"
+    },
+    {
+      "path": "race/racetracks_xml/1aba9931003a3ee8.zmt.xml",
+      "bytes": 15637,
+      "sha256": "92f1b73cee08f0beb83126eb7d7e341b387264306d764ce6c45f9a1ff71d9ceb"
+    },
+    {
+      "path": "race/racetracks_xml/1d4c689cbf5c6bbd.zmt.xml",
+      "bytes": 80714,
+      "sha256": "3691dce8667908b25a44863b53d1a4900d1d0153938f29cc61d1e837edfb012a"
+    },
+    {
+      "path": "race/racetracks_xml/2146eaaba181bf7f.zmt.xml",
+      "bytes": 98837,
+      "sha256": "7fb9316e0e82cfc309a7dc2b68b9745def287b9c6219984dc36983e3a8ad7afe"
+    },
+    {
+      "path": "race/racetracks_xml/21c276b767f8b6e9.zmt.xml",
+      "bytes": 825778,
+      "sha256": "0e814f38b979d99494709a30abd60dbd8c707cf3f402d5134dc193f6adfe3aeb"
+    },
+    {
+      "path": "race/racetracks_xml/227640a2230c4533.zmt.xml",
+      "bytes": 66450,
+      "sha256": "dcdc42854416a54adf7ece9ebb52615fb8e81625fe26cff6127267ea1bcd851f"
+    },
+    {
+      "path": "race/racetracks_xml/26ceb7a6ec4226bb.zmt.xml",
+      "bytes": 1072964,
+      "sha256": "271bc526b0cf09a9cb04e505366aec5c3d973ca444e877795893e9415ec417bd"
+    },
+    {
+      "path": "race/racetracks_xml/388743748482540b.zmt.xml",
+      "bytes": 1320619,
+      "sha256": "e4a217e33994c30b7a8175eb7883ad58b9b2a843e2a7bd8a86ed3d474f074cfb"
+    },
+    {
+      "path": "race/racetracks_xml/3a0f9112e358529c.zmt.xml",
+      "bytes": 197740,
+      "sha256": "ee9d104319e9466ea5b0c9c8c38eb7b042b9a61eae16511f4c1b8b9000ef10c5"
+    },
+    {
+      "path": "race/racetracks_xml/3c4dcb469eb819a2.zmt.xml",
+      "bytes": 570630,
+      "sha256": "b743fbbdfbf6a352334727f412dc715fa9024509b6a78324e5c6ec3629803184"
+    },
+    {
+      "path": "race/racetracks_xml/3c981ae83aeb35b1.zmt.xml",
+      "bytes": 52762,
+      "sha256": "13bca5d393cdbea914142c2f7c941fd7b81b3e59914a9c0fc3e996185d7b6d77"
+    },
+    {
+      "path": "race/racetracks_xml/4111b1582a7ded5b.zmt.xml",
+      "bytes": 157111,
+      "sha256": "56a452f79fc0e9bd60d68cbdb7c6ffb7eaf01392dd45ef86424930f6c761e9df"
+    },
+    {
+      "path": "race/racetracks_xml/426400cb5da2bebc.zmt.xml",
+      "bytes": 162536,
+      "sha256": "ef32b12ae57f71a2f1c0e4f1eab1d53145446dbdfd6d024900d95c3556cef828"
+    },
+    {
+      "path": "race/racetracks_xml/435dc1a231306ec3.zmt.xml",
+      "bytes": 47592,
+      "sha256": "2649ba33e2364141c2e540913addebda5cda96deeebfa13d4638344d01389da2"
+    },
+    {
+      "path": "race/racetracks_xml/44c78376f951501c.zmt.xml",
+      "bytes": 482779,
+      "sha256": "a8539a4273f79bdb5a87b0df1cbd9fa1a910d3591488b513e5b81d33cce4b5a2"
+    },
+    {
+      "path": "race/racetracks_xml/44e942cc18720e73.zmt.xml",
+      "bytes": 379506,
+      "sha256": "7a2f945f2ebd19a78986b24bb6fcf42d6d7dcf911ccd5dbea237c41d4e4cc58d"
+    },
+    {
+      "path": "race/racetracks_xml/451000375ef89136.zmt.xml",
+      "bytes": 687638,
+      "sha256": "0631c3f0afc7491d0e809dbd72d432004892b3241ca5fbd84acb4ce1eb1e9b88"
+    },
+    {
+      "path": "race/racetracks_xml/453f21be70918bdb.zmt.xml",
+      "bytes": 83655,
+      "sha256": "53016ac9d1109f2f4b93556f7c9cdfe16583c132c0fd13d6cc713c920cf8980d"
+    },
+    {
+      "path": "race/racetracks_xml/474ce4c5f0bdece2.zmt.xml",
+      "bytes": 177264,
+      "sha256": "aa1f5bbc4841df1188f79b0a5084297770e968bce64c0e22c0c664ae83299a0d"
+    },
+    {
+      "path": "race/racetracks_xml/505b53ed88d3de64.zmt.xml",
+      "bytes": 663571,
+      "sha256": "470d73187f39ed15270f4f323cc28700d05ca686a4020a3d13c25f2160a43084"
+    },
+    {
+      "path": "race/racetracks_xml/506776033f343ba1.zmt.xml",
+      "bytes": 94095,
+      "sha256": "fefea513243f97430f00b9eaa46a0388c0cb677a13d0af2dbeae0f5d4f2cdb0d"
+    },
+    {
+      "path": "race/racetracks_xml/508ff1d25525f6c2.zmt.xml",
+      "bytes": 623731,
+      "sha256": "cd4fe35aaf8586a16921eb714285739208d75dcc2d1b48bc798f293809879a32"
+    },
+    {
+      "path": "race/racetracks_xml/50aa9e8c09198698.zmt.xml",
+      "bytes": 1045450,
+      "sha256": "a9c2a40f9c23d1362c960e8c59accc2c201b97f2e8a0711d9e3103aedf1d9318"
+    },
+    {
+      "path": "race/racetracks_xml/53f7f3124c50eeeb.zmt.xml",
+      "bytes": 686473,
+      "sha256": "feac51d486de8729f0564669dafa44184a1c8b97602c6d6867ec6ccb5343cd6f"
+    },
+    {
+      "path": "race/racetracks_xml/55109207f0b4464b.zmt.xml",
+      "bytes": 159763,
+      "sha256": "2f424db555749d2189f533d1a520a49602a4347425784fc7a93076edfaa409af"
+    },
+    {
+      "path": "race/racetracks_xml/568593adfcd7f549.zmt.xml",
+      "bytes": 586753,
+      "sha256": "98adedb6b05a8e353139b7380949f15fcf3eb23ab85b38ca065c188472b779c0"
+    },
+    {
+      "path": "race/racetracks_xml/57a6d53e643edbef.zmt.xml",
+      "bytes": 601479,
+      "sha256": "261e05a69819111271b149793b1496c19c84840ff64a714efc1bb0bda26844ed"
+    },
+    {
+      "path": "race/racetracks_xml/5933b41fe3fad6c9.zmt.xml",
+      "bytes": 546339,
+      "sha256": "534933e63f4760ca3d9de14d43d12ca7f2e1658c551b498924e41f7087eb33ac"
+    },
+    {
+      "path": "race/racetracks_xml/5a4686c8ae4e8923.zmt.xml",
+      "bytes": 50335,
+      "sha256": "7a2de5c2756347447f1b80f97b171cbc52fe4f8f1a637411327452d8dbbfccf2"
+    },
+    {
+      "path": "race/racetracks_xml/60548e4156068072.zmt.xml",
+      "bytes": 193871,
+      "sha256": "6eb145e3d637f5f4d32e17c0c781a7d67a7e2a2a559f6c05046164c1bd7543b7"
+    },
+    {
+      "path": "race/racetracks_xml/628acaf91a9c54a6.zmt.xml",
+      "bytes": 534893,
+      "sha256": "78c16d615ed8b1c32d77a733fdb48df2f9d250b52c113eea20c4c740a0cbab4a"
+    },
+    {
+      "path": "race/racetracks_xml/66f3ebbee71e58f6.zmt.xml",
+      "bytes": 153439,
+      "sha256": "ef86fcd44bf1a93187b1e2979d8368a5bad722963523ae33de5c3dfedba80fc9"
+    },
+    {
+      "path": "race/racetracks_xml/673f88cec4208952.zmt.xml",
+      "bytes": 474087,
+      "sha256": "71d72601c6fe9c7fff5a3eda57bdb3f7769129fe320b05cc202d5d342e94ec87"
+    },
+    {
+      "path": "race/racetracks_xml/67d60748643c2489.zmt.xml",
+      "bytes": 930121,
+      "sha256": "cf6731a2c02c0b8653dd758f7ff4b87d1c6a4161baa0c100273b68311e3cb793"
+    },
+    {
+      "path": "race/racetracks_xml/6d752d5bb924d586.zmt.xml",
+      "bytes": 399143,
+      "sha256": "e8a0e72bcb2819dd293264d879d892392f5b283a322bb3e9ce13986c922f74d7"
+    },
+    {
+      "path": "race/racetracks_xml/6fbe3e76e551823f.zmt.xml",
+      "bytes": 944450,
+      "sha256": "0f27e8e4ab85c1102dc9107d89742a75a32cb220b90a17260caff71c981847c1"
+    },
+    {
+      "path": "race/racetracks_xml/6fc3122755e97b8e.zmt.xml",
+      "bytes": 179996,
+      "sha256": "6a118407c96079bbbd86bf96b94e135b126a4551ec55608abdda8d7000d00b31"
+    },
+    {
+      "path": "race/racetracks_xml/719d55a1025d7faf.zmt.xml",
+      "bytes": 681804,
+      "sha256": "02a83334da7a545af44b99888f88e31c48829377e820a9ec6acb099e072be908"
+    },
+    {
+      "path": "race/racetracks_xml/72ea11fa2bd2ca08.zmt.xml",
+      "bytes": 176240,
+      "sha256": "f94b5c3b0e60a23dcc801e0a436f80d82877082e11a4b20ca6febf18efe98d71"
+    },
+    {
+      "path": "race/racetracks_xml/75d3f14aa63fb4da.zmt.xml",
+      "bytes": 89949,
+      "sha256": "0207fd1f5d4aa7ad81daff804b6b360de57910de8dcc0a5aa75c6cd3222e1fdf"
+    },
+    {
+      "path": "race/racetracks_xml/768ba2093509a8e8.zmt.xml",
+      "bytes": 533494,
+      "sha256": "0eb60907c3c34a7747c1cc7a42b67e27d3fbffbab2aa1ce9dbd9df9499f98275"
+    },
+    {
+      "path": "race/racetracks_xml/78e7a3b284306aa6.zmt.xml",
+      "bytes": 774572,
+      "sha256": "e1f6a9710b6409fa1d37203cc7508a0545a2eb9c5cdd549e71fd5846b8554507"
+    },
+    {
+      "path": "race/racetracks_xml/79ff59a538b1e564.zmt.xml",
+      "bytes": 264341,
+      "sha256": "b9a97a2d9a4faa1c52238bc1b084012067ee5f3434e1d229d175d9eb929ba821"
+    },
+    {
+      "path": "race/racetracks_xml/7c27d04a807bdf86.zmt.xml",
+      "bytes": 406412,
+      "sha256": "33216926e9b65920ca37537b9f34159e38e1d758ed6d9ce2da55ed06e936a773"
+    },
+    {
+      "path": "race/racetracks_xml/806f82706741f63e.zmt.xml",
+      "bytes": 451134,
+      "sha256": "387704a934dea7a69c222900fc98ececdb7b98ec4a694453755d1e77557e1717"
+    },
+    {
+      "path": "race/racetracks_xml/82281f1702d6ec3c.zmt.xml",
+      "bytes": 148780,
+      "sha256": "a6b3fb34a8947bfd1ff56b73af2cc46b0c6036307337d97f95bddb8ed1f6865c"
+    },
+    {
+      "path": "race/racetracks_xml/8488a282ae7b4b0c.zmt.xml",
+      "bytes": 694107,
+      "sha256": "bc08b11e4a67e6ea1928b5eb6860a95c960a76fc22bfcdd69ad3b1a12950c56d"
+    },
+    {
+      "path": "race/racetracks_xml/84c0b534f6caea7d.zmt.xml",
+      "bytes": 431310,
+      "sha256": "0dcb65ed2c0c89f02e1e31c51c617b61cd2a4b88f7de673d05be6d42dfada55d"
+    },
+    {
+      "path": "race/racetracks_xml/84c1bad5660ed509.zmt.xml",
+      "bytes": 418001,
+      "sha256": "415719d88bdca9cf0f979dc97f648dad58122698e1cf3b6f46f7bd9f96fc86bb"
+    },
+    {
+      "path": "race/racetracks_xml/864e4257ea6f3045.zmt.xml",
+      "bytes": 310068,
+      "sha256": "98ff30e2a66bd5f27b860e45ba05f3aa54e413d8e217db20020db3b9f8d5b7ff"
+    },
+    {
+      "path": "race/racetracks_xml/8697a26cdf9dd747.zmt.xml",
+      "bytes": 151188,
+      "sha256": "547c80481d8ef25ee1a49b612d4a6adfbc14c239ccdcd634baa00a18cd881440"
+    },
+    {
+      "path": "race/racetracks_xml/87bbb4b800b13d67.zmt.xml",
+      "bytes": 612048,
+      "sha256": "854180e6b907262b5f4b95a28a092981a20cbf1fd102e5e348690f0588fef8ee"
+    },
+    {
+      "path": "race/racetracks_xml/8a5d238040e371d7.zmt.xml",
+      "bytes": 709282,
+      "sha256": "55e79ef4501aa06661a054582fadb5e5eeb21063ee733cb950188dc89a3fa90f"
+    },
+    {
+      "path": "race/racetracks_xml/8a73027d6af872c6.zmt.xml",
+      "bytes": 529533,
+      "sha256": "0e41161a9081cbdc46f6b3befa9e3c4f58a96bd5a8b30b860aae5a7f131631f7"
+    },
+    {
+      "path": "race/racetracks_xml/8b7f1cdccb8db893.zmt.xml",
+      "bytes": 307069,
+      "sha256": "dbe62599d22a84af60614681c51f332a792332293d5a88c0683d1e268abaff4f"
+    },
+    {
+      "path": "race/racetracks_xml/8b943bbb07bb736b.zmt.xml",
+      "bytes": 355084,
+      "sha256": "0d7db85d825deb1ae1f5bce457e8e590da00900e1632029478f7a650e0aa03ee"
+    },
+    {
+      "path": "race/racetracks_xml/8cd02f3a088d1af8.zmt.xml",
+      "bytes": 563873,
+      "sha256": "3e3baa2b80f2f9b3721576a88d6d881a8a3e4cce18717789ad3f7dc7009c4c3b"
+    },
+    {
+      "path": "race/racetracks_xml/8ce1b56092539ae2.zmt.xml",
+      "bytes": 470731,
+      "sha256": "38581b01a152790ae4f6efc15a71b7b504dd2a9190dadf1cd4ac879e062025a2"
+    },
+    {
+      "path": "race/racetracks_xml/8e75f1ec8fea60fa.zmt.xml",
+      "bytes": 455863,
+      "sha256": "b5fc72e257b1d1773f56caa162d587e6c9a1110cad9cd35d9afe04545e5b243a"
+    },
+    {
+      "path": "race/racetracks_xml/8efd1afe43cadafd.zmt.xml",
+      "bytes": 137814,
+      "sha256": "c28f952bf1ce231e79dbcd80cac15d99bfaa19db83f460b9e71948c575d716c2"
+    },
+    {
+      "path": "race/racetracks_xml/8f1bd6ce150d8c40.zmt.xml",
+      "bytes": 1127614,
+      "sha256": "5714d010493ef3aa197393dd58bc930d00497c02f496f789634cc29de51b439d"
+    },
+    {
+      "path": "race/racetracks_xml/8fdc0388507d1a8f.zmt.xml",
+      "bytes": 639022,
+      "sha256": "d5f9ef01447276dc09aaa15af35ba67d62d14612da293e6880268169f9ac0c34"
+    },
+    {
+      "path": "race/racetracks_xml/910186654339b08e.zmt.xml",
+      "bytes": 87271,
+      "sha256": "0a14051bc85cd6c944dcc179ee71a72718bc72c05fc4d6bb8cb857a81c5d8ec6"
+    },
+    {
+      "path": "race/racetracks_xml/9187dd18090c20cd.zmt.xml",
+      "bytes": 56681,
+      "sha256": "ecbb051db31fde685546ec04ffce83eb4fe41f4fba274c497417dab5a04ce5f8"
+    },
+    {
+      "path": "race/racetracks_xml/920bb8d8d2127622.zmt.xml",
+      "bytes": 46756,
+      "sha256": "08be15e4bd193a740a2e5d54c0625e31cd2c26b8965943c625d30a0654a33e36"
+    },
+    {
+      "path": "race/racetracks_xml/94c5862dcdc8c131.zmt.xml",
+      "bytes": 506048,
+      "sha256": "f58f312e1ddbdd8a955766f6b25cce804f39e018ead09565acffe6effd97d055"
+    },
+    {
+      "path": "race/racetracks_xml/98acce214adca48c.zmt.xml",
+      "bytes": 120564,
+      "sha256": "8e0801846bf68e170f17bf62dca88837290227c12c3a27fea8f662304d3815d3"
+    },
+    {
+      "path": "race/racetracks_xml/9d0756cb662aea93.zmt.xml",
+      "bytes": 201800,
+      "sha256": "9113c0b17f1ae142eaeee9eb6ae90573beb0076e26300f559324fbc97b975652"
+    },
+    {
+      "path": "race/racetracks_xml/9d9d1cad111a6158.zmt.xml",
+      "bytes": 572258,
+      "sha256": "1eacc9baf7e66451c0ceb8b9a6cb7766653b321a83e8609a6a4132b53d260b99"
+    },
+    {
+      "path": "race/racetracks_xml/a0a21b4fae1f629a.zmt.xml",
+      "bytes": 157708,
+      "sha256": "b0e6d510b09f26878ae206e7a9b7a1c1472494c6bb767248accb4f09279d2351"
+    },
+    {
+      "path": "race/racetracks_xml/a12c9c9a8f8c060a.zmt.xml",
+      "bytes": 120949,
+      "sha256": "4353b1c5ae17a84c6a33ba45b351e4e6de99f9131e2e2cb9ef1541ee84884ee1"
+    },
+    {
+      "path": "race/racetracks_xml/a1abd7cdb3c62247.zmt.xml",
+      "bytes": 195514,
+      "sha256": "6153777bd3e76a3dafcef5341ac87e91bcd36e6bd81b549ba68b87914ea0980e"
+    },
+    {
+      "path": "race/racetracks_xml/a2ed019f8dd7683d.zmt.xml",
+      "bytes": 198237,
+      "sha256": "a43643b9469b84e1a312504f34e8f51048c2e459ad09679a3f0c72a60ca6d57b"
+    },
+    {
+      "path": "race/racetracks_xml/a3e85a66c1d4f0fb.zmt.xml",
+      "bytes": 117379,
+      "sha256": "ffbdf1205eae74d1013e1f66bcdb38c63bfa0023274b564f21ec4a17f0fb40bd"
+    },
+    {
+      "path": "race/racetracks_xml/a86f3f9375f65b31.zmt.xml",
+      "bytes": 83789,
+      "sha256": "16f681128b8c9ea14a6e382f1faca414882fd886918bc424f2dc19616d7ef0d2"
+    },
+    {
+      "path": "race/racetracks_xml/a93581f389848d35.zmt.xml",
+      "bytes": 675484,
+      "sha256": "133060abab1babefea17c7dfe3d3a6d1e907fee49c9f81b78143e6daeff67036"
+    },
+    {
+      "path": "race/racetracks_xml/aa75593dc8b8e051.zmt.xml",
+      "bytes": 367971,
+      "sha256": "bd08a5add4aeb6c2a97a3074fe50e5f486bdcdebf8a9876b70e8b94676edc0e5"
+    },
+    {
+      "path": "race/racetracks_xml/aaf599eb7e8d42a2.zmt.xml",
+      "bytes": 442544,
+      "sha256": "39ef4880a31409ed0ce91fbc0be25fb5c33bb5f5ce255e227479c419a4c09c19"
+    },
+    {
+      "path": "race/racetracks_xml/ab5a8495e7cd49f2.zmt.xml",
+      "bytes": 215869,
+      "sha256": "25c16e75dcd510ca8e02c7f150588eca7f9e64a905207f4726c1ef06c7cfb96d"
+    },
+    {
+      "path": "race/racetracks_xml/abb6b9100a9654c8.zmt.xml",
+      "bytes": 313253,
+      "sha256": "8707be019f141d698397435a229e6622399b2de94ab6a833f3ed29659c337e3f"
+    },
+    {
+      "path": "race/racetracks_xml/ad0028ec63786dbb.zmt.xml",
+      "bytes": 475127,
+      "sha256": "7655e0cecd37ac1be42e01f4491a370a10364f4a73100256e74dd6e2fa5474fb"
+    },
+    {
+      "path": "race/racetracks_xml/ad5328d75ecdc41c.zmt.xml",
+      "bytes": 587444,
+      "sha256": "179c5135f4e4ca7b2ed5a56549b8f9cd6b6855705f5ba9773fdedb75bd745218"
+    },
+    {
+      "path": "race/racetracks_xml/ad5a6afed22a7262.zmt.xml",
+      "bytes": 143718,
+      "sha256": "72b5f24425bb4f08f2f1ed62eae2b45f67607fcebacd5e1a74fd56f34508f168"
+    },
+    {
+      "path": "race/racetracks_xml/ade5f39c92aab6f1.zmt.xml",
+      "bytes": 57377,
+      "sha256": "6e4815ce9e7db5deae8b4964cf882ea6983bcc4a4d50edb663c639c157d92b10"
+    },
+    {
+      "path": "race/racetracks_xml/b412696cd724d14f.zmt.xml",
+      "bytes": 150639,
+      "sha256": "5600fe37ecb3035e35c19f8ded470706f7316d3d82ac8f49a39a22ecbb0ab76b"
+    },
+    {
+      "path": "race/racetracks_xml/b4a92a014c4cd86b.zmt.xml",
+      "bytes": 197183,
+      "sha256": "cac8d63833311865db6bc9ac8cf928fc0b70c7f615d893095faaa11c0ad6dce9"
+    },
+    {
+      "path": "race/racetracks_xml/b8267e1cd41ccfaa.zmt.xml",
+      "bytes": 139444,
+      "sha256": "b842505e9adb2ffcd8eada2ffe9c7417fbb9ffdf612a5606a666040e7b33bc57"
+    },
+    {
+      "path": "race/racetracks_xml/b82d641180342f2d.zmt.xml",
+      "bytes": 499576,
+      "sha256": "5ace88e0e9d1fbcbe7bf65e1a6f6c5887a2f14b29b6887052adaeeb13eddc3bd"
+    },
+    {
+      "path": "race/racetracks_xml/ba4a3bd3d3ca9bc1.zmt.xml",
+      "bytes": 273603,
+      "sha256": "9454013a54e1137852dac2b6a7f3b562843cb8bf741cf0a5012fd6256463de8f"
+    },
+    {
+      "path": "race/racetracks_xml/ba9a5453da9b2f2f.zmt.xml",
+      "bytes": 53697,
+      "sha256": "dad6109aa3700c4000c2fcc8e879739f0aa57a7feca8c1bb07e5f833b058b561"
+    },
+    {
+      "path": "race/racetracks_xml/bd2a0386e3e70200.zmt.xml",
+      "bytes": 1040271,
+      "sha256": "1750a82e0f2277bc56e1c3571b953f7f449967041c0233f719168219f2dd02de"
+    },
+    {
+      "path": "race/racetracks_xml/bf6bf0588df46b59.zmt.xml",
+      "bytes": 157601,
+      "sha256": "4cb8fffeef7737a7a1f630543f54cf773edfb3633545ec0958ce979cf5932c83"
+    },
+    {
+      "path": "race/racetracks_xml/c0d8816a23d6ea47.zmt.xml",
+      "bytes": 239973,
+      "sha256": "bcbc16b4d63ce499b26a09cbd114c09cc659c14459752920af40273417f14c56"
+    },
+    {
+      "path": "race/racetracks_xml/c14ab0b400481e7b.zmt.xml",
+      "bytes": 197402,
+      "sha256": "f0f5c991aabaff0a70d11eaeed6dacc785283afdc2ada1fa220b139390d3435a"
+    },
+    {
+      "path": "race/racetracks_xml/c418110677ef1965.zmt.xml",
+      "bytes": 1138053,
+      "sha256": "3c3a0838cd34ef5989e26e030f36437f6d11451e288cce7233a39ea637fbc3df"
+    },
+    {
+      "path": "race/racetracks_xml/c588040095f1d630.zmt.xml",
+      "bytes": 122045,
+      "sha256": "d672ec9d772fd2bc23725f129c01c11dd60fc16f536e356a51a2d8593c52995f"
+    },
+    {
+      "path": "race/racetracks_xml/c6d364a5e8118cfc.zmt.xml",
+      "bytes": 114005,
+      "sha256": "49afbaeebcc94c933d8c57a6f4a209e82d38eafa62b5916cb644beba5d427479"
+    },
+    {
+      "path": "race/racetracks_xml/c826d62bec14fe2d.zmt.xml",
+      "bytes": 138730,
+      "sha256": "ecc181f4bac9aea1aa9a6703806d078d7f266dc9956324177ca22af0dcdc0939"
+    },
+    {
+      "path": "race/racetracks_xml/d09b9023dad3dcc2.zmt.xml",
+      "bytes": 64080,
+      "sha256": "ca1bf71849562a0bc96f3287063b8d3761d69026ef7c0d285d6e502707eac0aa"
+    },
+    {
+      "path": "race/racetracks_xml/d201a080f541e53b.zmt.xml",
+      "bytes": 651373,
+      "sha256": "a182fff4a4d5f46520698cf15706cfd19ccfa7648e76c50b17e7489395cee50a"
+    },
+    {
+      "path": "race/racetracks_xml/d40cd1053e9e245f.zmt.xml",
+      "bytes": 2533,
+      "sha256": "824b79d50de4cd4f9eab24257782f9ca6334770d290e8f90783908b1de8616f5"
+    },
+    {
+      "path": "race/racetracks_xml/d449f8733744b19f.zmt.xml",
+      "bytes": 828125,
+      "sha256": "12f64d6d10e9c3026a40f32d8b1588a1e50c2c750d6daa12d11880629f4dba23"
+    },
+    {
+      "path": "race/racetracks_xml/d57916630e0e66ab.zmt.xml",
+      "bytes": 536229,
+      "sha256": "3c263664f4eb22b9f5e13b55732a50ed86585b2d9c0d330cdb3324f9b97e36ff"
+    },
+    {
+      "path": "race/racetracks_xml/d631b06f58fd7e76.zmt.xml",
+      "bytes": 124282,
+      "sha256": "7070ab101f1a004ed03c36c7ae8ae10ac9c155b44473e1c0bbc9472b8057a190"
+    },
+    {
+      "path": "race/racetracks_xml/daed126c6a105a33.zmt.xml",
+      "bytes": 167965,
+      "sha256": "d2855264bb936e4682007cb8d7e75ca5d98aa93cb7801d68e5f90a38d7c9a127"
+    },
+    {
+      "path": "race/racetracks_xml/dd4b98c7a5391882.zmt.xml",
+      "bytes": 124350,
+      "sha256": "9e84ac12a29d4ef42484ea50d760975e9a01862a0cf92404f1a2dfa4b5cf0a72"
+    },
+    {
+      "path": "race/racetracks_xml/dd99990caeb82500.zmt.xml",
+      "bytes": 168201,
+      "sha256": "52db5da709f8889ce7186527acafe392fbd5bb6c0b4bf85929ca15eccabed309"
+    },
+    {
+      "path": "race/racetracks_xml/e5608470457a9fdf.zmt.xml",
+      "bytes": 190490,
+      "sha256": "8f752b0bf65490008b8bd6d9613946ebc79b75872bb7dc11d4c8d2280bf35fcf"
+    },
+    {
+      "path": "race/racetracks_xml/e7f7bddaea17d238.zmt.xml",
+      "bytes": 273784,
+      "sha256": "17ec78447d19333f57ac01dc6f43a1f2b7cfd0b437ce2e305625e635b913256d"
+    },
+    {
+      "path": "race/racetracks_xml/ea05bb5a0c50135b.zmt.xml",
+      "bytes": 435603,
+      "sha256": "7449f4cab1e7dec324754a4df3584e65c766387e97a584a264b1fd0489c7f171"
+    },
+    {
+      "path": "race/racetracks_xml/eb44a8a54c04dbdd.zmt.xml",
+      "bytes": 812231,
+      "sha256": "cf9e1a57793d9d2b574df42af368afabc57da238e29918d8c3d99fa297b942b9"
+    },
+    {
+      "path": "race/racetracks_xml/ed424e690d230b4a.zmt.xml",
+      "bytes": 268058,
+      "sha256": "df01ad1a702b0fec853a78982fbe0584b704322c2c9231e389e5d1eaeb6324c5"
+    },
+    {
+      "path": "race/racetracks_xml/ee6a96ef081dbb25.zmt.xml",
+      "bytes": 107272,
+      "sha256": "03e2d33b162339ed70280f74cb3727db684ce5716be16971407eebfa074251a7"
+    },
+    {
+      "path": "race/racetracks_xml/eee24694be70ce95.zmt.xml",
+      "bytes": 108139,
+      "sha256": "5a97d68ba06c80dd7b36f00e44c917d0a29013266917e76ed3c4c0326e777b52"
+    },
+    {
+      "path": "race/racetracks_xml/efcdcf62f83d5dab.zmt.xml",
+      "bytes": 139073,
+      "sha256": "525fe130b9fe7b7d748308c5cc86d2415760c2fe459a0627194dc301f9cd62b2"
+    },
+    {
+      "path": "race/racetracks_xml/f03c21e78d769f61.zmt.xml",
+      "bytes": 81858,
+      "sha256": "15de8897e9e45d398ac28986997517f08a7c54c2a009370e2962aaf26babdf18"
+    },
+    {
+      "path": "race/racetracks_xml/f458f1e781c19469.zmt.xml",
+      "bytes": 113744,
+      "sha256": "e518e0ee799f812037fe013822fc0796b3974d7637aa4acae054cd7085103c04"
+    },
+    {
+      "path": "race/racetracks_xml/f62a3f1f9c10ffbf.zmt.xml",
+      "bytes": 227276,
+      "sha256": "d187cc6f181927321675404c761bb7a8bff258e82e3141c920e24c28ecc3648f"
+    },
+    {
+      "path": "race/racetracks_xml/f687cc36ec2c50ca.zmt.xml",
+      "bytes": 25950,
+      "sha256": "7e2ce74f4070ee4292ad0e8ea0334341aac43f4b53e224a6d95e5dce71939ef5"
+    },
+    {
+      "path": "race/racetracks_xml/f6f4fa768e65502d.zmt.xml",
+      "bytes": 299340,
+      "sha256": "9e60abaaef7d95a1af1b8b4af832b23abd5f607912f0e527c18b528b74d07670"
+    },
+    {
+      "path": "race/racetracks_xml/fb87e4bd7d906c69.zmt.xml",
+      "bytes": 53807,
+      "sha256": "48b4b139af9d001e87fcc783d58c4df2428b6b22261be989ba655f280d86ef48"
+    },
+    {
+      "path": "race/racetracks_xml/fc057b1a12010cdc.zmt.xml",
+      "bytes": 1264080,
+      "sha256": "d4a207102633f41baedbba8129812501f3c8314b0a1403419fe29da48211d50d"
+    },
+    {
+      "path": "race/racetracks_xml/fff61a405a944c33.zmt.xml",
+      "bytes": 84018,
+      "sha256": "6f9fb94f71d5ab3924558c443c91d96f2e28b3521b5aeb7048db4bc58b8aa66d"
+    },
+    {
+      "path": "race/racetracks_xml/fffff969b1dae076.zmt.xml",
+      "bytes": 577177,
+      "sha256": "26a2ada2a767d6dfc39ed0ab14530660f6fcbfa11dd68a84f9f549575fd4780e"
     },
     {
       "path": "race/waypoint_recordings/002.zmt.xml",
@@ -6694,8 +8096,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8497,
-      "sha256": "35826d45fa5091648ff5135c395eea9983bff0e903edba25244c139a801caef0"
+      "bytes": 8499,
+      "sha256": "360baff8a18b695eaf8495b606b62d0c72becb6be478c2a6317cb8c2b427817e"
     },
     {
       "path": "tools/analyze_game_navmesh.py",
@@ -6713,9 +8115,24 @@
       "sha256": "819dbb7eff422400c7ae3c26ac90421893f38cdf76ea90241943dc5b45e0ac69"
     },
     {
+      "path": "tools/compare_racetrack_catalog.py",
+      "bytes": 3896,
+      "sha256": "108806e62cbed95ee961723f49979d4c337aad55c876d6d44c30c3f368384bc4"
+    },
+    {
+      "path": "tools/extract_game_racetracks.py",
+      "bytes": 17678,
+      "sha256": "5c573382766da98dd86f2cd2a4fc6b851241fe678818d2cc8be621dbb59d897a"
+    },
+    {
       "path": "tools/extract_game_track_seeds.py",
       "bytes": 13918,
       "sha256": "8e29163d1bdc08462b7d7b50d38c3c0daaf1ae7a587ff971f401713deb35b9af"
+    },
+    {
+      "path": "tools/extract_race_menu_catalog.py",
+      "bytes": 6943,
+      "sha256": "9e3d83dfcf66f595552f1285b0eb4a8d88f93dd51c72ba43032504d259e6f5b7"
     }
   ]
 }

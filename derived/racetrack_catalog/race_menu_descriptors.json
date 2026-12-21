@@ -1,0 +1,430 @@
+{
+  "schema": "gta6-race-menu-descriptors-v1",
+  "source": "scr_act_race program 0x3B87E6A5, decompiled function f_2308c",
+  "method": "Follow temporary string/value assignments around writes to menu record fields; two pointer-resolved demolition records are completed from their adjacent constants.",
+  "caveat": "These are menu descriptors, not a one-to-one geometry resource table. descriptor_id and unknown_numeric semantics are not decoded. Elimination entries omit some display fields in the listing.",
+  "descriptor_count": 41,
+  "events_with_courses": {
+    "Ambrosia Raceway": [
+      "Figure 8",
+      "Oval"
+    ],
+    "Animal Crackers": [
+      "Mountainside",
+      "Farm Tour",
+      "Landfill",
+      "Red Canyon Run",
+      "Golf Tour",
+      "Wetlands Circuit",
+      "Strip Mine",
+      "Log Jam"
+    ],
+    "Gellhorn Raceway - Keep It PG": [
+      "Intermediate Loop CCW",
+      "Short Loop",
+      "Rallycross Loop",
+      "Long Loop",
+      "Basic Loop"
+    ],
+    "Gellhorn Raceway - Superbikes": [
+      "Long Loop CCW",
+      "Short Loop CCW",
+      "Full Loop CCW"
+    ],
+    "Gellhorn Raceway - Supercars": [
+      "Full Loop",
+      "Basic Loop CCW",
+      "Intermediate Loop"
+    ],
+    "Hit 'n' Run VC": [
+      "Little Cuba Run",
+      "Shoreline",
+      "Port Cruise",
+      "Rialto Run",
+      "Airport Run",
+      "Mural Tour",
+      "Beach Blast",
+      "The Tunnel",
+      "Freeway Run"
+    ],
+    "Thrillbilly Mud Club - Dirt Track": [
+      "Trash Dash",
+      "Big Mud",
+      "Dirt Slam",
+      "Hog Hustle",
+      "Trash Dash",
+      "Muck Scramble",
+      "Sludge Rush"
+    ],
+    "Thrillbilly Mud Club - Oval": [
+      "Skid Loop",
+      "Figure 8 Blitz"
+    ]
+  },
+  "descriptors": [
+    {
+      "source_line_offset_in_function": 83,
+      "venue_or_series": "La Perle",
+      "unknown_numeric": 1,
+      "event": "Hit 'n' Run VC",
+      "course_or_track": "Little Cuba Run",
+      "format": "Single-Lap Race",
+      "descriptor_id": 1660710153
+    },
+    {
+      "source_line_offset_in_function": 122,
+      "venue_or_series": "Supercar Races",
+      "unknown_numeric": 2,
+      "event": "Gellhorn Raceway - Supercars",
+      "course_or_track": "Full Loop",
+      "format": "Multi-Lap Race",
+      "descriptor_id": -1176503726
+    },
+    {
+      "source_line_offset_in_function": 205,
+      "venue_or_series": "Demolition Races",
+      "unknown_numeric": 2,
+      "descriptor_id": -64783868,
+      "event": "Ambrosia Raceway",
+      "course_or_track": "Figure 8",
+      "format": "Demolition Race"
+    },
+    {
+      "source_line_offset_in_function": 251,
+      "venue_or_series": "Keep It PG Races",
+      "unknown_numeric": 2,
+      "event": "Gellhorn Raceway - Keep It PG",
+      "course_or_track": "Intermediate Loop CCW",
+      "format": "Multi-Lap Race",
+      "descriptor_id": 742448922
+    },
+    {
+      "source_line_offset_in_function": 314,
+      "venue_or_series": "Redshaw's",
+      "unknown_numeric": 1,
+      "event": "Animal Crackers",
+      "course_or_track": "Mountainside",
+      "format": "Point-to-Point Race",
+      "descriptor_id": -1785379668
+    },
+    {
+      "source_line_offset_in_function": 358,
+      "venue_or_series": "Superbike Races",
+      "unknown_numeric": 2,
+      "event": "Gellhorn Raceway - Superbikes",
+      "course_or_track": "Long Loop CCW",
+      "format": "Multi-Lap Race",
+      "descriptor_id": -1428857795
+    },
+    {
+      "source_line_offset_in_function": 426,
+      "venue_or_series": "Salton",
+      "unknown_numeric": 1,
+      "event": "Hit 'n' Run VC",
+      "course_or_track": "Shoreline",
+      "format": "Point-to-Point Race",
+      "descriptor_id": -933461934
+    },
+    {
+      "source_line_offset_in_function": 618,
+      "venue_or_series": "Gloriana Key",
+      "unknown_numeric": 1,
+      "event": "Hit 'n' Run VC",
+      "course_or_track": "Port Cruise",
+      "format": "Single-Lap Race",
+      "descriptor_id": 484008132
+    },
+    {
+      "source_line_offset_in_function": 649,
+      "venue_or_series": "Dirt Track Races",
+      "unknown_numeric": 2,
+      "descriptor_id": 966321900,
+      "event": "Thrillbilly Mud Club - Dirt Track",
+      "course_or_track": "Trash Dash",
+      "format": "Multi-Lap Race"
+    },
+    {
+      "source_line_offset_in_function": 701,
+      "venue_or_series": "Supercar Races",
+      "unknown_numeric": 2,
+      "event": "Gellhorn Raceway - Supercars",
+      "course_or_track": "Basic Loop CCW",
+      "format": "Multi-Lap Race",
+      "descriptor_id": -1769262167
+    },
+    {
+      "source_line_offset_in_function": 746,
+      "venue_or_series": "Superbike Races",
+      "unknown_numeric": 2,
+      "event": "Gellhorn Raceway - Superbikes",
+      "course_or_track": "Short Loop CCW",
+      "format": "Multi-Lap Race",
+      "descriptor_id": 971995767
+    },
+    {
+      "source_line_offset_in_function": 782,
+      "venue_or_series": "Supercar Races",
+      "unknown_numeric": 2,
+      "event": "Gellhorn Raceway - Supercars",
+      "course_or_track": "Intermediate Loop",
+      "format": "Multi-Lap Race",
+      "descriptor_id": 1078986548
+    },
+    {
+      "source_line_offset_in_function": 834,
+      "venue_or_series": "Keep It PG Races",
+      "unknown_numeric": 2,
+      "event": "Gellhorn Raceway - Keep It PG",
+      "course_or_track": "Short Loop",
+      "format": "Multi-Lap Race",
+      "descriptor_id": -1084979909
+    },
+    {
+      "source_line_offset_in_function": 939,
+      "venue_or_series": "Ocean Beach",
+      "unknown_numeric": 1,
+      "event": "Hit 'n' Run VC",
+      "course_or_track": "Rialto Run",
+      "format": "Single-Lap Race",
+      "descriptor_id": -661870297
+    },
+    {
+      "source_line_offset_in_function": 1058,
+      "venue_or_series": "Salton",
+      "unknown_numeric": 1,
+      "event": "Hit 'n' Run VC",
+      "course_or_track": "Airport Run",
+      "format": "Point-to-Point Race",
+      "descriptor_id": 1018241151
+    },
+    {
+      "source_line_offset_in_function": 1138,
+      "venue_or_series": "Grayson",
+      "unknown_numeric": 1,
+      "event": "Animal Crackers",
+      "course_or_track": "Farm Tour",
+      "format": "Single-Lap Race",
+      "descriptor_id": 1376730529
+    },
+    {
+      "source_line_offset_in_function": 1174,
+      "venue_or_series": "Dirt Track Races",
+      "unknown_numeric": 2,
+      "descriptor_id": 1002568206,
+      "event": "Thrillbilly Mud Club - Dirt Track",
+      "course_or_track": "Big Mud",
+      "format": "Single-Lap Race"
+    },
+    {
+      "source_line_offset_in_function": 1271,
+      "venue_or_series": "La Perle",
+      "unknown_numeric": 1,
+      "event": "Hit 'n' Run VC",
+      "course_or_track": "Mural Tour",
+      "format": "Single-Lap Race",
+      "descriptor_id": -934496340
+    },
+    {
+      "source_line_offset_in_function": 1307,
+      "venue_or_series": "Dirt Track Races",
+      "unknown_numeric": 2,
+      "descriptor_id": 356887830,
+      "event": "Thrillbilly Mud Club - Dirt Track",
+      "course_or_track": "Dirt Slam",
+      "format": "Multi-Lap Race"
+    },
+    {
+      "source_line_offset_in_function": 1389,
+      "venue_or_series": "Ocean Beach",
+      "unknown_numeric": 1,
+      "event": "Hit 'n' Run VC",
+      "course_or_track": "Beach Blast",
+      "format": "Multi-Lap Race",
+      "descriptor_id": 903865292
+    },
+    {
+      "source_line_offset_in_function": 1644,
+      "venue_or_series": "Demolition Races",
+      "unknown_numeric": 2,
+      "descriptor_id": -321533447,
+      "event": "Ambrosia Raceway",
+      "course_or_track": "Oval",
+      "format": "Demolition Race"
+    },
+    {
+      "source_line_offset_in_function": 1731,
+      "venue_or_series": "Gloriana Key",
+      "unknown_numeric": 1,
+      "event": "Hit 'n' Run VC",
+      "course_or_track": "The Tunnel",
+      "format": "Point-to-Point Race",
+      "descriptor_id": 1173172971
+    },
+    {
+      "source_line_offset_in_function": 1773,
+      "venue_or_series": "Dirt Track Races",
+      "unknown_numeric": 2,
+      "descriptor_id": 1212748572,
+      "event": "Thrillbilly Mud Club - Dirt Track",
+      "course_or_track": "Hog Hustle",
+      "format": "Multi-Lap Race"
+    },
+    {
+      "source_line_offset_in_function": 1831,
+      "venue_or_series": "Keep It PG Races",
+      "unknown_numeric": 2,
+      "event": "Gellhorn Raceway - Keep It PG",
+      "course_or_track": "Rallycross Loop",
+      "format": "Multi-Lap Race",
+      "descriptor_id": -1974302617
+    },
+    {
+      "source_line_offset_in_function": 1860,
+      "venue_or_series": "Dirt Track Races",
+      "unknown_numeric": 2,
+      "descriptor_id": -8420982,
+      "event": "Thrillbilly Mud Club - Dirt Track",
+      "course_or_track": "Trash Dash",
+      "format": "Multi-Lap Race"
+    },
+    {
+      "source_line_offset_in_function": 1939,
+      "venue_or_series": "Elimination Races",
+      "unknown_numeric": 2,
+      "course_or_track": "Oval",
+      "descriptor_id": -1133593691
+    },
+    {
+      "source_line_offset_in_function": 2007,
+      "venue_or_series": "Elimination Races",
+      "unknown_numeric": 2,
+      "descriptor_id": -167727416
+    },
+    {
+      "source_line_offset_in_function": 2097,
+      "venue_or_series": "Salton",
+      "unknown_numeric": 1,
+      "event": "Hit 'n' Run VC",
+      "course_or_track": "Freeway Run",
+      "format": "Point-to-Point Race",
+      "descriptor_id": -1172399280
+    },
+    {
+      "source_line_offset_in_function": 2167,
+      "venue_or_series": "Big Pine",
+      "unknown_numeric": 1,
+      "event": "Animal Crackers",
+      "course_or_track": "Landfill",
+      "format": "Point-to-Point Race",
+      "descriptor_id": -598874355
+    },
+    {
+      "source_line_offset_in_function": 2205,
+      "venue_or_series": "Dirt Track Races",
+      "unknown_numeric": 2,
+      "descriptor_id": 2055796635,
+      "event": "Thrillbilly Mud Club - Dirt Track",
+      "course_or_track": "Muck Scramble",
+      "format": "Single-Lap Race"
+    },
+    {
+      "source_line_offset_in_function": 2288,
+      "venue_or_series": "Grayson",
+      "unknown_numeric": 1,
+      "event": "Animal Crackers",
+      "course_or_track": "Red Canyon Run",
+      "format": "Point-to-Point Race",
+      "descriptor_id": 983020180
+    },
+    {
+      "source_line_offset_in_function": 2334,
+      "venue_or_series": "Keep It PG Races",
+      "unknown_numeric": 2,
+      "event": "Gellhorn Raceway - Keep It PG",
+      "course_or_track": "Long Loop",
+      "format": "Multi-Lap Race",
+      "descriptor_id": -491303936
+    },
+    {
+      "source_line_offset_in_function": 2391,
+      "venue_or_series": "Ranchers",
+      "unknown_numeric": 1,
+      "event": "Animal Crackers",
+      "course_or_track": "Golf Tour",
+      "format": "Point-to-Point Race",
+      "descriptor_id": 104807151
+    },
+    {
+      "source_line_offset_in_function": 2473,
+      "venue_or_series": "Big Pine",
+      "unknown_numeric": 1,
+      "event": "Animal Crackers",
+      "course_or_track": "Wetlands Circuit",
+      "format": "Multi-Lap Race",
+      "descriptor_id": 771296998
+    },
+    {
+      "source_line_offset_in_function": 2565,
+      "venue_or_series": "Redshaw's",
+      "unknown_numeric": 1,
+      "event": "Animal Crackers",
+      "course_or_track": "Strip Mine",
+      "format": "Single-Lap Race",
+      "descriptor_id": -218696144
+    },
+    {
+      "source_line_offset_in_function": 2620,
+      "venue_or_series": "Keep It PG Races",
+      "unknown_numeric": 2,
+      "event": "Gellhorn Raceway - Keep It PG",
+      "course_or_track": "Basic Loop",
+      "format": "Multi-Lap Race",
+      "descriptor_id": -846585434
+    },
+    {
+      "source_line_offset_in_function": 2658,
+      "venue_or_series": "Oval Track Races",
+      "unknown_numeric": 2,
+      "descriptor_id": -373326432,
+      "event": "Thrillbilly Mud Club - Oval",
+      "course_or_track": "Skid Loop",
+      "format": "Multi-Lap Race"
+    },
+    {
+      "source_line_offset_in_function": 2803,
+      "venue_or_series": "Ranchers",
+      "unknown_numeric": 1,
+      "event": "Animal Crackers",
+      "course_or_track": "Log Jam",
+      "format": "Point-to-Point Race",
+      "descriptor_id": -1452211868
+    },
+    {
+      "source_line_offset_in_function": 2845,
+      "venue_or_series": "Superbike Races",
+      "unknown_numeric": 2,
+      "event": "Gellhorn Raceway - Superbikes",
+      "course_or_track": "Full Loop CCW",
+      "format": "Multi-Lap Race",
+      "descriptor_id": 391755084
+    },
+    {
+      "source_line_offset_in_function": 2881,
+      "venue_or_series": "Dirt Track Races",
+      "unknown_numeric": 2,
+      "descriptor_id": -1825036039,
+      "event": "Thrillbilly Mud Club - Dirt Track",
+      "course_or_track": "Sludge Rush",
+      "format": "Multi-Lap Race"
+    },
+    {
+      "source_line_offset_in_function": 2928,
+      "venue_or_series": "Oval Track Races",
+      "unknown_numeric": 2,
+      "descriptor_id": 328126782,
+      "event": "Thrillbilly Mud Club - Oval",
+      "course_or_track": "Figure 8 Blitz",
+      "format": "Multi-Lap Race"
+    }
+  ]
+}

@@ -1,0 +1,1578 @@
+{
+  "schema": "gta6-race-script-localization-v1",
+  "source": "data.rpf/data/lang/american_final.rpf exported via vicerpf lang export; entries whose label hash is referenced as a decoded constant in scr_act_race",
+  "script_constant_hashes": 314,
+  "matched_entries": 314,
+  "entries": [
+    {
+      "label_hash": "0x000F1BCE",
+      "table": "global.zldbmt",
+      "text": "The Tunnel"
+    },
+    {
+      "label_hash": "0x025F4F0D",
+      "table": "global.zldbmt",
+      "text": "Oval Trial"
+    },
+    {
+      "label_hash": "0x02EA66E9",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Bustin' Out!"
+    },
+    {
+      "label_hash": "0x03C1EDF1",
+      "table": "global.zldbmt",
+      "text": "Gellhorn Raceway - Keep It PG"
+    },
+    {
+      "label_hash": "0x042F3891",
+      "table": "global.zldbmt",
+      "text": "Oval"
+    },
+    {
+      "label_hash": "0x049DE3FB",
+      "table": "global.zldbmt",
+      "text": "Gellhorn Raceway - Supercars"
+    },
+    {
+      "label_hash": "0x050B44DA",
+      "table": "global.zldbmt",
+      "text": "Ranchers"
+    },
+    {
+      "label_hash": "0x050F99B9",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Go through a ~o~checkpoint~s~ to make another attempt"
+    },
+    {
+      "label_hash": "0x066DDF78",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Go through a ~o~checkpoint~s~ to start the challenge"
+    },
+    {
+      "label_hash": "0x07014BF6",
+      "table": "global.zldbmt",
+      "text": "Single-Lap Race"
+    },
+    {
+      "label_hash": "0x0805FD4F",
+      "table": "global.zldbmt",
+      "text": "Gellhorn Raceway - Keep It PG"
+    },
+    {
+      "label_hash": "0x0853EB64",
+      "table": "global.zldbmt",
+      "text": "Trash Dash"
+    },
+    {
+      "label_hash": "0x09F8E7C5",
+      "table": "global.zldbmt",
+      "text": "Redshaw's"
+    },
+    {
+      "label_hash": "0x0A6FC9CB",
+      "table": "global.zldbmt",
+      "text": "Port Cruise"
+    },
+    {
+      "label_hash": "0x0BBB576F",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Mid Bertha!"
+    },
+    {
+      "label_hash": "0x0C312291",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Lil Ramp!"
+    },
+    {
+      "label_hash": "0x0E6A6A90",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0x0ECE52CE",
+      "table": "global.zldbmt",
+      "text": "Hill Climb Trial"
+    },
+    {
+      "label_hash": "0x1009458D",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Teagan Wright"
+    },
+    {
+      "label_hash": "0x103F9836",
+      "table": "global.zldbmt",
+      "text": "The Tunnel"
+    },
+    {
+      "label_hash": "0x106969A4",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0x108FCE96",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Speak to the ~o~racer~s~"
+    },
+    {
+      "label_hash": "0x10B30F58",
+      "table": "global.zldbmt",
+      "text": "Skid Loop"
+    },
+    {
+      "label_hash": "0x119F1244",
+      "table": "global.zldbmt",
+      "text": "Helmet"
+    },
+    {
+      "label_hash": "0x11D99259",
+      "table": "77130ad2d97982f0.zldbmt",
+      "text": "Race to the ~o~finish line~s~"
+    },
+    {
+      "label_hash": "0x11DCEE01",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Swamp Run - Challenge"
+    },
+    {
+      "label_hash": "0x12C461AD",
+      "table": "global.zldbmt",
+      "text": "Rallycross Loop"
+    },
+    {
+      "label_hash": "0x1324C9DA",
+      "table": "5d9e90b6d1695111.zldbmt",
+      "text": "Full Engine"
+    },
+    {
+      "label_hash": "0x156E1ACA",
+      "table": "global.zldbmt",
+      "text": "Short Loop"
+    },
+    {
+      "label_hash": "0x15A914E9",
+      "table": "global.zldbmt",
+      "text": "Animal Crackers"
+    },
+    {
+      "label_hash": "0x163C6382",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "You are about to abandon the challenge. Return to the challenge area."
+    },
+    {
+      "label_hash": "0x16504679",
+      "table": "global.zldbmt",
+      "text": "Hog Hustle"
+    },
+    {
+      "label_hash": "0x16608775",
+      "table": "global.zldbmt",
+      "text": "Hog Hustle"
+    },
+    {
+      "label_hash": "0x171AF3A0",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Ambrosia"
+    },
+    {
+      "label_hash": "0x175BAD25",
+      "table": "global.zldbmt",
+      "text": "Point-to-Point Race"
+    },
+    {
+      "label_hash": "0x1773E809",
+      "table": "global.zldbmt",
+      "text": "Shoreline"
+    },
+    {
+      "label_hash": "0x18066C56",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "High-Rise!"
+    },
+    {
+      "label_hash": "0x19585871",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Bridge Time!"
+    },
+    {
+      "label_hash": "0x1961D90A",
+      "table": "global.zldbmt",
+      "text": "Basic Loop"
+    },
+    {
+      "label_hash": "0x1B03AFDE",
+      "table": "global.zldbmt",
+      "text": "Elimination Races"
+    },
+    {
+      "label_hash": "0x1B65829B",
+      "table": "global.zldbmt",
+      "text": "Beach Blast"
+    },
+    {
+      "label_hash": "0x1BC0104D",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0x1C5336F4",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Beau Carson"
+    },
+    {
+      "label_hash": "0x1C6141EA",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Floyd Martin"
+    },
+    {
+      "label_hash": "0x1D319B48",
+      "table": "global.zldbmt",
+      "text": "A lengthy race with sweeping turns and fast straights."
+    },
+    {
+      "label_hash": "0x1D4B5FA2",
+      "table": "global.zldbmt",
+      "text": "HS - Route 2"
+    },
+    {
+      "label_hash": "0x1DC953B4",
+      "table": "global.zldbmt",
+      "text": "Oval"
+    },
+    {
+      "label_hash": "0x1E90622C",
+      "table": "global.zldbmt",
+      "text": "Win Cash at Boone Speedway"
+    },
+    {
+      "label_hash": "0x20B46A09",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Wait for the countdown"
+    },
+    {
+      "label_hash": "0x20F1EE7F",
+      "table": "global.zldbmt",
+      "text": "Rialto Run"
+    },
+    {
+      "label_hash": "0x22A18A7A",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Wade Howard"
+    },
+    {
+      "label_hash": "0x23047387",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Get on a bike to attempt the challenge"
+    },
+    {
+      "label_hash": "0x23106519",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0x234410B4",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Ricky \"Big Rick\""
+    },
+    {
+      "label_hash": "0x23BE926E",
+      "table": "global.zldbmt",
+      "text": "Landfill"
+    },
+    {
+      "label_hash": "0x2525FD7B",
+      "table": "global.zldbmt",
+      "text": "Demolition Race"
+    },
+    {
+      "label_hash": "0x29085EAF",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Stop before the start line to attempt the Drag Strip time trial"
+    },
+    {
+      "label_hash": "0x2911749B",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Beat the lap time of 1 minute"
+    },
+    {
+      "label_hash": "0x2933AD1B",
+      "table": "global.zldbmt",
+      "text": "Muck Scramble"
+    },
+    {
+      "label_hash": "0x29EBE70A",
+      "table": "global.zldbmt",
+      "text": "Motocross Stunt Run"
+    },
+    {
+      "label_hash": "0x29FFA7A0",
+      "table": "global.zldbmt",
+      "text": "Landfill"
+    },
+    {
+      "label_hash": "0x2A69A5D1",
+      "table": "global.zldbmt",
+      "text": "Single-Lap Race"
+    },
+    {
+      "label_hash": "0x2B47DD67",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Welcome to the Swamp!"
+    },
+    {
+      "label_hash": "0x2B7C98DD",
+      "table": "global.zldbmt",
+      "text": "La Perle"
+    },
+    {
+      "label_hash": "0x2C20F3E9",
+      "table": "global.zldbmt",
+      "text": "Freeway Run"
+    },
+    {
+      "label_hash": "0x2D20CC1D",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Cross the start line to attempt the Oval time trial"
+    },
+    {
+      "label_hash": "0x31886CD6",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0x31ABE428",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Get some air to attempt the Air Time challenge"
+    },
+    {
+      "label_hash": "0x329167BC",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0x32A92202",
+      "table": "global.zldbmt",
+      "text": "Check Out the Car Meet"
+    },
+    {
+      "label_hash": "0x333266E8",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Jason"
+    },
+    {
+      "label_hash": "0x3336FB9E",
+      "table": "global.zldbmt",
+      "text": "Point-to-Point Race"
+    },
+    {
+      "label_hash": "0x35577A8B",
+      "table": "global.zldbmt",
+      "text": "Big Mud"
+    },
+    {
+      "label_hash": "0x359198C9",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Off the Bunker!"
+    },
+    {
+      "label_hash": "0x36C60540",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Field Goal!"
+    },
+    {
+      "label_hash": "0x36E76164",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Tightwood!"
+    },
+    {
+      "label_hash": "0x37E6A5CF",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Downhill MTB"
+    },
+    {
+      "label_hash": "0x392BEECB",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Bridge The Gap"
+    },
+    {
+      "label_hash": "0x39C7D065",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Go through a ~o~checkpoint~s~ to make another attempt"
+    },
+    {
+      "label_hash": "0x39D10CE5",
+      "table": "global.zldbmt",
+      "text": "Single-Lap Race"
+    },
+    {
+      "label_hash": "0x3B470D4B",
+      "table": "global.zldbmt",
+      "text": "Airport Run"
+    },
+    {
+      "label_hash": "0x3B901BEB",
+      "table": "global.zldbmt",
+      "text": "Long Loop"
+    },
+    {
+      "label_hash": "0x3C549E0F",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Silas Price"
+    },
+    {
+      "label_hash": "0x3DE8B58F",
+      "table": "f6fb2c468ad52242.zldbmt",
+      "text": "Start Race (~1$~)"
+    },
+    {
+      "label_hash": "0x3E798340",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0x40269E2D",
+      "table": "global.zldbmt",
+      "text": "Red Canyon Run"
+    },
+    {
+      "label_hash": "0x4061F854",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Over Contained!"
+    },
+    {
+      "label_hash": "0x417FCFB2",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Get in the ~o~vehicle~s~"
+    },
+    {
+      "label_hash": "0x419C4755",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Go to ~o~Beau~s~"
+    },
+    {
+      "label_hash": "0x41A9F710",
+      "table": "77130ad2d97982f0.zldbmt",
+      "text": "Return to the ~o~race~s~"
+    },
+    {
+      "label_hash": "0x42218E42",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Track - Time Trial"
+    },
+    {
+      "label_hash": "0x4347C64C",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Follow the ~o~Track Marshal~s~"
+    },
+    {
+      "label_hash": "0x43F75D30",
+      "table": "global.zldbmt",
+      "text": "Strip Mine"
+    },
+    {
+      "label_hash": "0x44921520",
+      "table": "global.zldbmt",
+      "text": "Swamp Run Trial"
+    },
+    {
+      "label_hash": "0x470DF892",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Edge Rider!"
+    },
+    {
+      "label_hash": "0x47138630",
+      "table": "global.zldbmt",
+      "text": "Raceway Trial"
+    },
+    {
+      "label_hash": "0x4852A693",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "The Full Bullpen!"
+    },
+    {
+      "label_hash": "0x4881B612",
+      "table": "global.zldbmt",
+      "text": "Salton"
+    },
+    {
+      "label_hash": "0x4937DD5E",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Inner Ring"
+    },
+    {
+      "label_hash": "0x494BF914",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "On the Roof!"
+    },
+    {
+      "label_hash": "0x49830EB4",
+      "table": "global.zldbmt",
+      "text": "Figure 8"
+    },
+    {
+      "label_hash": "0x4ACC9051",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Cross the start line to attempt the Dirt Track trial"
+    },
+    {
+      "label_hash": "0x4B3391C9",
+      "table": "global.zldbmt",
+      "text": "Swamp Run Trial"
+    },
+    {
+      "label_hash": "0x4B960F2C",
+      "table": "global.zldbmt",
+      "text": "Dirt Slam"
+    },
+    {
+      "label_hash": "0x4D136C41",
+      "table": "global.zldbmt",
+      "text": "Wetlands Circuit"
+    },
+    {
+      "label_hash": "0x4F418EFB",
+      "table": "global.zldbmt",
+      "text": "Talk"
+    },
+    {
+      "label_hash": "0x500EB03E",
+      "table": "global.zldbmt",
+      "text": "Intermediate Loop"
+    },
+    {
+      "label_hash": "0x531F9479",
+      "table": "global.zldbmt",
+      "text": "A quick race with sharp corners and fast straights."
+    },
+    {
+      "label_hash": "0x53262575",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Swamp Triple!"
+    },
+    {
+      "label_hash": "0x534DE859",
+      "table": "global.zldbmt",
+      "text": "Oval Track Races"
+    },
+    {
+      "label_hash": "0x5425FBEC",
+      "table": "global.zldbmt",
+      "text": "Golf Tour"
+    },
+    {
+      "label_hash": "0x56301BD8",
+      "table": "global.zldbmt",
+      "text": "Hill Climb Trial"
+    },
+    {
+      "label_hash": "0x56B5FE57",
+      "table": "global.zldbmt",
+      "text": "Ocean Beach"
+    },
+    {
+      "label_hash": "0x57EF7158",
+      "table": "global.zldbmt",
+      "text": "Mountainside"
+    },
+    {
+      "label_hash": "0x57F75554",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Harvey Fletcher"
+    },
+    {
+      "label_hash": "0x5995FCDC",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Air Time - Challenge"
+    },
+    {
+      "label_hash": "0x59C8B304",
+      "table": "global.zldbmt",
+      "text": "An intense rally race on a custom track combining tarmac and dirt."
+    },
+    {
+      "label_hash": "0x5A16F757",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Goldie Hog"
+    },
+    {
+      "label_hash": "0x5A787AD3",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Burning Wood!"
+    },
+    {
+      "label_hash": "0x5AE66647",
+      "table": "global.zldbmt",
+      "text": "Hit 'n' Run VC"
+    },
+    {
+      "label_hash": "0x5BB0297F",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Restart Lap"
+    },
+    {
+      "label_hash": "0x5BFB936A",
+      "table": "global.zldbmt",
+      "text": "Taunt"
+    },
+    {
+      "label_hash": "0x5C44E68C",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Through The Water And Muds"
+    },
+    {
+      "label_hash": "0x5E40BFCC",
+      "table": "global.zldbmt",
+      "text": "Single-Lap Race"
+    },
+    {
+      "label_hash": "0x5E531BB9",
+      "table": "global.zldbmt",
+      "text": "Oval"
+    },
+    {
+      "label_hash": "0x5E7678C7",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Quit Race"
+    },
+    {
+      "label_hash": "0x5EDE3488",
+      "table": "global.zldbmt",
+      "text": "Point-to-Point Race"
+    },
+    {
+      "label_hash": "0x5F0711B2",
+      "table": "global.zldbmt",
+      "text": "Log Jam"
+    },
+    {
+      "label_hash": "0x61525302",
+      "table": "global.zldbmt",
+      "text": "Full Loop"
+    },
+    {
+      "label_hash": "0x63411B5D",
+      "table": "global.zldbmt",
+      "text": "Skid Loop"
+    },
+    {
+      "label_hash": "0x635AD8FA",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Lucia"
+    },
+    {
+      "label_hash": "0x6670FF24",
+      "table": "global.zldbmt",
+      "text": "Strip Mine"
+    },
+    {
+      "label_hash": "0x66738B2F",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Reach the foot of the mountain"
+    },
+    {
+      "label_hash": "0x690D8728",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Go through a ~o~checkpoint~s~ to start the challenge"
+    },
+    {
+      "label_hash": "0x6B027168",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0x6B8D8516",
+      "table": "f6fb2c468ad52242.zldbmt",
+      "text": "Talk to the organizer ~1b~ to enter a race."
+    },
+    {
+      "label_hash": "0x6CD1FE6E",
+      "table": "global.zldbmt",
+      "text": "Basic Loop"
+    },
+    {
+      "label_hash": "0x6DBF82CE",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Thrillbilly Mud Club"
+    },
+    {
+      "label_hash": "0x6EB68DDC",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Choose a ~o~vehicle~s~ and get in"
+    },
+    {
+      "label_hash": "0x6FB5F061",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Waning Sands"
+    },
+    {
+      "label_hash": "0x6FD5E4B6",
+      "table": "global.zldbmt",
+      "text": "Mural Tour"
+    },
+    {
+      "label_hash": "0x6FFF74B8",
+      "table": "global.zldbmt",
+      "text": "Raceway Trial"
+    },
+    {
+      "label_hash": "0x70FB36D1",
+      "table": "global.zldbmt",
+      "text": "Figure 8 Blitz"
+    },
+    {
+      "label_hash": "0x7144DBB0",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "A vehicle with a higher ~1~ rating could improve performance."
+    },
+    {
+      "label_hash": "0x7282F005",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Bunkern Sunker!"
+    },
+    {
+      "label_hash": "0x73E22A37",
+      "table": "global.zldbmt",
+      "text": "Demolition Races"
+    },
+    {
+      "label_hash": "0x74982D3D",
+      "table": "global.zldbmt",
+      "text": "Golf Tour"
+    },
+    {
+      "label_hash": "0x74D5E091",
+      "table": "5d9e90b6d1695111.zldbmt",
+      "text": "Steering Wheel"
+    },
+    {
+      "label_hash": "0x7545E800",
+      "table": "global.zldbmt",
+      "text": "Short Loop CCW"
+    },
+    {
+      "label_hash": "0x75663025",
+      "table": "global.zldbmt",
+      "text": "Thrillbilly Mud Club - Oval"
+    },
+    {
+      "label_hash": "0x7775C99E",
+      "table": "global.zldbmt",
+      "text": "Sludge Rush"
+    },
+    {
+      "label_hash": "0x78684EAC",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Find a motorbike to attempt the challenge."
+    },
+    {
+      "label_hash": "0x7A0C18EA",
+      "table": "global.zldbmt",
+      "text": "Full Loop CCW"
+    },
+    {
+      "label_hash": "0x7A920D55",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Wait for the countdown"
+    },
+    {
+      "label_hash": "0x7BD37A3D",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Look around for a BMX to attempt the challenge."
+    },
+    {
+      "label_hash": "0x7D60B75B",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Hill Climb - Time Trial"
+    },
+    {
+      "label_hash": "0x7F2A963A",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Return to the swamp"
+    },
+    {
+      "label_hash": "0x7FEC961B",
+      "table": "global.zldbmt",
+      "text": "Racing Challenge"
+    },
+    {
+      "label_hash": "0x8035758C",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Marta \"Bebé\""
+    },
+    {
+      "label_hash": "0x803DD7AE",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Up Through The Air"
+    },
+    {
+      "label_hash": "0x805DEAF7",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Drive onto the ~o~race track~s~"
+    },
+    {
+      "label_hash": "0x808C2245",
+      "table": "global.zldbmt",
+      "text": "Basic Loop CCW"
+    },
+    {
+      "label_hash": "0x80A4CF0B",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Board Walk!"
+    },
+    {
+      "label_hash": "0x81B222F7",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Time Trial"
+    },
+    {
+      "label_hash": "0x820610CB",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Benicio \"BB\""
+    },
+    {
+      "label_hash": "0x821AE42C",
+      "table": "global.zldbmt",
+      "text": "Sludge Rush"
+    },
+    {
+      "label_hash": "0x82631D1C",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Ride the Plank!"
+    },
+    {
+      "label_hash": "0x82CADE93",
+      "table": "global.zldbmt",
+      "text": "Dirt Track Trial"
+    },
+    {
+      "label_hash": "0x8314129E",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0x8497ADF9",
+      "table": "global.zldbmt",
+      "text": "Full Loop"
+    },
+    {
+      "label_hash": "0x84E42572",
+      "table": "global.zldbmt",
+      "text": "Little Cuba Run"
+    },
+    {
+      "label_hash": "0x8509176A",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0x85752A18",
+      "table": "global.zldbmt",
+      "text": "Point-to-Point Race"
+    },
+    {
+      "label_hash": "0x877340A3",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "\"All-Denim\" Callaghan"
+    },
+    {
+      "label_hash": "0x87826E9E",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Dust Bowl!"
+    },
+    {
+      "label_hash": "0x87B66876",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Gellhorn Raceway"
+    },
+    {
+      "label_hash": "0x87DB2458",
+      "table": "global.zldbmt",
+      "text": "Gloriana Key"
+    },
+    {
+      "label_hash": "0x87F8C287",
+      "table": "global.zldbmt",
+      "text": "Mountainside"
+    },
+    {
+      "label_hash": "0x89223716",
+      "table": "global.zldbmt",
+      "text": "Intermediate Loop CCW"
+    },
+    {
+      "label_hash": "0x89428396",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Now Leaving: The Swamp."
+    },
+    {
+      "label_hash": "0x8C335482",
+      "table": "global.zldbmt",
+      "text": "Point-to-Point Race"
+    },
+    {
+      "label_hash": "0x8DB87B8E",
+      "table": "global.zldbmt",
+      "text": "A short race with a long sweeping turn and fast straights."
+    },
+    {
+      "label_hash": "0x8E89BA43",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Mount Kalaga"
+    },
+    {
+      "label_hash": "0x8F577511",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Drag Trial"
+    },
+    {
+      "label_hash": "0x90BB8F51",
+      "table": "global.zldbmt",
+      "text": "Figure 8"
+    },
+    {
+      "label_hash": "0x914B67CF",
+      "table": "global.zldbmt",
+      "text": "Greet"
+    },
+    {
+      "label_hash": "0x929398C7",
+      "table": "global.zldbmt",
+      "text": "Elimination Race"
+    },
+    {
+      "label_hash": "0x92DE156D",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Colby Carter"
+    },
+    {
+      "label_hash": "0x92E57720",
+      "table": "global.zldbmt",
+      "text": "BMX Stunt Run"
+    },
+    {
+      "label_hash": "0x937B3C11",
+      "table": "global.zldbmt",
+      "text": "Freeway Run"
+    },
+    {
+      "label_hash": "0x95155D73",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Over the Top"
+    },
+    {
+      "label_hash": "0x951AA763",
+      "table": "global.zldbmt",
+      "text": "Boone Speedway"
+    },
+    {
+      "label_hash": "0x951BBC9A",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Restart Attempt"
+    },
+    {
+      "label_hash": "0x9682E2D2",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Motocross Stunt Run"
+    },
+    {
+      "label_hash": "0x9702770E",
+      "table": "global.zldbmt",
+      "text": "Drag Trial"
+    },
+    {
+      "label_hash": "0x9A253304",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0x9B8E9220",
+      "table": "global.zldbmt",
+      "text": "Rallycross Loop"
+    },
+    {
+      "label_hash": "0x9C3996F4",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Line up on foot to attempt the Swamp Run challenge"
+    },
+    {
+      "label_hash": "0x9C576543",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Raceway Trial"
+    },
+    {
+      "label_hash": "0xA0DA4CA4",
+      "table": "77130ad2d97982f0.zldbmt",
+      "text": "Beat a member of Billy's ~f~crew~s~"
+    },
+    {
+      "label_hash": "0xA0DBD703",
+      "table": "global.zldbmt",
+      "text": "Red Canyon Run"
+    },
+    {
+      "label_hash": "0xA14A79CA",
+      "table": "global.zldbmt",
+      "text": "Raceway Introduction"
+    },
+    {
+      "label_hash": "0xA16085B4",
+      "table": "global.zldbmt",
+      "text": "Air Time Stunt Run"
+    },
+    {
+      "label_hash": "0xA20764CB",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Yago"
+    },
+    {
+      "label_hash": "0xA2E7657E",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Corny Swill"
+    },
+    {
+      "label_hash": "0xA3182064",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Head to the paddock area to join a race ~1b~"
+    },
+    {
+      "label_hash": "0xA3341C52",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Wait for the countdown"
+    },
+    {
+      "label_hash": "0xA5BDD229",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Drag Strip - Time Trial"
+    },
+    {
+      "label_hash": "0xA5D8F07B",
+      "table": "global.zldbmt",
+      "text": "Long Loop CCW"
+    },
+    {
+      "label_hash": "0xA7EB2951",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Challenge"
+    },
+    {
+      "label_hash": "0xA9E43E86",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Cycling Trial"
+    },
+    {
+      "label_hash": "0xAA9F070C",
+      "table": "global.zldbmt",
+      "text": "Figure 8"
+    },
+    {
+      "label_hash": "0xAAFC98E1",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Get on a bicycle to attempt the challenge"
+    },
+    {
+      "label_hash": "0xABA2F237",
+      "table": "global.zldbmt",
+      "text": "Big Pine"
+    },
+    {
+      "label_hash": "0xACD30683",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Motocross"
+    },
+    {
+      "label_hash": "0xAFAADC03",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Restart Race"
+    },
+    {
+      "label_hash": "0xB003BC2D",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Chester Fuller"
+    },
+    {
+      "label_hash": "0xB0205E37",
+      "table": "global.zldbmt",
+      "text": "Superbike Races"
+    },
+    {
+      "label_hash": "0xB0930CFB",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0xB1DF4F85",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0xB4B5296C",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Wait for ~o~Beau~s~"
+    },
+    {
+      "label_hash": "0xB4B70E3F",
+      "table": "global.zldbmt",
+      "text": "Basic Loop CCW"
+    },
+    {
+      "label_hash": "0xB510EB0B",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Homemade Ramp"
+    },
+    {
+      "label_hash": "0xB62F6F79",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Santiago"
+    },
+    {
+      "label_hash": "0xB723CE38",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Wait for the countdown"
+    },
+    {
+      "label_hash": "0xB7B9DC5B",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0xB7E3FBE7",
+      "table": "global.zldbmt",
+      "text": "Wetlands Circuit"
+    },
+    {
+      "label_hash": "0xB8B128A6",
+      "table": "global.zldbmt",
+      "text": "Point-to-Point Race"
+    },
+    {
+      "label_hash": "0xB9EADA3E",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0xBA32071E",
+      "table": "global.zldbmt",
+      "text": "Little Cuba Run"
+    },
+    {
+      "label_hash": "0xBAB99D73",
+      "table": "global.zldbmt",
+      "text": "A high-speed, mid-length counterclockwise race with challenging corners."
+    },
+    {
+      "label_hash": "0xBBFCBF5E",
+      "table": "global.zldbmt",
+      "text": "See You Again"
+    },
+    {
+      "label_hash": "0xBC0B10B3",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Bunkin'"
+    },
+    {
+      "label_hash": "0xBC196D49",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Stop before the start line to attempt the Hill Climb time trial"
+    },
+    {
+      "label_hash": "0xBC9403C8",
+      "table": "global.zldbmt",
+      "text": "Pickup"
+    },
+    {
+      "label_hash": "0xBD956AA9",
+      "table": "global.zldbmt",
+      "text": "Thrillbilly Mud Club - Dirt Track"
+    },
+    {
+      "label_hash": "0xBE82BA49",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Get back in your ~o~vehicle~s~"
+    },
+    {
+      "label_hash": "0xC0E963AA",
+      "table": "global.zldbmt",
+      "text": "Single-Lap Race"
+    },
+    {
+      "label_hash": "0xC1415108",
+      "table": "global.zldbmt",
+      "text": "Point-to-Point Race"
+    },
+    {
+      "label_hash": "0xC1776D1F",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Accept"
+    },
+    {
+      "label_hash": "0xC36784C5",
+      "table": "global.zldbmt",
+      "text": "Supercar Races"
+    },
+    {
+      "label_hash": "0xC41983A5",
+      "table": "global.zldbmt",
+      "text": "Farm Tour"
+    },
+    {
+      "label_hash": "0xC68BABF5",
+      "table": "global.zldbmt",
+      "text": "Full Loop CCW"
+    },
+    {
+      "label_hash": "0xC6B36618",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Scaffolding!"
+    },
+    {
+      "label_hash": "0xC6E2C78F",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Reach the ~o~hilltop~s~"
+    },
+    {
+      "label_hash": "0xC819C836",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Off the Roof!"
+    },
+    {
+      "label_hash": "0xC8B64F63",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Oval Trial"
+    },
+    {
+      "label_hash": "0xC98CAFD6",
+      "table": "global.zldbmt",
+      "text": "Gellhorn Raceway"
+    },
+    {
+      "label_hash": "0xC9E98DA7",
+      "table": "global.zldbmt",
+      "text": "Demolition Race"
+    },
+    {
+      "label_hash": "0xCBA067DF",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Quit Attempt"
+    },
+    {
+      "label_hash": "0xCDF1B78C",
+      "table": "global.zldbmt",
+      "text": "Port Cruise"
+    },
+    {
+      "label_hash": "0xCEA7A10D",
+      "table": "global.zldbmt",
+      "text": "Long Loop"
+    },
+    {
+      "label_hash": "0xCEB6FBB0",
+      "table": "global.zldbmt",
+      "text": "Ambrosia Raceway"
+    },
+    {
+      "label_hash": "0xCFFA0472",
+      "table": "global.zldbmt",
+      "text": "Dragway Trial"
+    },
+    {
+      "label_hash": "0xD0E649BE",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Get on a BMX to attempt the challenge"
+    },
+    {
+      "label_hash": "0xD19B1B8B",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Return to the ~o~pit lane~s~"
+    },
+    {
+      "label_hash": "0xD228C91A",
+      "table": "global.zldbmt",
+      "text": "Intermediate Loop"
+    },
+    {
+      "label_hash": "0xD261BC03",
+      "table": "global.zldbmt",
+      "text": "Single-Lap Race"
+    },
+    {
+      "label_hash": "0xD39AD840",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Beau"
+    },
+    {
+      "label_hash": "0xD58CBB55",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Enjoying the Swamp?"
+    },
+    {
+      "label_hash": "0xD69C8D06",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Speedway Trial"
+    },
+    {
+      "label_hash": "0xD77653BD",
+      "table": "global.zldbmt",
+      "text": "Short Loop CCW"
+    },
+    {
+      "label_hash": "0xD97B18F2",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Slinkin'"
+    },
+    {
+      "label_hash": "0xD98ECEC6",
+      "table": "global.zldbmt",
+      "text": "Airport Run"
+    },
+    {
+      "label_hash": "0xD9ACE58A",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Decline"
+    },
+    {
+      "label_hash": "0xD9CFEB2D",
+      "table": "global.zldbmt",
+      "text": "Intermediate Loop CCW"
+    },
+    {
+      "label_hash": "0xD9E5C239",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "BMX Stunt Run"
+    },
+    {
+      "label_hash": "0xD9E7560B",
+      "table": "global.zldbmt",
+      "text": "Long Loop CCW"
+    },
+    {
+      "label_hash": "0xDA361677",
+      "table": "global.zldbmt",
+      "text": "Keep It PG Races"
+    },
+    {
+      "label_hash": "0xDA4F7892",
+      "table": "global.zldbmt",
+      "text": "Rialto Run"
+    },
+    {
+      "label_hash": "0xDB708E85",
+      "table": "global.zldbmt",
+      "text": "Grayson"
+    },
+    {
+      "label_hash": "0xDC0299FF",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Raceway Trial"
+    },
+    {
+      "label_hash": "0xDD792AB4",
+      "table": "global.zldbmt",
+      "text": "Point-to-Point Race"
+    },
+    {
+      "label_hash": "0xDE1DAAE8",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Bunker Jumper"
+    },
+    {
+      "label_hash": "0xDE84F244",
+      "table": "global.zldbmt",
+      "text": "Point-to-Point Race"
+    },
+    {
+      "label_hash": "0xDEE1D043",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Lil Bertha!"
+    },
+    {
+      "label_hash": "0xDEFEB459",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Stop before the start line to attempt the Drag Strip time trial"
+    },
+    {
+      "label_hash": "0xDF9415CE",
+      "table": "global.zldbmt",
+      "text": "Single-Lap Race"
+    },
+    {
+      "label_hash": "0xDFD33CE4",
+      "table": "global.zldbmt",
+      "text": "Muck Scramble"
+    },
+    {
+      "label_hash": "0xE0E6E696",
+      "table": "global.zldbmt",
+      "text": "Short Loop"
+    },
+    {
+      "label_hash": "0xE2FB6B2F",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Lou-May Bearson"
+    },
+    {
+      "label_hash": "0xE3127C7F",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0xE61CF3EC",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Big Bertha!"
+    },
+    {
+      "label_hash": "0xE6FFB244",
+      "table": "global.zldbmt",
+      "text": "Trash Dash"
+    },
+    {
+      "label_hash": "0xE9814559",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0xEAB296B1",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0xEC0FE6EF",
+      "table": "global.zldbmt",
+      "text": "Multi-Lap Race"
+    },
+    {
+      "label_hash": "0xEC78B199",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Dragway Trial"
+    },
+    {
+      "label_hash": "0xED11F1E5",
+      "table": "global.zldbmt",
+      "text": "Dirt Track Trial"
+    },
+    {
+      "label_hash": "0xED3BB534",
+      "table": "global.zldbmt",
+      "text": "Big Mud"
+    },
+    {
+      "label_hash": "0xEE369C24",
+      "table": "global.zldbmt",
+      "text": "Cycling Trial"
+    },
+    {
+      "label_hash": "0xEF5F05C7",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Gingko Balboa"
+    },
+    {
+      "label_hash": "0xEFF1617D",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Oval - Time Trial"
+    },
+    {
+      "label_hash": "0xF116691A",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Hamlet"
+    },
+    {
+      "label_hash": "0xF13DBBB8",
+      "table": "global.zldbmt",
+      "text": "Dirt Track Races"
+    },
+    {
+      "label_hash": "0xF1D3963F",
+      "table": "global.zldbmt",
+      "text": "Farm Tour"
+    },
+    {
+      "label_hash": "0xF2D9C406",
+      "table": "global.zldbmt",
+      "text": "Log Jam"
+    },
+    {
+      "label_hash": "0xF3169355",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Go to the ~o~start line~s~"
+    },
+    {
+      "label_hash": "0xF3558B25",
+      "table": "ccc813eb20bd0e4f.zldbmt",
+      "text": "Whisper Jackson"
+    },
+    {
+      "label_hash": "0xF4250203",
+      "table": "global.zldbmt",
+      "text": "Gellhorn Raceway - Superbikes"
+    },
+    {
+      "label_hash": "0xF46C3F62",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Cross the start line to attempt the time trial"
+    },
+    {
+      "label_hash": "0xF571529E",
+      "table": "39189eb5ac14fb58.zldbmt",
+      "text": "Racer"
+    },
+    {
+      "label_hash": "0xF57EDB87",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "In the Heights!"
+    },
+    {
+      "label_hash": "0xF66AD805",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Swampy, Swampy, Swampy!"
+    },
+    {
+      "label_hash": "0xF735325D",
+      "table": "global.zldbmt",
+      "text": "Beach Blast"
+    },
+    {
+      "label_hash": "0xF89EAE29",
+      "table": "global.zldbmt",
+      "text": "Figure 8 Blitz"
+    },
+    {
+      "label_hash": "0xF99A9D4B",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Backyard BMX"
+    },
+    {
+      "label_hash": "0xF9A64E09",
+      "table": "global.zldbmt",
+      "text": "Dirt Slam"
+    },
+    {
+      "label_hash": "0xFAF1118A",
+      "table": "global.zldbmt",
+      "text": "Mural Tour"
+    },
+    {
+      "label_hash": "0xFBC2FC24",
+      "table": "global.zldbmt",
+      "text": "Speedway Trial"
+    },
+    {
+      "label_hash": "0xFD6424D7",
+      "table": "global.zldbmt",
+      "text": "Single-Lap Race"
+    },
+    {
+      "label_hash": "0xFDAEB053",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Velodrome"
+    },
+    {
+      "label_hash": "0xFDB3BF95",
+      "table": "3fee5da55db826df.zldbmt",
+      "text": "Outer Ring"
+    },
+    {
+      "label_hash": "0xFF0CA0E9",
+      "table": "global.zldbmt",
+      "text": "Air Time Stunt Run"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema": "gta6-racetrack-empirical-crosscheck-v1",
+  "method": "Symmetric nearest-neighbour distance in XY between each game-derived empirical course and every primary game racetrack. Direction is the fraction of route steps advancing along the empirical station order.",
+  "matches": {
+    "gellhorn-v024-fit": {
+      "empirical_length_m": 1908.672,
+      "top_candidates": [
+        {
+          "resource_hash": "ab5a8495e7cd49f2",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 373,
+          "closed_loop_length_m": 1915.727542,
+          "declared_width_median_m": 17.049185,
+          "checkpoints": 6,
+          "symmetric_chamfer_m": 2.579,
+          "fraction_steps_forward_along_empirical": 1.0
+        },
+        {
+          "resource_hash": "f62a3f1f9c10ffbf",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 393,
+          "closed_loop_length_m": 1895.963036,
+          "declared_width_median_m": 16.260782,
+          "checkpoints": 6,
+          "symmetric_chamfer_m": 2.874,
+          "fraction_steps_forward_along_empirical": 0.0
+        },
+        {
+          "resource_hash": "dd99990caeb82500",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 291,
+          "closed_loop_length_m": 1358.834193,
+          "declared_width_median_m": 17.946236,
+          "checkpoints": 5,
+          "symmetric_chamfer_m": 34.758,
+          "fraction_steps_forward_along_empirical": 0.9483
+        },
+        {
+          "resource_hash": "0e577cf2939f8d71",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 269,
+          "closed_loop_length_m": 1347.258167,
+          "declared_width_median_m": 17.636929,
+          "checkpoints": 5,
+          "symmetric_chamfer_m": 35.102,
+          "fraction_steps_forward_along_empirical": 0.0149
+        }
+      ]
+    },
+    "course_-6652_1983_c61": {
+      "empirical_length_m": 6136.762,
+      "top_candidates": [
+        {
+          "resource_hash": "53f7f3124c50eeeb",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 1190,
+          "closed_loop_length_m": 6163.885465,
+          "declared_width_median_m": 11.064065,
+          "checkpoints": 13,
+          "symmetric_chamfer_m": 3.308,
+          "fraction_steps_forward_along_empirical": 1.0
+        },
+        {
+          "resource_hash": "8488a282ae7b4b0c",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 1204,
+          "closed_loop_length_m": 6149.298417,
+          "declared_width_median_m": 11.207797,
+          "checkpoints": 12,
+          "symmetric_chamfer_m": 3.913,
+          "fraction_steps_forward_along_empirical": 0.0
+        },
+        {
+          "resource_hash": "038615219542c8fb",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 819,
+          "closed_loop_length_m": 4126.140362,
+          "declared_width_median_m": 12.773138,
+          "checkpoints": 9,
+          "symmetric_chamfer_m": 102.03,
+          "fraction_steps_forward_along_empirical": 0.077
+        },
+        {
+          "resource_hash": "ad0028ec63786dbb",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 824,
+          "closed_loop_length_m": 4102.879532,
+          "declared_width_median_m": 11.99112,
+          "checkpoints": 9,
+          "symmetric_chamfer_m": 102.422,
+          "fraction_steps_forward_along_empirical": 0.8323
+        }
+      ]
+    },
+    "course_-6784_2386_c41": {
+      "empirical_length_m": 4097.612,
+      "top_candidates": [
+        {
+          "resource_hash": "038615219542c8fb",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 819,
+          "closed_loop_length_m": 4126.140362,
+          "declared_width_median_m": 12.773138,
+          "checkpoints": 9,
+          "symmetric_chamfer_m": 2.577,
+          "fraction_steps_forward_along_empirical": 1.0
+        },
+        {
+          "resource_hash": "ad0028ec63786dbb",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 824,
+          "closed_loop_length_m": 4102.879532,
+          "declared_width_median_m": 11.99112,
+          "checkpoints": 9,
+          "symmetric_chamfer_m": 2.823,
+          "fraction_steps_forward_along_empirical": 0.0
+        },
+        {
+          "resource_hash": "ab5a8495e7cd49f2",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 373,
+          "closed_loop_length_m": 1915.727542,
+          "declared_width_median_m": 17.049185,
+          "checkpoints": 6,
+          "symmetric_chamfer_m": 65.884,
+          "fraction_steps_forward_along_empirical": 0.043
+        },
+        {
+          "resource_hash": "f62a3f1f9c10ffbf",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 393,
+          "closed_loop_length_m": 1895.963036,
+          "declared_width_median_m": 16.260782,
+          "checkpoints": 6,
+          "symmetric_chamfer_m": 66.364,
+          "fraction_steps_forward_along_empirical": 0.9286
+        }
+      ]
+    },
+    "course_-6823_2338_c13": {
+      "empirical_length_m": 1348.7,
+      "top_candidates": [
+        {
+          "resource_hash": "0e577cf2939f8d71",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 269,
+          "closed_loop_length_m": 1347.258167,
+          "declared_width_median_m": 17.636929,
+          "checkpoints": 5,
+          "symmetric_chamfer_m": 1.597,
+          "fraction_steps_forward_along_empirical": 1.0
+        },
+        {
+          "resource_hash": "dd99990caeb82500",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 291,
+          "closed_loop_length_m": 1358.834193,
+          "declared_width_median_m": 17.946236,
+          "checkpoints": 5,
+          "symmetric_chamfer_m": 2.16,
+          "fraction_steps_forward_along_empirical": 0.0
+        },
+        {
+          "resource_hash": "ab5a8495e7cd49f2",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 373,
+          "closed_loop_length_m": 1915.727542,
+          "declared_width_median_m": 17.049185,
+          "checkpoints": 6,
+          "symmetric_chamfer_m": 32.215,
+          "fraction_steps_forward_along_empirical": 0.0
+        },
+        {
+          "resource_hash": "f62a3f1f9c10ffbf",
+          "route_type_hash": "0x27eb33d7",
+          "samples": 393,
+          "closed_loop_length_m": 1895.963036,
+          "declared_width_median_m": 16.260782,
+          "checkpoints": 6,
+          "symmetric_chamfer_m": 34.409,
+          "fraction_steps_forward_along_empirical": 0.8061
+        }
+      ]
+    }
+  }
+}

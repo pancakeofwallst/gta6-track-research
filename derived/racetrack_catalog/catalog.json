@@ -1,0 +1,3917 @@
+{
+  "schema": "gta6-racetrack-catalog-v1",
+  "source": "game/pack/story000/story000.rpf/levels/americas/racetracks.rpf",
+  "decoder": "vicerpf 0.9.4 archive -> XML; tools/extract_game_racetracks.py -> normalized JSON",
+  "counts": {
+    "resources": 136,
+    "route_records": 196,
+    "primary_routes": 136,
+    "auxiliary_routes": 60,
+    "aux_records": 116,
+    "samples": 82978,
+    "checkpoints": 913,
+    "primary_closed_by_geometry": 32,
+    "primary_point_to_point": 104,
+    "primary_resource_loop_flag_true": 32,
+    "routes_with_detailed_checkpoints_gt_2": 55
+  },
+  "route_type_hash_counts_all_routes": {
+    "0x12e5d684": 5,
+    "0x18b5890b": 1,
+    "0x26a38946": 1,
+    "0x27eb33d7": 90,
+    "0x2b758b9a": 1,
+    "0x2f0630b1": 1,
+    "0x384d6455": 1,
+    "0x3b656a29": 1,
+    "0x3f7c7f0d": 2,
+    "0x43214241": 1,
+    "0x489e8d97": 1,
+    "0x4c3f6b23": 1,
+    "0x53dd1b78": 1,
+    "0x5476e4ec": 1,
+    "0x57cb8736": 1,
+    "0x58e8ae09": 1,
+    "0x593d8523": 1,
+    "0x5a96f3b0": 1,
+    "0x6112e706": 1,
+    "0x6274b8a7": 1,
+    "0x64dd2159": 1,
+    "0x6b258b8b": 1,
+    "0x7a974ccd": 1,
+    "0x7b3c2bf": 1,
+    "0x7e19f1cb": 1,
+    "0x84c95c3a": 1,
+    "0x84dc271f": 1,
+    "0x861ffffd": 1,
+    "0x8b0fedbe": 1,
+    "0x8ca88d0e": 1,
+    "0x9386f9b5": 1,
+    "0xaefbb09e": 1,
+    "0xaf2335e4": 4,
+    "0xaf70141f": 1,
+    "0xb6e6e18a": 1,
+    "0xc04d5834": 3,
+    "0xc3d25f42": 4,
+    "0xc68a5eb1": 1,
+    "0xcfaa39ea": 8,
+    "0xd1a0fadf": 4,
+    "0xd5d0fd3e": 1,
+    "0xda24a9df": 37,
+    "0xdae8ebc": 1,
+    "0xdeff64da": 1,
+    "0xe6551183": 1,
+    "0xe86b4f": 1,
+    "0xe883a3a9": 1,
+    "0xf0f09de1": 1
+  },
+  "interpretation": {
+    "resource_loop_flag": "Root boolean; true for all 32 primary closed circuits and one degenerate short record. Still retain geometry closure as authoritative.",
+    "samples": "Ordered road cross-sections. left_edge and right_edge bound the sampled ribbon; reference_path lies between them; tangent follows increasing sample order. declared_width usually equals the edge separation but has junction/anomaly exceptions, so both are retained.",
+    "route_index": "Index 0 is the primary route in a resource. Later records are auxiliary/shortcut/side routes.",
+    "route_type_hash": "Four-byte value stored in every record. Meaning is not yet decoded; five values occur.",
+    "names": "Resource hashes are build-time name64 hashes and have not been mapped to display names. Raw localization and race menu descriptors are supplied separately."
+  },
+  "validation": {
+    "all_sample_flag_fields_zero": true,
+    "maximum_abs_edge_distance_minus_declared_width_m": 35.075143,
+    "samples_edge_distance_within_0_05m_of_declared_width": 68851,
+    "samples_edge_distance_within_0_2m_of_declared_width": 74212,
+    "samples_edge_distance_within_1m_of_declared_width": 80535,
+    "minimum_tangent_delta_dot_including_tiny_segments": -0.999885
+  },
+  "resources": [
+    {
+      "resource_hash": "038615219542c8fb",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 819,
+          "checkpoints": 9,
+          "polyline_length_m": 4112.475484,
+          "endpoint_gap_m": 13.664878,
+          "closed_loop_length_m": 4126.140362,
+          "declared_width_min_m": 8.805117,
+          "declared_width_median_m": 12.773138,
+          "declared_width_max_m": 25.569412
+        }
+      ]
+    },
+    {
+      "resource_hash": "04d203ad6a53fb90",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1450,
+          "checkpoints": 2,
+          "polyline_length_m": 8264.150724,
+          "endpoint_gap_m": 7707.740413,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.965471,
+          "declared_width_median_m": 15.508975,
+          "declared_width_max_m": 53.64926
+        }
+      ]
+    },
+    {
+      "resource_hash": "06c4ad69339842ce",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 286,
+          "checkpoints": 2,
+          "polyline_length_m": 1396.144545,
+          "endpoint_gap_m": 1006.668716,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.219834,
+          "declared_width_median_m": 11.809762,
+          "declared_width_max_m": 16.490335
+        }
+      ]
+    },
+    {
+      "resource_hash": "07a652d316974a66",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 328,
+          "checkpoints": 2,
+          "polyline_length_m": 1576.082039,
+          "endpoint_gap_m": 1027.012637,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.439924,
+          "declared_width_median_m": 13.449994,
+          "declared_width_max_m": 16.38011
+        }
+      ]
+    },
+    {
+      "resource_hash": "081ff68bdb655e57",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xcfaa39ea",
+          "closed_by_geometry": false,
+          "samples": 500,
+          "checkpoints": 2,
+          "polyline_length_m": 2385.224185,
+          "endpoint_gap_m": 1302.32645,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999975,
+          "declared_width_median_m": 10.931893,
+          "declared_width_max_m": 29.580715
+        }
+      ]
+    },
+    {
+      "resource_hash": "09b926b6c3e48e5f",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 280,
+          "checkpoints": 2,
+          "polyline_length_m": 1325.807259,
+          "endpoint_gap_m": 1080.644204,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999722,
+          "declared_width_median_m": 12.28001,
+          "declared_width_max_m": 17.660372
+        }
+      ]
+    },
+    {
+      "resource_hash": "0a94550da07246ac",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 248,
+          "checkpoints": 2,
+          "polyline_length_m": 1311.313145,
+          "endpoint_gap_m": 729.836403,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999905,
+          "declared_width_median_m": 10.760002,
+          "declared_width_max_m": 13.920063
+        }
+      ]
+    },
+    {
+      "resource_hash": "0e577cf2939f8d71",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 269,
+          "checkpoints": 5,
+          "polyline_length_m": 1341.375226,
+          "endpoint_gap_m": 5.882941,
+          "closed_loop_length_m": 1347.258167,
+          "declared_width_min_m": 10.063581,
+          "declared_width_median_m": 17.636929,
+          "declared_width_max_m": 27.000204
+        }
+      ]
+    },
+    {
+      "resource_hash": "0e9ae241519c39b5",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xcfaa39ea",
+          "closed_by_geometry": true,
+          "samples": 102,
+          "checkpoints": 2,
+          "polyline_length_m": 543.836633,
+          "endpoint_gap_m": 4.525358,
+          "closed_loop_length_m": 548.361991,
+          "declared_width_min_m": 19.999523,
+          "declared_width_median_m": 20.000013,
+          "declared_width_max_m": 20.000416
+        }
+      ]
+    },
+    {
+      "resource_hash": "0f647168d325d97e",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 300,
+          "checkpoints": 2,
+          "polyline_length_m": 1504.911282,
+          "endpoint_gap_m": 855.780037,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999886,
+          "declared_width_median_m": 11.460103,
+          "declared_width_max_m": 15.910021
+        }
+      ]
+    },
+    {
+      "resource_hash": "15d0ba2da639ff50",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xcfaa39ea",
+          "closed_by_geometry": false,
+          "samples": 558,
+          "checkpoints": 2,
+          "polyline_length_m": 2723.098824,
+          "endpoint_gap_m": 1299.463815,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999945,
+          "declared_width_median_m": 11.497105,
+          "declared_width_max_m": 28.532898
+        }
+      ]
+    },
+    {
+      "resource_hash": "1762c9a9f5f4143d",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 179,
+          "checkpoints": 2,
+          "polyline_length_m": 883.91988,
+          "endpoint_gap_m": 630.153171,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999939,
+          "declared_width_median_m": 14.180948,
+          "declared_width_max_m": 21.00004
+        }
+      ]
+    },
+    {
+      "resource_hash": "1a928b11350217e4",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 138,
+          "checkpoints": 2,
+          "polyline_length_m": 675.64038,
+          "endpoint_gap_m": 460.467749,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.099718,
+          "declared_width_median_m": 10.410089,
+          "declared_width_max_m": 13.800273
+        }
+      ]
+    },
+    {
+      "resource_hash": "1aba9931003a3ee8",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 25,
+          "checkpoints": 2,
+          "polyline_length_m": 177.426776,
+          "endpoint_gap_m": 177.432986,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 18.000141,
+          "declared_width_median_m": 29.9998,
+          "declared_width_max_m": 30.000101
+        }
+      ]
+    },
+    {
+      "resource_hash": "1d4c689cbf5c6bbd",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 137,
+          "checkpoints": 7,
+          "polyline_length_m": 728.992993,
+          "endpoint_gap_m": 576.821158,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.132815,
+          "declared_width_median_m": 13.087222,
+          "declared_width_max_m": 20.127754
+        }
+      ]
+    },
+    {
+      "resource_hash": "2146eaaba181bf7f",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 168,
+          "checkpoints": 8,
+          "polyline_length_m": 814.848506,
+          "endpoint_gap_m": 582.210001,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.082959,
+          "declared_width_median_m": 13.362634,
+          "declared_width_max_m": 25.041672
+        }
+      ]
+    },
+    {
+      "resource_hash": "21c276b767f8b6e9",
+      "resource_loop_flag": false,
+      "route_count": 8,
+      "aux_record_count": 15,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1132,
+          "checkpoints": 15,
+          "polyline_length_m": 6483.83654,
+          "endpoint_gap_m": 206.07047,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.460516,
+          "declared_width_median_m": 11.999982,
+          "declared_width_max_m": 40.00023
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x2f0630b1",
+          "closed_by_geometry": false,
+          "samples": 134,
+          "checkpoints": 0,
+          "polyline_length_m": 960.750739,
+          "endpoint_gap_m": 273.000461,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.532925,
+          "declared_width_median_m": 7.56564,
+          "declared_width_max_m": 17.000034
+        },
+        {
+          "route_index": 2,
+          "primary": false,
+          "route_type_hash": "0x4c3f6b23",
+          "closed_by_geometry": false,
+          "samples": 13,
+          "checkpoints": 0,
+          "polyline_length_m": 91.903064,
+          "endpoint_gap_m": 90.22051,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.723931,
+          "declared_width_median_m": 6.186409,
+          "declared_width_max_m": 17.426521
+        },
+        {
+          "route_index": 3,
+          "primary": false,
+          "route_type_hash": "0x84c95c3a",
+          "closed_by_geometry": false,
+          "samples": 19,
+          "checkpoints": 0,
+          "polyline_length_m": 145.98868,
+          "endpoint_gap_m": 137.421283,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.999992,
+          "declared_width_median_m": 6.000061,
+          "declared_width_max_m": 19.00003
+        },
+        {
+          "route_index": 4,
+          "primary": false,
+          "route_type_hash": "0xaefbb09e",
+          "closed_by_geometry": false,
+          "samples": 60,
+          "checkpoints": 0,
+          "polyline_length_m": 405.29143,
+          "endpoint_gap_m": 336.670734,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.342957,
+          "declared_width_median_m": 8.00001,
+          "declared_width_max_m": 9.999796
+        },
+        {
+          "route_index": 5,
+          "primary": false,
+          "route_type_hash": "0x593d8523",
+          "closed_by_geometry": false,
+          "samples": 35,
+          "checkpoints": 0,
+          "polyline_length_m": 246.986774,
+          "endpoint_gap_m": 237.358895,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.812539,
+          "declared_width_median_m": 4.107301,
+          "declared_width_max_m": 10.000086
+        },
+        {
+          "route_index": 6,
+          "primary": false,
+          "route_type_hash": "0x9386f9b5",
+          "closed_by_geometry": false,
+          "samples": 10,
+          "checkpoints": 0,
+          "polyline_length_m": 84.938539,
+          "endpoint_gap_m": 84.649586,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.093751,
+          "declared_width_median_m": 5.645938,
+          "declared_width_max_m": 8.000004
+        },
+        {
+          "route_index": 7,
+          "primary": false,
+          "route_type_hash": "0xe883a3a9",
+          "closed_by_geometry": false,
+          "samples": 13,
+          "checkpoints": 0,
+          "polyline_length_m": 112.527547,
+          "endpoint_gap_m": 109.785158,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.99996,
+          "declared_width_median_m": 5.000012,
+          "declared_width_max_m": 10.00001
+        }
+      ]
+    },
+    {
+      "resource_hash": "227640a2230c4533",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 115,
+          "checkpoints": 2,
+          "polyline_length_m": 901.11669,
+          "endpoint_gap_m": 901.116679,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 17.999622,
+          "declared_width_median_m": 17.999622,
+          "declared_width_max_m": 18.000168
+        }
+      ]
+    },
+    {
+      "resource_hash": "26ceb7a6ec4226bb",
+      "resource_loop_flag": true,
+      "route_count": 9,
+      "aux_record_count": 16,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 1687,
+          "checkpoints": 22,
+          "polyline_length_m": 8550.187378,
+          "endpoint_gap_m": 8.313952,
+          "closed_loop_length_m": 8558.50133,
+          "declared_width_min_m": 4.062718,
+          "declared_width_median_m": 11.658745,
+          "declared_width_max_m": 30.00001
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x6274b8a7",
+          "closed_by_geometry": false,
+          "samples": 17,
+          "checkpoints": 0,
+          "polyline_length_m": 164.075598,
+          "endpoint_gap_m": 162.680403,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.999984,
+          "declared_width_median_m": 6.000468,
+          "declared_width_max_m": 20.001095
+        },
+        {
+          "route_index": 2,
+          "primary": false,
+          "route_type_hash": "0x384d6455",
+          "closed_by_geometry": false,
+          "samples": 19,
+          "checkpoints": 0,
+          "polyline_length_m": 120.74489,
+          "endpoint_gap_m": 116.184188,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.999969,
+          "declared_width_median_m": 6.000041,
+          "declared_width_max_m": 25.445969
+        },
+        {
+          "route_index": 3,
+          "primary": false,
+          "route_type_hash": "0x861ffffd",
+          "closed_by_geometry": false,
+          "samples": 7,
+          "checkpoints": 0,
+          "polyline_length_m": 49.928681,
+          "endpoint_gap_m": 45.963169,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.000097,
+          "declared_width_median_m": 4.001346,
+          "declared_width_max_m": 27.557587
+        },
+        {
+          "route_index": 4,
+          "primary": false,
+          "route_type_hash": "0x53dd1b78",
+          "closed_by_geometry": false,
+          "samples": 12,
+          "checkpoints": 0,
+          "polyline_length_m": 64.734341,
+          "endpoint_gap_m": 58.666883,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.186692,
+          "declared_width_median_m": 5.219611,
+          "declared_width_max_m": 13.000093
+        },
+        {
+          "route_index": 5,
+          "primary": false,
+          "route_type_hash": "0xdae8ebc",
+          "closed_by_geometry": false,
+          "samples": 9,
+          "checkpoints": 0,
+          "polyline_length_m": 50.992094,
+          "endpoint_gap_m": 45.859356,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 9.999977,
+          "declared_width_median_m": 10.000016,
+          "declared_width_max_m": 20.86328
+        },
+        {
+          "route_index": 6,
+          "primary": false,
+          "route_type_hash": "0x3b656a29",
+          "closed_by_geometry": false,
+          "samples": 22,
+          "checkpoints": 0,
+          "polyline_length_m": 138.599337,
+          "endpoint_gap_m": 134.742972,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 9.004141,
+          "declared_width_median_m": 11.000077,
+          "declared_width_max_m": 18.000174
+        },
+        {
+          "route_index": 7,
+          "primary": false,
+          "route_type_hash": "0x8ca88d0e",
+          "closed_by_geometry": false,
+          "samples": 21,
+          "checkpoints": 0,
+          "polyline_length_m": 300.983866,
+          "endpoint_gap_m": 101.217039,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 9.999973,
+          "declared_width_median_m": 15.000119,
+          "declared_width_max_m": 23.000015
+        },
+        {
+          "route_index": 8,
+          "primary": false,
+          "route_type_hash": "0xb6e6e18a",
+          "closed_by_geometry": false,
+          "samples": 68,
+          "checkpoints": 0,
+          "polyline_length_m": 478.103271,
+          "endpoint_gap_m": 477.663287,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 9.69243,
+          "declared_width_median_m": 11.153833,
+          "declared_width_max_m": 28.654722
+        }
+      ]
+    },
+    {
+      "resource_hash": "388743748482540b",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 2308,
+          "checkpoints": 2,
+          "polyline_length_m": 11275.894674,
+          "endpoint_gap_m": 575.706919,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.999824,
+          "declared_width_median_m": 13.000224,
+          "declared_width_max_m": 28.000284
+        }
+      ]
+    },
+    {
+      "resource_hash": "3a0f9112e358529c",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 345,
+          "checkpoints": 2,
+          "polyline_length_m": 1604.870919,
+          "endpoint_gap_m": 1183.790492,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999915,
+          "declared_width_median_m": 10.419989,
+          "declared_width_max_m": 22.11016
+        }
+      ]
+    },
+    {
+      "resource_hash": "3c4dcb469eb819a2",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 973,
+          "checkpoints": 32,
+          "polyline_length_m": 5709.72197,
+          "endpoint_gap_m": 274.579966,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.999958,
+          "declared_width_median_m": 10.000172,
+          "declared_width_max_m": 100.00003
+        }
+      ]
+    },
+    {
+      "resource_hash": "3c981ae83aeb35b1",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 87,
+          "checkpoints": 5,
+          "polyline_length_m": 477.165294,
+          "endpoint_gap_m": 5.344866,
+          "closed_loop_length_m": 482.51016,
+          "declared_width_min_m": 16.588654,
+          "declared_width_median_m": 22.699999,
+          "declared_width_max_m": 29.86591
+        }
+      ]
+    },
+    {
+      "resource_hash": "4111b1582a7ded5b",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 274,
+          "checkpoints": 2,
+          "polyline_length_m": 1291.788279,
+          "endpoint_gap_m": 351.119009,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 2.8099,
+          "declared_width_median_m": 10.650218,
+          "declared_width_max_m": 16.2602
+        }
+      ]
+    },
+    {
+      "resource_hash": "426400cb5da2bebc",
+      "resource_loop_flag": true,
+      "route_count": 8,
+      "aux_record_count": 14,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 102,
+          "checkpoints": 6,
+          "polyline_length_m": 521.986483,
+          "endpoint_gap_m": 3.935501,
+          "closed_loop_length_m": 525.921984,
+          "declared_width_min_m": 5.780345,
+          "declared_width_median_m": 18.847542,
+          "declared_width_max_m": 29.338905
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0xf0f09de1",
+          "closed_by_geometry": false,
+          "samples": 21,
+          "checkpoints": 1,
+          "polyline_length_m": 99.931732,
+          "endpoint_gap_m": 97.631374,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.913223,
+          "declared_width_median_m": 8.516374,
+          "declared_width_max_m": 20.215315
+        },
+        {
+          "route_index": 2,
+          "primary": false,
+          "route_type_hash": "0x43214241",
+          "closed_by_geometry": false,
+          "samples": 16,
+          "checkpoints": 0,
+          "polyline_length_m": 72.637425,
+          "endpoint_gap_m": 71.43252,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 10.66795,
+          "declared_width_median_m": 17.489832,
+          "declared_width_max_m": 25.921194
+        },
+        {
+          "route_index": 3,
+          "primary": false,
+          "route_type_hash": "0x5476e4ec",
+          "closed_by_geometry": false,
+          "samples": 27,
+          "checkpoints": 0,
+          "polyline_length_m": 119.806209,
+          "endpoint_gap_m": 102.725797,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.557369,
+          "declared_width_median_m": 13.040689,
+          "declared_width_max_m": 28.678951
+        },
+        {
+          "route_index": 4,
+          "primary": false,
+          "route_type_hash": "0x26a38946",
+          "closed_by_geometry": false,
+          "samples": 18,
+          "checkpoints": 1,
+          "polyline_length_m": 94.110982,
+          "endpoint_gap_m": 86.903454,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 12.3058,
+          "declared_width_median_m": 20.667355,
+          "declared_width_max_m": 24.055584
+        },
+        {
+          "route_index": 5,
+          "primary": false,
+          "route_type_hash": "0xe86b4f",
+          "closed_by_geometry": false,
+          "samples": 17,
+          "checkpoints": 1,
+          "polyline_length_m": 93.06554,
+          "endpoint_gap_m": 89.037019,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.532182,
+          "declared_width_median_m": 15.427202,
+          "declared_width_max_m": 20.807844
+        },
+        {
+          "route_index": 6,
+          "primary": false,
+          "route_type_hash": "0xdeff64da",
+          "closed_by_geometry": false,
+          "samples": 36,
+          "checkpoints": 1,
+          "polyline_length_m": 174.751595,
+          "endpoint_gap_m": 164.97962,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 2.937701,
+          "declared_width_median_m": 12.859423,
+          "declared_width_max_m": 24.982622
+        },
+        {
+          "route_index": 7,
+          "primary": false,
+          "route_type_hash": "0x6112e706",
+          "closed_by_geometry": false,
+          "samples": 27,
+          "checkpoints": 0,
+          "polyline_length_m": 122.048921,
+          "endpoint_gap_m": 100.714629,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.03302,
+          "declared_width_median_m": 10.578184,
+          "declared_width_max_m": 26.017485
+        }
+      ]
+    },
+    {
+      "resource_hash": "435dc1a231306ec3",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 78,
+          "checkpoints": 8,
+          "polyline_length_m": 418.903977,
+          "endpoint_gap_m": 301.611806,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.58333,
+          "declared_width_median_m": 13.122533,
+          "declared_width_max_m": 19.759453
+        }
+      ]
+    },
+    {
+      "resource_hash": "44c78376f951501c",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 840,
+          "checkpoints": 2,
+          "polyline_length_m": 3828.316296,
+          "endpoint_gap_m": 3776.65881,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.999825,
+          "declared_width_median_m": 13.000001,
+          "declared_width_max_m": 19.00002
+        }
+      ]
+    },
+    {
+      "resource_hash": "44e942cc18720e73",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 662,
+          "checkpoints": 2,
+          "polyline_length_m": 3735.791357,
+          "endpoint_gap_m": 3704.693458,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.999992,
+          "declared_width_median_m": 11.999985,
+          "declared_width_max_m": 18.000017
+        }
+      ]
+    },
+    {
+      "resource_hash": "451000375ef89136",
+      "resource_loop_flag": false,
+      "route_count": 10,
+      "aux_record_count": 19,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xaf2335e4",
+          "closed_by_geometry": false,
+          "samples": 13,
+          "checkpoints": 3,
+          "polyline_length_m": 66.609966,
+          "endpoint_gap_m": 64.727087,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999951,
+          "declared_width_median_m": 5.000395,
+          "declared_width_max_m": 14.000617
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 976,
+          "checkpoints": 66,
+          "polyline_length_m": 5387.090233,
+          "endpoint_gap_m": 862.018239,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999972,
+          "declared_width_median_m": 11.267966,
+          "declared_width_max_m": 20.00056
+        },
+        {
+          "route_index": 2,
+          "primary": false,
+          "route_type_hash": "0xc3d25f42",
+          "closed_by_geometry": false,
+          "samples": 13,
+          "checkpoints": 0,
+          "polyline_length_m": 97.234959,
+          "endpoint_gap_m": 94.939072,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.001434,
+          "declared_width_median_m": 8.001959,
+          "declared_width_max_m": 16.001575
+        },
+        {
+          "route_index": 3,
+          "primary": false,
+          "route_type_hash": "0xd1a0fadf",
+          "closed_by_geometry": false,
+          "samples": 30,
+          "checkpoints": 0,
+          "polyline_length_m": 164.473698,
+          "endpoint_gap_m": 162.380655,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.107605,
+          "declared_width_median_m": 11.999966,
+          "declared_width_max_m": 12.012757
+        },
+        {
+          "route_index": 4,
+          "primary": false,
+          "route_type_hash": "0xc04d5834",
+          "closed_by_geometry": false,
+          "samples": 30,
+          "checkpoints": 5,
+          "polyline_length_m": 182.631823,
+          "endpoint_gap_m": 175.849806,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.999979,
+          "declared_width_median_m": 8.000019,
+          "declared_width_max_m": 19.00026
+        },
+        {
+          "route_index": 5,
+          "primary": false,
+          "route_type_hash": "0x57cb8736",
+          "closed_by_geometry": false,
+          "samples": 11,
+          "checkpoints": 0,
+          "polyline_length_m": 55.253222,
+          "endpoint_gap_m": 53.849163,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999092,
+          "declared_width_median_m": 4.018468,
+          "declared_width_max_m": 14.055051
+        },
+        {
+          "route_index": 6,
+          "primary": false,
+          "route_type_hash": "0x64dd2159",
+          "closed_by_geometry": false,
+          "samples": 23,
+          "checkpoints": 0,
+          "polyline_length_m": 122.595809,
+          "endpoint_gap_m": 118.587775,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999821,
+          "declared_width_median_m": 4.000437,
+          "declared_width_max_m": 16.002062
+        },
+        {
+          "route_index": 7,
+          "primary": false,
+          "route_type_hash": "0x7a974ccd",
+          "closed_by_geometry": false,
+          "samples": 21,
+          "checkpoints": 0,
+          "polyline_length_m": 154.689532,
+          "endpoint_gap_m": 131.984787,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 8.096982,
+          "declared_width_median_m": 12.004069,
+          "declared_width_max_m": 16.02188
+        },
+        {
+          "route_index": 8,
+          "primary": false,
+          "route_type_hash": "0x8b0fedbe",
+          "closed_by_geometry": false,
+          "samples": 11,
+          "checkpoints": 0,
+          "polyline_length_m": 88.980793,
+          "endpoint_gap_m": 86.48596,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999995,
+          "declared_width_median_m": 8.000059,
+          "declared_width_max_m": 14.999839
+        },
+        {
+          "route_index": 9,
+          "primary": false,
+          "route_type_hash": "0x18b5890b",
+          "closed_by_geometry": false,
+          "samples": 12,
+          "checkpoints": 5,
+          "polyline_length_m": 88.836754,
+          "endpoint_gap_m": 79.145446,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.011034,
+          "declared_width_median_m": 12.000863,
+          "declared_width_max_m": 15.999396
+        }
+      ]
+    },
+    {
+      "resource_hash": "453f21be70918bdb",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 145,
+          "checkpoints": 2,
+          "polyline_length_m": 710.68673,
+          "endpoint_gap_m": 73.572504,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999964,
+          "declared_width_median_m": 8.890077,
+          "declared_width_max_m": 13.800044
+        }
+      ]
+    },
+    {
+      "resource_hash": "474ce4c5f0bdece2",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 309,
+          "checkpoints": 2,
+          "polyline_length_m": 1494.153206,
+          "endpoint_gap_m": 891.252669,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999925,
+          "declared_width_median_m": 11.239953,
+          "declared_width_max_m": 17.430052
+        }
+      ]
+    },
+    {
+      "resource_hash": "505b53ed88d3de64",
+      "resource_loop_flag": true,
+      "route_count": 3,
+      "aux_record_count": 4,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 1078,
+          "checkpoints": 22,
+          "polyline_length_m": 5666.290498,
+          "endpoint_gap_m": 10.092699,
+          "closed_loop_length_m": 5676.383196,
+          "declared_width_min_m": 4.000001,
+          "declared_width_median_m": 15.03372,
+          "declared_width_max_m": 30.19334
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0xc3d25f42",
+          "closed_by_geometry": false,
+          "samples": 26,
+          "checkpoints": 0,
+          "polyline_length_m": 153.365058,
+          "endpoint_gap_m": 151.615126,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 8.000943,
+          "declared_width_median_m": 12.012498,
+          "declared_width_max_m": 25.06972
+        },
+        {
+          "route_index": 2,
+          "primary": false,
+          "route_type_hash": "0xd1a0fadf",
+          "closed_by_geometry": false,
+          "samples": 36,
+          "checkpoints": 0,
+          "polyline_length_m": 242.477293,
+          "endpoint_gap_m": 213.66132,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 12.010036,
+          "declared_width_median_m": 20.037184,
+          "declared_width_max_m": 20.17768
+        }
+      ]
+    },
+    {
+      "resource_hash": "506776033f343ba1",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 160,
+          "checkpoints": 8,
+          "polyline_length_m": 769.031453,
+          "endpoint_gap_m": 685.053184,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.390435,
+          "declared_width_median_m": 13.992227,
+          "declared_width_max_m": 24.719854
+        }
+      ]
+    },
+    {
+      "resource_hash": "508ff1d25525f6c2",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1087,
+          "checkpoints": 2,
+          "polyline_length_m": 5105.670401,
+          "endpoint_gap_m": 4391.351397,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.999489,
+          "declared_width_median_m": 13.49999,
+          "declared_width_max_m": 24.000078
+        }
+      ]
+    },
+    {
+      "resource_hash": "50aa9e8c09198698",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1825,
+          "checkpoints": 2,
+          "polyline_length_m": 8616.252391,
+          "endpoint_gap_m": 7009.175817,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.000013,
+          "declared_width_median_m": 11.999951,
+          "declared_width_max_m": 20.014946
+        }
+      ]
+    },
+    {
+      "resource_hash": "53f7f3124c50eeeb",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 1190,
+          "checkpoints": 13,
+          "polyline_length_m": 6160.987932,
+          "endpoint_gap_m": 2.897533,
+          "closed_loop_length_m": 6163.885465,
+          "declared_width_min_m": 8.161229,
+          "declared_width_median_m": 11.064065,
+          "declared_width_max_m": 25.111155
+        }
+      ]
+    },
+    {
+      "resource_hash": "55109207f0b4464b",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 277,
+          "checkpoints": 2,
+          "polyline_length_m": 1283.352659,
+          "endpoint_gap_m": 998.368957,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.739892,
+          "declared_width_median_m": 13.219629,
+          "declared_width_max_m": 14.860388
+        }
+      ]
+    },
+    {
+      "resource_hash": "568593adfcd7f549",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1025,
+          "checkpoints": 2,
+          "polyline_length_m": 4874.504049,
+          "endpoint_gap_m": 1970.567548,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.999534,
+          "declared_width_median_m": 13.999875,
+          "declared_width_max_m": 22.000257
+        }
+      ]
+    },
+    {
+      "resource_hash": "57a6d53e643edbef",
+      "resource_loop_flag": false,
+      "route_count": 5,
+      "aux_record_count": 8,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xaf2335e4",
+          "closed_by_geometry": false,
+          "samples": 37,
+          "checkpoints": 0,
+          "polyline_length_m": 258.703671,
+          "endpoint_gap_m": 255.170544,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.99984,
+          "declared_width_median_m": 8.000279,
+          "declared_width_max_m": 17.99959
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 877,
+          "checkpoints": 18,
+          "polyline_length_m": 4611.974696,
+          "endpoint_gap_m": 1.507661,
+          "closed_loop_length_m": 4613.482357,
+          "declared_width_min_m": 3.499911,
+          "declared_width_median_m": 11.000006,
+          "declared_width_max_m": 20.000406
+        },
+        {
+          "route_index": 2,
+          "primary": false,
+          "route_type_hash": "0xc3d25f42",
+          "closed_by_geometry": false,
+          "samples": 46,
+          "checkpoints": 0,
+          "polyline_length_m": 271.10855,
+          "endpoint_gap_m": 260.73499,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.999475,
+          "declared_width_median_m": 7.999974,
+          "declared_width_max_m": 20.000248
+        },
+        {
+          "route_index": 3,
+          "primary": false,
+          "route_type_hash": "0xd1a0fadf",
+          "closed_by_geometry": false,
+          "samples": 41,
+          "checkpoints": 0,
+          "polyline_length_m": 250.752799,
+          "endpoint_gap_m": 244.246556,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 2.999887,
+          "declared_width_median_m": 9.999918,
+          "declared_width_max_m": 16.000025
+        },
+        {
+          "route_index": 4,
+          "primary": false,
+          "route_type_hash": "0xc04d5834",
+          "closed_by_geometry": false,
+          "samples": 29,
+          "checkpoints": 0,
+          "polyline_length_m": 184.214143,
+          "endpoint_gap_m": 183.160221,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999639,
+          "declared_width_median_m": 8.000016,
+          "declared_width_max_m": 15.999975
+        }
+      ]
+    },
+    {
+      "resource_hash": "5933b41fe3fad6c9",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 951,
+          "checkpoints": 2,
+          "polyline_length_m": 4547.32843,
+          "endpoint_gap_m": 3173.615054,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.999616,
+          "declared_width_median_m": 12.500158,
+          "declared_width_max_m": 22.000175
+        }
+      ]
+    },
+    {
+      "resource_hash": "5a4686c8ae4e8923",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 86,
+          "checkpoints": 2,
+          "polyline_length_m": 373.669743,
+          "endpoint_gap_m": 365.361039,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 26.999804,
+          "declared_width_median_m": 27.000015,
+          "declared_width_max_m": 27.000277
+        }
+      ]
+    },
+    {
+      "resource_hash": "60548e4156068072",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 339,
+          "checkpoints": 2,
+          "polyline_length_m": 1646.275073,
+          "endpoint_gap_m": 1056.856568,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999945,
+          "declared_width_median_m": 11.239955,
+          "declared_width_max_m": 15.790051
+        }
+      ]
+    },
+    {
+      "resource_hash": "628acaf91a9c54a6",
+      "resource_loop_flag": true,
+      "route_count": 5,
+      "aux_record_count": 8,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 750,
+          "checkpoints": 11,
+          "polyline_length_m": 3652.451565,
+          "endpoint_gap_m": 12.067422,
+          "closed_loop_length_m": 3664.518986,
+          "declared_width_min_m": 7.1729,
+          "declared_width_median_m": 15.999825,
+          "declared_width_max_m": 16.000465
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0xaf2335e4",
+          "closed_by_geometry": false,
+          "samples": 14,
+          "checkpoints": 0,
+          "polyline_length_m": 94.111136,
+          "endpoint_gap_m": 91.971412,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 8.999906,
+          "declared_width_median_m": 11.999884,
+          "declared_width_max_m": 15.999843
+        },
+        {
+          "route_index": 2,
+          "primary": false,
+          "route_type_hash": "0xc3d25f42",
+          "closed_by_geometry": false,
+          "samples": 23,
+          "checkpoints": 0,
+          "polyline_length_m": 163.325062,
+          "endpoint_gap_m": 163.203427,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 11.999632,
+          "declared_width_median_m": 11.999951,
+          "declared_width_max_m": 16.00019
+        },
+        {
+          "route_index": 3,
+          "primary": false,
+          "route_type_hash": "0xd1a0fadf",
+          "closed_by_geometry": false,
+          "samples": 81,
+          "checkpoints": 0,
+          "polyline_length_m": 556.951754,
+          "endpoint_gap_m": 516.163639,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 8.679912,
+          "declared_width_median_m": 12.000015,
+          "declared_width_max_m": 22.186768
+        },
+        {
+          "route_index": 4,
+          "primary": false,
+          "route_type_hash": "0xc04d5834",
+          "closed_by_geometry": false,
+          "samples": 49,
+          "checkpoints": 0,
+          "polyline_length_m": 328.660304,
+          "endpoint_gap_m": 322.100978,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 10.00012,
+          "declared_width_median_m": 12.000012,
+          "declared_width_max_m": 14.999787
+        }
+      ]
+    },
+    {
+      "resource_hash": "66f3ebbee71e58f6",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 267,
+          "checkpoints": 2,
+          "polyline_length_m": 1318.56411,
+          "endpoint_gap_m": 419.221301,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 2.109987,
+          "declared_width_median_m": 11.880014,
+          "declared_width_max_m": 16.850073
+        }
+      ]
+    },
+    {
+      "resource_hash": "673f88cec4208952",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 828,
+          "checkpoints": 2,
+          "polyline_length_m": 3856.149182,
+          "endpoint_gap_m": 3475.740627,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.999834,
+          "declared_width_median_m": 11.999861,
+          "declared_width_max_m": 17.000029
+        }
+      ]
+    },
+    {
+      "resource_hash": "67d60748643c2489",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1630,
+          "checkpoints": 2,
+          "polyline_length_m": 8438.920168,
+          "endpoint_gap_m": 7976.774767,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.999976,
+          "declared_width_median_m": 11.000056,
+          "declared_width_max_m": 52.969063
+        }
+      ]
+    },
+    {
+      "resource_hash": "6d752d5bb924d586",
+      "resource_loop_flag": true,
+      "route_count": 2,
+      "aux_record_count": 2,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 630,
+          "checkpoints": 16,
+          "polyline_length_m": 3320.116199,
+          "endpoint_gap_m": 3.927927,
+          "closed_loop_length_m": 3324.044126,
+          "declared_width_min_m": 7.867445,
+          "declared_width_median_m": 13.928287,
+          "declared_width_max_m": 29.416376
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x3f7c7f0d",
+          "closed_by_geometry": false,
+          "samples": 53,
+          "checkpoints": 0,
+          "polyline_length_m": 310.248823,
+          "endpoint_gap_m": 112.481346,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.988711,
+          "declared_width_median_m": 17.904724,
+          "declared_width_max_m": 20.971237
+        }
+      ]
+    },
+    {
+      "resource_hash": "6fbe3e76e551823f",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1651,
+          "checkpoints": 1,
+          "polyline_length_m": 7599.631749,
+          "endpoint_gap_m": 6109.645095,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 8.999978,
+          "declared_width_median_m": 12.000024,
+          "declared_width_max_m": 17.000027
+        }
+      ]
+    },
+    {
+      "resource_hash": "6fc3122755e97b8e",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 316,
+          "checkpoints": 2,
+          "polyline_length_m": 1636.30206,
+          "endpoint_gap_m": 1289.090298,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.691874,
+          "declared_width_median_m": 12.785401,
+          "declared_width_max_m": 24.93108
+        }
+      ]
+    },
+    {
+      "resource_hash": "719d55a1025d7faf",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1192,
+          "checkpoints": 2,
+          "polyline_length_m": 5748.338303,
+          "endpoint_gap_m": 4092.317974,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999759,
+          "declared_width_median_m": 12.999651,
+          "declared_width_max_m": 20.000423
+        }
+      ]
+    },
+    {
+      "resource_hash": "72ea11fa2bd2ca08",
+      "resource_loop_flag": true,
+      "route_count": 2,
+      "aux_record_count": 1,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 272,
+          "checkpoints": 6,
+          "polyline_length_m": 1410.837385,
+          "endpoint_gap_m": 13.155006,
+          "closed_loop_length_m": 1423.992391,
+          "declared_width_min_m": 8.078821,
+          "declared_width_median_m": 14.431819,
+          "declared_width_max_m": 35.2113
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x12e5d684",
+          "closed_by_geometry": false,
+          "samples": 29,
+          "checkpoints": 1,
+          "polyline_length_m": 157.11409,
+          "endpoint_gap_m": 146.769943,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.899322,
+          "declared_width_median_m": 16.453545,
+          "declared_width_max_m": 25.412188
+        }
+      ]
+    },
+    {
+      "resource_hash": "75d3f14aa63fb4da",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 156,
+          "checkpoints": 2,
+          "polyline_length_m": 743.929579,
+          "endpoint_gap_m": 518.371109,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999942,
+          "declared_width_median_m": 11.005017,
+          "declared_width_max_m": 15.570007
+        }
+      ]
+    },
+    {
+      "resource_hash": "768ba2093509a8e8",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 932,
+          "checkpoints": 2,
+          "polyline_length_m": 4423.684675,
+          "endpoint_gap_m": 4258.903907,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.999861,
+          "declared_width_median_m": 16.29305,
+          "declared_width_max_m": 54.48162
+        }
+      ]
+    },
+    {
+      "resource_hash": "78e7a3b284306aa6",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1354,
+          "checkpoints": 2,
+          "polyline_length_m": 6605.59125,
+          "endpoint_gap_m": 2426.689265,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.499706,
+          "declared_width_median_m": 13.000248,
+          "declared_width_max_m": 20.0005
+        }
+      ]
+    },
+    {
+      "resource_hash": "79ff59a538b1e564",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xcfaa39ea",
+          "closed_by_geometry": false,
+          "samples": 463,
+          "checkpoints": 2,
+          "polyline_length_m": 2370.417259,
+          "endpoint_gap_m": 1301.993951,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999947,
+          "declared_width_median_m": 10.72571,
+          "declared_width_max_m": 25.052752
+        }
+      ]
+    },
+    {
+      "resource_hash": "7c27d04a807bdf86",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 709,
+          "checkpoints": 1,
+          "polyline_length_m": 3442.831109,
+          "endpoint_gap_m": 3142.903007,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999584,
+          "declared_width_median_m": 14.000034,
+          "declared_width_max_m": 22.00031
+        }
+      ]
+    },
+    {
+      "resource_hash": "806f82706741f63e",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 787,
+          "checkpoints": 1,
+          "polyline_length_m": 4132.630775,
+          "endpoint_gap_m": 4023.746023,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.99977,
+          "declared_width_median_m": 16.444614,
+          "declared_width_max_m": 55.150574
+        }
+      ]
+    },
+    {
+      "resource_hash": "82281f1702d6ec3c",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 259,
+          "checkpoints": 2,
+          "polyline_length_m": 1263.083663,
+          "endpoint_gap_m": 271.19908,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 1.399996,
+          "declared_width_median_m": 8.189999,
+          "declared_width_max_m": 17.424938
+        }
+      ]
+    },
+    {
+      "resource_hash": "8488a282ae7b4b0c",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 1204,
+          "checkpoints": 12,
+          "polyline_length_m": 6145.693363,
+          "endpoint_gap_m": 3.605053,
+          "closed_loop_length_m": 6149.298417,
+          "declared_width_min_m": 8.507821,
+          "declared_width_median_m": 11.207797,
+          "declared_width_max_m": 24.804338
+        }
+      ]
+    },
+    {
+      "resource_hash": "84c0b534f6caea7d",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 718,
+          "checkpoints": 63,
+          "polyline_length_m": 3833.636747,
+          "endpoint_gap_m": 910.58496,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.000238,
+          "declared_width_median_m": 6.000217,
+          "declared_width_max_m": 12.000134
+        }
+      ]
+    },
+    {
+      "resource_hash": "84c1bad5660ed509",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 729,
+          "checkpoints": 2,
+          "polyline_length_m": 3515.15762,
+          "endpoint_gap_m": 2923.357612,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999515,
+          "declared_width_median_m": 14.000155,
+          "declared_width_max_m": 22.000397
+        }
+      ]
+    },
+    {
+      "resource_hash": "864e4257ea6f3045",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 549,
+          "checkpoints": 2,
+          "polyline_length_m": 935.139714,
+          "endpoint_gap_m": 823.896201,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 2.000096,
+          "declared_width_median_m": 4.000123,
+          "declared_width_max_m": 8.000212
+        }
+      ]
+    },
+    {
+      "resource_hash": "8697a26cdf9dd747",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 263,
+          "checkpoints": 2,
+          "polyline_length_m": 1278.648958,
+          "endpoint_gap_m": 913.898437,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999933,
+          "declared_width_median_m": 9.5,
+          "declared_width_max_m": 13.00005
+        }
+      ]
+    },
+    {
+      "resource_hash": "87bbb4b800b13d67",
+      "resource_loop_flag": true,
+      "route_count": 3,
+      "aux_record_count": 4,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 976,
+          "checkpoints": 42,
+          "polyline_length_m": 5119.650372,
+          "endpoint_gap_m": 4.560272,
+          "closed_loop_length_m": 5124.210644,
+          "declared_width_min_m": 4.000428,
+          "declared_width_median_m": 12.000499,
+          "declared_width_max_m": 19.029514
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x84dc271f",
+          "closed_by_geometry": false,
+          "samples": 51,
+          "checkpoints": 1,
+          "polyline_length_m": 330.179394,
+          "endpoint_gap_m": 281.199619,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.000054,
+          "declared_width_median_m": 13.006057,
+          "declared_width_max_m": 16.028755
+        },
+        {
+          "route_index": 2,
+          "primary": false,
+          "route_type_hash": "0xaf2335e4",
+          "closed_by_geometry": false,
+          "samples": 11,
+          "checkpoints": 9,
+          "polyline_length_m": 74.292927,
+          "endpoint_gap_m": 72.689665,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 10.000581,
+          "declared_width_median_m": 10.074206,
+          "declared_width_max_m": 12.015844
+        }
+      ]
+    },
+    {
+      "resource_hash": "8a5d238040e371d7",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 1232,
+          "checkpoints": 16,
+          "polyline_length_m": 6111.779166,
+          "endpoint_gap_m": 3.851505,
+          "closed_loop_length_m": 6115.630671,
+          "declared_width_min_m": 4.284135,
+          "declared_width_median_m": 11.58456,
+          "declared_width_max_m": 29.95838
+        }
+      ]
+    },
+    {
+      "resource_hash": "8a73027d6af872c6",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 917,
+          "checkpoints": 11,
+          "polyline_length_m": 4246.976639,
+          "endpoint_gap_m": 1453.403606,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.514108,
+          "declared_width_median_m": 13.589959,
+          "declared_width_max_m": 26.473442
+        }
+      ]
+    },
+    {
+      "resource_hash": "8b7f1cdccb8db893",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 543,
+          "checkpoints": 2,
+          "polyline_length_m": 935.180733,
+          "endpoint_gap_m": 822.605967,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 1.999915,
+          "declared_width_median_m": 4.000127,
+          "declared_width_max_m": 8.000212
+        }
+      ]
+    },
+    {
+      "resource_hash": "8b943bbb07bb736b",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 619,
+          "checkpoints": 2,
+          "polyline_length_m": 2905.467717,
+          "endpoint_gap_m": 2732.393183,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.999781,
+          "declared_width_median_m": 11.000034,
+          "declared_width_max_m": 16.00006
+        }
+      ]
+    },
+    {
+      "resource_hash": "8cd02f3a088d1af8",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 979,
+          "checkpoints": 11,
+          "polyline_length_m": 5286.112705,
+          "endpoint_gap_m": 4290.466537,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.004993,
+          "declared_width_median_m": 12.446737,
+          "declared_width_max_m": 26.218002
+        }
+      ]
+    },
+    {
+      "resource_hash": "8ce1b56092539ae2",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 818,
+          "checkpoints": 2,
+          "polyline_length_m": 3895.305707,
+          "endpoint_gap_m": 3641.009208,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.999943,
+          "declared_width_median_m": 14.000007,
+          "declared_width_max_m": 19.99999
+        }
+      ]
+    },
+    {
+      "resource_hash": "8e75f1ec8fea60fa",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 794,
+          "checkpoints": 2,
+          "polyline_length_m": 3808.922315,
+          "endpoint_gap_m": 3417.080033,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.999912,
+          "declared_width_median_m": 13.999949,
+          "declared_width_max_m": 18.000051
+        }
+      ]
+    },
+    {
+      "resource_hash": "8efd1afe43cadafd",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 239,
+          "checkpoints": 2,
+          "polyline_length_m": 1142.136889,
+          "endpoint_gap_m": 886.431355,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999965,
+          "declared_width_median_m": 10.64005,
+          "declared_width_max_m": 18.370033
+        }
+      ]
+    },
+    {
+      "resource_hash": "8f1bd6ce150d8c40",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 1953,
+          "checkpoints": 32,
+          "polyline_length_m": 10060.493766,
+          "endpoint_gap_m": 9.474758,
+          "closed_loop_length_m": 10069.968524,
+          "declared_width_min_m": 8.433846,
+          "declared_width_median_m": 10.798058,
+          "declared_width_max_m": 23.15316
+        }
+      ]
+    },
+    {
+      "resource_hash": "8fdc0388507d1a8f",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x7e19f1cb",
+          "closed_by_geometry": false,
+          "samples": 1113,
+          "checkpoints": 0,
+          "polyline_length_m": 5958.806741,
+          "endpoint_gap_m": 4621.603725,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.000057,
+          "declared_width_median_m": 10.000189,
+          "declared_width_max_m": 20.154045
+        }
+      ]
+    },
+    {
+      "resource_hash": "910186654339b08e",
+      "resource_loop_flag": true,
+      "route_count": 3,
+      "aux_record_count": 4,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 83,
+          "checkpoints": 5,
+          "polyline_length_m": 465.442465,
+          "endpoint_gap_m": 4.656939,
+          "closed_loop_length_m": 470.099404,
+          "declared_width_min_m": 12.2511,
+          "declared_width_median_m": 19.33916,
+          "declared_width_max_m": 24.570454
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0xd5d0fd3e",
+          "closed_by_geometry": false,
+          "samples": 30,
+          "checkpoints": 0,
+          "polyline_length_m": 176.371397,
+          "endpoint_gap_m": 172.507848,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.843019,
+          "declared_width_median_m": 13.853884,
+          "declared_width_max_m": 20.347027
+        },
+        {
+          "route_index": 2,
+          "primary": false,
+          "route_type_hash": "0xc68a5eb1",
+          "closed_by_geometry": false,
+          "samples": 31,
+          "checkpoints": 0,
+          "polyline_length_m": 195.754705,
+          "endpoint_gap_m": 172.490915,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.690583,
+          "declared_width_median_m": 19.055948,
+          "declared_width_max_m": 26.238598
+        }
+      ]
+    },
+    {
+      "resource_hash": "9187dd18090c20cd",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 94,
+          "checkpoints": 8,
+          "polyline_length_m": 462.519843,
+          "endpoint_gap_m": 335.54477,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.173024,
+          "declared_width_median_m": 15.883329,
+          "declared_width_max_m": 26.596548
+        }
+      ]
+    },
+    {
+      "resource_hash": "920bb8d8d2127622",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 75,
+          "checkpoints": 11,
+          "polyline_length_m": 470.515534,
+          "endpoint_gap_m": 352.352272,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.08901,
+          "declared_width_median_m": 11.349174,
+          "declared_width_max_m": 19.703403
+        }
+      ]
+    },
+    {
+      "resource_hash": "94c5862dcdc8c131",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 884,
+          "checkpoints": 2,
+          "polyline_length_m": 4257.368988,
+          "endpoint_gap_m": 2094.573775,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999518,
+          "declared_width_median_m": 15.999706,
+          "declared_width_max_m": 22.000307
+        }
+      ]
+    },
+    {
+      "resource_hash": "98acce214adca48c",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 209,
+          "checkpoints": 2,
+          "polyline_length_m": 1045.119067,
+          "endpoint_gap_m": 706.56121,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999896,
+          "declared_width_median_m": 12.750003,
+          "declared_width_max_m": 15.200065
+        }
+      ]
+    },
+    {
+      "resource_hash": "9d0756cb662aea93",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 351,
+          "checkpoints": 2,
+          "polyline_length_m": 1704.80018,
+          "endpoint_gap_m": 1316.8408,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.599933,
+          "declared_width_median_m": 15.900001,
+          "declared_width_max_m": 18.240107
+        }
+      ]
+    },
+    {
+      "resource_hash": "9d9d1cad111a6158",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1000,
+          "checkpoints": 2,
+          "polyline_length_m": 5027.103812,
+          "endpoint_gap_m": 3558.670937,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.999748,
+          "declared_width_median_m": 13.999754,
+          "declared_width_max_m": 19.00029
+        }
+      ]
+    },
+    {
+      "resource_hash": "a0a21b4fae1f629a",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 275,
+          "checkpoints": 2,
+          "polyline_length_m": 1309.919644,
+          "endpoint_gap_m": 747.749518,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.489974,
+          "declared_width_median_m": 13.100006,
+          "declared_width_max_m": 18.83005
+        }
+      ]
+    },
+    {
+      "resource_hash": "a12c9c9a8f8c060a",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 209,
+          "checkpoints": 2,
+          "polyline_length_m": 950.34203,
+          "endpoint_gap_m": 672.84582,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 8.599872,
+          "declared_width_median_m": 11.930002,
+          "declared_width_max_m": 15.089968
+        }
+      ]
+    },
+    {
+      "resource_hash": "a1abd7cdb3c62247",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 340,
+          "checkpoints": 2,
+          "polyline_length_m": 1616.271968,
+          "endpoint_gap_m": 1259.744516,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999652,
+          "declared_width_median_m": 12.859841,
+          "declared_width_max_m": 16.36976
+        }
+      ]
+    },
+    {
+      "resource_hash": "a2ed019f8dd7683d",
+      "resource_loop_flag": true,
+      "route_count": 2,
+      "aux_record_count": 1,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 311,
+          "checkpoints": 9,
+          "polyline_length_m": 1612.60769,
+          "endpoint_gap_m": 8.972978,
+          "closed_loop_length_m": 1621.580668,
+          "declared_width_min_m": 7.403534,
+          "declared_width_median_m": 13.289749,
+          "declared_width_max_m": 25.736593
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x12e5d684",
+          "closed_by_geometry": false,
+          "samples": 26,
+          "checkpoints": 1,
+          "polyline_length_m": 131.598535,
+          "endpoint_gap_m": 121.427517,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.899322,
+          "declared_width_median_m": 15.496069,
+          "declared_width_max_m": 24.69201
+        }
+      ]
+    },
+    {
+      "resource_hash": "a3e85a66c1d4f0fb",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 203,
+          "checkpoints": 2,
+          "polyline_length_m": 991.082575,
+          "endpoint_gap_m": 795.649123,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.500041,
+          "declared_width_median_m": 12.040001,
+          "declared_width_max_m": 18.13048
+        }
+      ]
+    },
+    {
+      "resource_hash": "a86f3f9375f65b31",
+      "resource_loop_flag": true,
+      "route_count": 3,
+      "aux_record_count": 4,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 93,
+          "checkpoints": 6,
+          "polyline_length_m": 524.799157,
+          "endpoint_gap_m": 12.504205,
+          "closed_loop_length_m": 537.303361,
+          "declared_width_min_m": 10.433217,
+          "declared_width_median_m": 13.803851,
+          "declared_width_max_m": 24.553593
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x6b258b8b",
+          "closed_by_geometry": false,
+          "samples": 23,
+          "checkpoints": 0,
+          "polyline_length_m": 126.056163,
+          "endpoint_gap_m": 120.807284,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.594727,
+          "declared_width_median_m": 9.553912,
+          "declared_width_max_m": 26.54908
+        },
+        {
+          "route_index": 2,
+          "primary": false,
+          "route_type_hash": "0xaf70141f",
+          "closed_by_geometry": false,
+          "samples": 21,
+          "checkpoints": 0,
+          "polyline_length_m": 129.016788,
+          "endpoint_gap_m": 120.807284,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.911061,
+          "declared_width_median_m": 6.491325,
+          "declared_width_max_m": 20.39413
+        }
+      ]
+    },
+    {
+      "resource_hash": "a93581f389848d35",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1159,
+          "checkpoints": 25,
+          "polyline_length_m": 6297.581256,
+          "endpoint_gap_m": 741.667204,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.999727,
+          "declared_width_median_m": 20.022839,
+          "declared_width_max_m": 50.174538
+        }
+      ]
+    },
+    {
+      "resource_hash": "aa75593dc8b8e051",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 638,
+          "checkpoints": 2,
+          "polyline_length_m": 2983.317555,
+          "endpoint_gap_m": 2947.983338,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.599164,
+          "declared_width_median_m": 17.312159,
+          "declared_width_max_m": 55.563324
+        }
+      ]
+    },
+    {
+      "resource_hash": "aaf599eb7e8d42a2",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 766,
+          "checkpoints": 2,
+          "polyline_length_m": 4372.980149,
+          "endpoint_gap_m": 4177.765879,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.999918,
+          "declared_width_median_m": 16.923129,
+          "declared_width_max_m": 34.501583
+        }
+      ]
+    },
+    {
+      "resource_hash": "ab5a8495e7cd49f2",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 373,
+          "checkpoints": 6,
+          "polyline_length_m": 1909.179952,
+          "endpoint_gap_m": 6.54759,
+          "closed_loop_length_m": 1915.727542,
+          "declared_width_min_m": 10.120505,
+          "declared_width_median_m": 17.049185,
+          "declared_width_max_m": 26.10658
+        }
+      ]
+    },
+    {
+      "resource_hash": "abb6b9100a9654c8",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 547,
+          "checkpoints": 2,
+          "polyline_length_m": 2939.533927,
+          "endpoint_gap_m": 2843.377536,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 9.819357,
+          "declared_width_median_m": 16.70127,
+          "declared_width_max_m": 31.164248
+        }
+      ]
+    },
+    {
+      "resource_hash": "ad0028ec63786dbb",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 824,
+          "checkpoints": 9,
+          "polyline_length_m": 4094.827994,
+          "endpoint_gap_m": 8.051539,
+          "closed_loop_length_m": 4102.879532,
+          "declared_width_min_m": 8.454204,
+          "declared_width_median_m": 11.99112,
+          "declared_width_max_m": 24.427206
+        }
+      ]
+    },
+    {
+      "resource_hash": "ad5328d75ecdc41c",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1026,
+          "checkpoints": 1,
+          "polyline_length_m": 6084.659896,
+          "endpoint_gap_m": 5785.992533,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.278903,
+          "declared_width_median_m": 16.070413,
+          "declared_width_max_m": 55.513813
+        }
+      ]
+    },
+    {
+      "resource_hash": "ad5a6afed22a7262",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 251,
+          "checkpoints": 2,
+          "polyline_length_m": 1210.319901,
+          "endpoint_gap_m": 734.105677,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999952,
+          "declared_width_median_m": 10.190033,
+          "declared_width_max_m": 13.100019
+        }
+      ]
+    },
+    {
+      "resource_hash": "ade5f39c92aab6f1",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 89,
+          "checkpoints": 16,
+          "polyline_length_m": 486.107217,
+          "endpoint_gap_m": 6.171354,
+          "closed_loop_length_m": 492.278571,
+          "declared_width_min_m": 8.614656,
+          "declared_width_median_m": 14.663218,
+          "declared_width_max_m": 23.31747
+        }
+      ]
+    },
+    {
+      "resource_hash": "b412696cd724d14f",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 261,
+          "checkpoints": 2,
+          "polyline_length_m": 1254.798424,
+          "endpoint_gap_m": 903.75006,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.63028,
+          "declared_width_median_m": 13.800014,
+          "declared_width_max_m": 16.370222
+        }
+      ]
+    },
+    {
+      "resource_hash": "b4a92a014c4cd86b",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xcfaa39ea",
+          "closed_by_geometry": false,
+          "samples": 343,
+          "checkpoints": 2,
+          "polyline_length_m": 1963.801046,
+          "endpoint_gap_m": 1207.278032,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999912,
+          "declared_width_median_m": 11.049615,
+          "declared_width_max_m": 20.734608
+        }
+      ]
+    },
+    {
+      "resource_hash": "b8267e1cd41ccfaa",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xcfaa39ea",
+          "closed_by_geometry": false,
+          "samples": 242,
+          "checkpoints": 2,
+          "polyline_length_m": 1264.073866,
+          "endpoint_gap_m": 726.251903,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999961,
+          "declared_width_median_m": 10.575573,
+          "declared_width_max_m": 22.225327
+        }
+      ]
+    },
+    {
+      "resource_hash": "b82d641180342f2d",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 868,
+          "checkpoints": 2,
+          "polyline_length_m": 4531.745876,
+          "endpoint_gap_m": 4409.679492,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.999637,
+          "declared_width_median_m": 13.999997,
+          "declared_width_max_m": 21.00002
+        }
+      ]
+    },
+    {
+      "resource_hash": "ba4a3bd3d3ca9bc1",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 483,
+          "checkpoints": 2,
+          "polyline_length_m": 826.575103,
+          "endpoint_gap_m": 739.391594,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.799961,
+          "declared_width_median_m": 5.000084,
+          "declared_width_max_m": 8.000062
+        }
+      ]
+    },
+    {
+      "resource_hash": "ba9a5453da9b2f2f",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 93,
+          "checkpoints": 2,
+          "polyline_length_m": 439.58271,
+          "endpoint_gap_m": 321.640231,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.999955,
+          "declared_width_median_m": 9.999994,
+          "declared_width_max_m": 20.000063
+        }
+      ]
+    },
+    {
+      "resource_hash": "bd2a0386e3e70200",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1812,
+          "checkpoints": 16,
+          "polyline_length_m": 8661.602579,
+          "endpoint_gap_m": 109.659449,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.536458,
+          "declared_width_median_m": 11.533013,
+          "declared_width_max_m": 26.859846
+        }
+      ]
+    },
+    {
+      "resource_hash": "bf6bf0588df46b59",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xcfaa39ea",
+          "closed_by_geometry": false,
+          "samples": 274,
+          "checkpoints": 2,
+          "polyline_length_m": 1692.199246,
+          "endpoint_gap_m": 656.337119,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999958,
+          "declared_width_median_m": 11.634951,
+          "declared_width_max_m": 25.015331
+        }
+      ]
+    },
+    {
+      "resource_hash": "c0d8816a23d6ea47",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xcfaa39ea",
+          "closed_by_geometry": false,
+          "samples": 419,
+          "checkpoints": 2,
+          "polyline_length_m": 2145.086031,
+          "endpoint_gap_m": 1682.137687,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.845467,
+          "declared_width_median_m": 10.999905,
+          "declared_width_max_m": 17.143358
+        }
+      ]
+    },
+    {
+      "resource_hash": "c14ab0b400481e7b",
+      "resource_loop_flag": true,
+      "route_count": 3,
+      "aux_record_count": 3,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 258,
+          "checkpoints": 6,
+          "polyline_length_m": 1418.35919,
+          "endpoint_gap_m": 7.37658,
+          "closed_loop_length_m": 1425.73577,
+          "declared_width_min_m": 8.850331,
+          "declared_width_median_m": 18.101256,
+          "declared_width_max_m": 29.31586
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x12e5d684",
+          "closed_by_geometry": false,
+          "samples": 32,
+          "checkpoints": 1,
+          "polyline_length_m": 171.457603,
+          "endpoint_gap_m": 169.49314,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 17.716814,
+          "declared_width_median_m": 25.241518,
+          "declared_width_max_m": 47.089863
+        },
+        {
+          "route_index": 2,
+          "primary": false,
+          "route_type_hash": "0x3f7c7f0d",
+          "closed_by_geometry": false,
+          "samples": 47,
+          "checkpoints": 0,
+          "polyline_length_m": 271.305468,
+          "endpoint_gap_m": 97.876092,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 8.116535,
+          "declared_width_median_m": 16.217558,
+          "declared_width_max_m": 21.122879
+        }
+      ]
+    },
+    {
+      "resource_hash": "c418110677ef1965",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 1979,
+          "checkpoints": 16,
+          "polyline_length_m": 10071.796489,
+          "endpoint_gap_m": 6.950992,
+          "closed_loop_length_m": 10078.747481,
+          "declared_width_min_m": 8.457393,
+          "declared_width_median_m": 10.85615,
+          "declared_width_max_m": 21.709137
+        }
+      ]
+    },
+    {
+      "resource_hash": "c588040095f1d630",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 212,
+          "checkpoints": 2,
+          "polyline_length_m": 1056.839812,
+          "endpoint_gap_m": 191.391686,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.679773,
+          "declared_width_median_m": 11.930015,
+          "declared_width_max_m": 15.910135
+        }
+      ]
+    },
+    {
+      "resource_hash": "c6d364a5e8118cfc",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 198,
+          "checkpoints": 2,
+          "polyline_length_m": 901.680101,
+          "endpoint_gap_m": 660.818782,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.99975,
+          "declared_width_median_m": 10.300063,
+          "declared_width_max_m": 20.580227
+        }
+      ]
+    },
+    {
+      "resource_hash": "c826d62bec14fe2d",
+      "resource_loop_flag": true,
+      "route_count": 2,
+      "aux_record_count": 1,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 203,
+          "checkpoints": 8,
+          "polyline_length_m": 1035.297477,
+          "endpoint_gap_m": 5.597706,
+          "closed_loop_length_m": 1040.895184,
+          "declared_width_min_m": 8.283064,
+          "declared_width_median_m": 11.599418,
+          "declared_width_max_m": 24.561922
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x12e5d684",
+          "closed_by_geometry": false,
+          "samples": 31,
+          "checkpoints": 1,
+          "polyline_length_m": 161.726813,
+          "endpoint_gap_m": 151.411731,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.899322,
+          "declared_width_median_m": 17.579136,
+          "declared_width_max_m": 24.871332
+        }
+      ]
+    },
+    {
+      "resource_hash": "d09b9023dad3dcc2",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 105,
+          "checkpoints": 12,
+          "polyline_length_m": 463.30479,
+          "endpoint_gap_m": 427.884787,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.719374,
+          "declared_width_median_m": 14.208938,
+          "declared_width_max_m": 20.863197
+        }
+      ]
+    },
+    {
+      "resource_hash": "d201a080f541e53b",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1144,
+          "checkpoints": 2,
+          "polyline_length_m": 5357.731021,
+          "endpoint_gap_m": 5001.593181,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.999874,
+          "declared_width_median_m": 9.000078,
+          "declared_width_max_m": 28.962963
+        }
+      ]
+    },
+    {
+      "resource_hash": "d40cd1053e9e245f",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 3,
+          "checkpoints": 1,
+          "polyline_length_m": 11.960971,
+          "endpoint_gap_m": 11.992758,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999832,
+          "declared_width_median_m": 4.000122,
+          "declared_width_max_m": 4.000122
+        }
+      ]
+    },
+    {
+      "resource_hash": "d449f8733744b19f",
+      "resource_loop_flag": true,
+      "route_count": 6,
+      "aux_record_count": 10,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 1309,
+          "checkpoints": 15,
+          "polyline_length_m": 7278.924296,
+          "endpoint_gap_m": 5.144995,
+          "closed_loop_length_m": 7284.06929,
+          "declared_width_min_m": 3.219392,
+          "declared_width_median_m": 10.59357,
+          "declared_width_max_m": 27.528755
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x2b758b9a",
+          "closed_by_geometry": false,
+          "samples": 45,
+          "checkpoints": 0,
+          "polyline_length_m": 297.845678,
+          "endpoint_gap_m": 288.663239,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 6.485391,
+          "declared_width_median_m": 7.300477,
+          "declared_width_max_m": 12.15278
+        },
+        {
+          "route_index": 2,
+          "primary": false,
+          "route_type_hash": "0xe6551183",
+          "closed_by_geometry": false,
+          "samples": 47,
+          "checkpoints": 0,
+          "polyline_length_m": 323.299659,
+          "endpoint_gap_m": 315.048082,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.00003,
+          "declared_width_median_m": 5.999974,
+          "declared_width_max_m": 11.00022
+        },
+        {
+          "route_index": 3,
+          "primary": false,
+          "route_type_hash": "0x5a96f3b0",
+          "closed_by_geometry": false,
+          "samples": 10,
+          "checkpoints": 0,
+          "polyline_length_m": 101.594823,
+          "endpoint_gap_m": 101.244546,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.456943,
+          "declared_width_median_m": 3.999964,
+          "declared_width_max_m": 10.000197
+        },
+        {
+          "route_index": 4,
+          "primary": false,
+          "route_type_hash": "0x7b3c2bf",
+          "closed_by_geometry": false,
+          "samples": 10,
+          "checkpoints": 0,
+          "polyline_length_m": 111.993308,
+          "endpoint_gap_m": 111.258673,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.752568,
+          "declared_width_median_m": 4.000005,
+          "declared_width_max_m": 13.035646
+        },
+        {
+          "route_index": 5,
+          "primary": false,
+          "route_type_hash": "0x58e8ae09",
+          "closed_by_geometry": false,
+          "samples": 19,
+          "checkpoints": 0,
+          "polyline_length_m": 150.084709,
+          "endpoint_gap_m": 140.401875,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 7.370787,
+          "declared_width_median_m": 11.550337,
+          "declared_width_max_m": 14.000162
+        }
+      ]
+    },
+    {
+      "resource_hash": "d57916630e0e66ab",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 942,
+          "checkpoints": 1,
+          "polyline_length_m": 4470.683286,
+          "endpoint_gap_m": 4270.147798,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.999936,
+          "declared_width_median_m": 12.0,
+          "declared_width_max_m": 54.874783
+        }
+      ]
+    },
+    {
+      "resource_hash": "d631b06f58fd7e76",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 213,
+          "checkpoints": 7,
+          "polyline_length_m": 1010.143785,
+          "endpoint_gap_m": 852.148245,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.297773,
+          "declared_width_median_m": 13.274687,
+          "declared_width_max_m": 20.863197
+        }
+      ]
+    },
+    {
+      "resource_hash": "daed126c6a105a33",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 292,
+          "checkpoints": 2,
+          "polyline_length_m": 1436.308198,
+          "endpoint_gap_m": 1054.07969,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999895,
+          "declared_width_median_m": 10.759924,
+          "declared_width_max_m": 13.330112
+        }
+      ]
+    },
+    {
+      "resource_hash": "dd4b98c7a5391882",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 215,
+          "checkpoints": 2,
+          "polyline_length_m": 1028.993625,
+          "endpoint_gap_m": 903.773551,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999581,
+          "declared_width_median_m": 3.999991,
+          "declared_width_max_m": 4.000436
+        }
+      ]
+    },
+    {
+      "resource_hash": "dd99990caeb82500",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 291,
+          "checkpoints": 5,
+          "polyline_length_m": 1355.604895,
+          "endpoint_gap_m": 3.229298,
+          "closed_loop_length_m": 1358.834193,
+          "declared_width_min_m": 9.81026,
+          "declared_width_median_m": 17.946236,
+          "declared_width_max_m": 28.363443
+        }
+      ]
+    },
+    {
+      "resource_hash": "e5608470457a9fdf",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 327,
+          "checkpoints": 6,
+          "polyline_length_m": 1700.645916,
+          "endpoint_gap_m": 2.605426,
+          "closed_loop_length_m": 1703.251342,
+          "declared_width_min_m": 7.940017,
+          "declared_width_median_m": 15.867689,
+          "declared_width_max_m": 33.54315
+        }
+      ]
+    },
+    {
+      "resource_hash": "e7f7bddaea17d238",
+      "resource_loop_flag": true,
+      "route_count": 2,
+      "aux_record_count": 1,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 436,
+          "checkpoints": 11,
+          "polyline_length_m": 2217.472649,
+          "endpoint_gap_m": 3.069469,
+          "closed_loop_length_m": 2220.542118,
+          "declared_width_min_m": 7.605248,
+          "declared_width_median_m": 15.499517,
+          "declared_width_max_m": 32.45019
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x12e5d684",
+          "closed_by_geometry": false,
+          "samples": 32,
+          "checkpoints": 1,
+          "polyline_length_m": 171.855023,
+          "endpoint_gap_m": 170.980152,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 17.892124,
+          "declared_width_median_m": 26.192508,
+          "declared_width_max_m": 52.403336
+        }
+      ]
+    },
+    {
+      "resource_hash": "ea05bb5a0c50135b",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 760,
+          "checkpoints": 2,
+          "polyline_length_m": 3933.649799,
+          "endpoint_gap_m": 3873.701622,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.999945,
+          "declared_width_median_m": 13.99999,
+          "declared_width_max_m": 18.59338
+        }
+      ]
+    },
+    {
+      "resource_hash": "eb44a8a54c04dbdd",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 1407,
+          "checkpoints": 8,
+          "polyline_length_m": 6916.843306,
+          "endpoint_gap_m": 27.966465,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 5.521014,
+          "declared_width_median_m": 14.08168,
+          "declared_width_max_m": 30.499887
+        }
+      ]
+    },
+    {
+      "resource_hash": "ed424e690d230b4a",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 475,
+          "checkpoints": 2,
+          "polyline_length_m": 829.212815,
+          "endpoint_gap_m": 741.309502,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999938,
+          "declared_width_median_m": 5.000167,
+          "declared_width_max_m": 8.000119
+        }
+      ]
+    },
+    {
+      "resource_hash": "ee6a96ef081dbb25",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 183,
+          "checkpoints": 7,
+          "polyline_length_m": 1017.544021,
+          "endpoint_gap_m": 604.738862,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.212679,
+          "declared_width_median_m": 11.816701,
+          "declared_width_max_m": 19.703403
+        }
+      ]
+    },
+    {
+      "resource_hash": "eee24694be70ce95",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 188,
+          "checkpoints": 2,
+          "polyline_length_m": 942.582296,
+          "endpoint_gap_m": 495.56377,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999882,
+          "declared_width_median_m": 9.240009,
+          "declared_width_max_m": 12.060063
+        }
+      ]
+    },
+    {
+      "resource_hash": "efcdcf62f83d5dab",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 242,
+          "checkpoints": 2,
+          "polyline_length_m": 1178.37632,
+          "endpoint_gap_m": 521.588676,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999923,
+          "declared_width_median_m": 11.010012,
+          "declared_width_max_m": 16.950022
+        }
+      ]
+    },
+    {
+      "resource_hash": "f03c21e78d769f61",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 139,
+          "checkpoints": 6,
+          "polyline_length_m": 703.387428,
+          "endpoint_gap_m": 531.24811,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 4.62461,
+          "declared_width_median_m": 13.290534,
+          "declared_width_max_m": 21.564148
+        }
+      ]
+    },
+    {
+      "resource_hash": "f458f1e781c19469",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 197,
+          "checkpoints": 2,
+          "polyline_length_m": 973.239218,
+          "endpoint_gap_m": 633.371621,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999871,
+          "declared_width_median_m": 9.370043,
+          "declared_width_max_m": 12.869974
+        }
+      ]
+    },
+    {
+      "resource_hash": "f62a3f1f9c10ffbf",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 393,
+          "checkpoints": 6,
+          "polyline_length_m": 1891.403019,
+          "endpoint_gap_m": 4.560017,
+          "closed_loop_length_m": 1895.963036,
+          "declared_width_min_m": 9.937183,
+          "declared_width_median_m": 16.260782,
+          "declared_width_max_m": 23.222607
+        }
+      ]
+    },
+    {
+      "resource_hash": "f687cc36ec2c50ca",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 43,
+          "checkpoints": 2,
+          "polyline_length_m": 236.985254,
+          "endpoint_gap_m": 163.264384,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 14.999756,
+          "declared_width_median_m": 14.999989,
+          "declared_width_max_m": 15.000403
+        }
+      ]
+    },
+    {
+      "resource_hash": "f6f4fa768e65502d",
+      "resource_loop_flag": true,
+      "route_count": 2,
+      "aux_record_count": 1,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 509,
+          "checkpoints": 9,
+          "polyline_length_m": 2466.303753,
+          "endpoint_gap_m": 5.251803,
+          "closed_loop_length_m": 2471.555557,
+          "declared_width_min_m": 5.347094,
+          "declared_width_median_m": 9.657612,
+          "declared_width_max_m": 18.728493
+        },
+        {
+          "route_index": 1,
+          "primary": false,
+          "route_type_hash": "0x489e8d97",
+          "closed_by_geometry": false,
+          "samples": 11,
+          "checkpoints": 1,
+          "polyline_length_m": 66.438687,
+          "endpoint_gap_m": 66.399996,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 10.999925,
+          "declared_width_median_m": 10.999976,
+          "declared_width_max_m": 11.999929
+        }
+      ]
+    },
+    {
+      "resource_hash": "fb87e4bd7d906c69",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 89,
+          "checkpoints": 5,
+          "polyline_length_m": 519.633234,
+          "endpoint_gap_m": 4.753896,
+          "closed_loop_length_m": 524.38713,
+          "declared_width_min_m": 8.178221,
+          "declared_width_median_m": 17.409359,
+          "declared_width_max_m": 25.479153
+        }
+      ]
+    },
+    {
+      "resource_hash": "fc057b1a12010cdc",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": false,
+          "samples": 2209,
+          "checkpoints": 1,
+          "polyline_length_m": 11033.934082,
+          "endpoint_gap_m": 644.043751,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 8.500015,
+          "declared_width_median_m": 12.500265,
+          "declared_width_max_m": 24.000376
+        }
+      ]
+    },
+    {
+      "resource_hash": "fff61a405a944c33",
+      "resource_loop_flag": false,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0xda24a9df",
+          "closed_by_geometry": false,
+          "samples": 145,
+          "checkpoints": 2,
+          "polyline_length_m": 717.178283,
+          "endpoint_gap_m": 516.295226,
+          "closed_loop_length_m": null,
+          "declared_width_min_m": 3.999945,
+          "declared_width_median_m": 10.189961,
+          "declared_width_max_m": 12.050086
+        }
+      ]
+    },
+    {
+      "resource_hash": "fffff969b1dae076",
+      "resource_loop_flag": true,
+      "route_count": 1,
+      "aux_record_count": 0,
+      "routes": [
+        {
+          "route_index": 0,
+          "primary": true,
+          "route_type_hash": "0x27eb33d7",
+          "closed_by_geometry": true,
+          "samples": 994,
+          "checkpoints": 17,
+          "polyline_length_m": 4905.661358,
+          "endpoint_gap_m": 1.567987,
+          "closed_loop_length_m": 4907.229344,
+          "declared_width_min_m": 4.740607,
+          "declared_width_median_m": 11.518828,
+          "declared_width_max_m": 21.224989
+        }
+      ]
+    }
+  ]
+}
