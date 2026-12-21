@@ -143,6 +143,16 @@ dry Gellhorn races invoke it materially, which tyre preset each car uses, or
 the exact engine force formula. `maxGforceLateral` is best treated as the
 dry/standard baseline pending a controlled dry-versus-wet test.
 
+`docs/RACING_PHYSICS_ASSET_MAP.md` maps the rest of the racing-relevant
+physics. The performance table also supplies acceleration times and a
+stopping-distance field that implies braking deceleration; `grip_priors` now
+includes those derived envelopes alongside lateral g. Raw handling adds mass,
+centre of mass, drag, flat-speed ceiling, gear ratios, RPM torque curves,
+brakes, steering and suspension parameters. Mass and handling geometry affect
+rotation/contact; engine/gearing mostly matter to launch and corner exit;
+surface/material and oriented collision data remain the main unfinished
+world-physics sources.
+
 ## Folder map
 
 ### `race/`

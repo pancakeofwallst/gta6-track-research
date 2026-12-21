@@ -30,6 +30,8 @@ import numpy as np
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 GRAVITY_MPS2 = 9.80665
+SPEED_20MPH_MPS = 8.9408
+SPEED_60MPH_MPS = 26.8224
 TRACTION_HIGH = "_0xEDF48412/_0xBC174DC7/_0xEEC0C4FA/_0xEEC0C4FA"
 TRACTION_LOW = "_0xEDF48412/_0xBC174DC7/_0x7CE64D35/_0x7CE64D35"
 FLAT_MAX_SPEED = "_0x6FDD2F18/_0xB52D7A76/_0xB52D7A76"
@@ -327,6 +329,10 @@ def extract(handling_xml: Path, metadata_dir: Path, output_dir: Path) -> None:
             "performance": road,
             "ratings": ratings[name],
             "handling": {
+                "mass_kg": numeric.get("_0xB4E0F8B0/_0x23762435/_0x23762435"),
+                "drag_coefficient_candidate": numeric.get("_0xB4E0F8B0/_0x864AAADD/_0x864AAADD"),
+                "centre_of_mass_y_candidate": numeric.get("_0xB4E0F8B0/_0x9044A6A6/_0x9044A6A6#1"),
+                "centre_of_mass_z_candidate": numeric.get("_0xB4E0F8B0/_0x9044A6A6/_0x9044A6A6#2"),
                 "traction_high_candidate": numeric[TRACTION_HIGH],
                 "traction_low_candidate": numeric[TRACTION_LOW],
                 "flat_max_speed_raw": numeric.get(FLAT_MAX_SPEED),
@@ -344,9 +350,16 @@ def extract(handling_xml: Path, metadata_dir: Path, output_dir: Path) -> None:
     ordinary_field_reference_max_g = 1.537
     ordinary_field_reference_lat_g = 1.620
     for row in rows:
+        performance_fields = row["performance"]
+        braking_distance = performance_fields.get("brakingSixtyZero", 0.0)
+        zero_sixty = performance_fields.get("accelZeroSixty", 0.0)
+        zero_twenty = performance_fields.get("accelZeroTwenty", 0.0)
         row["derived"] = {
             "max_lateral_accel_mps2": row["max_g"] * GRAVITY_MPS2,
             "roadest_avg_lateral_accel_mps2": row["roadest_avg_lat_g"] * GRAVITY_MPS2,
+            "implied_braking_decel_mps2": SPEED_60MPH_MPS * SPEED_60MPH_MPS / (2.0 * braking_distance) if braking_distance > 0.0 else None,
+            "average_zero_to_60mph_accel_mps2": SPEED_60MPH_MPS / zero_sixty if zero_sixty > 0.0 else None,
+            "average_zero_to_20mph_accel_mps2": SPEED_20MPH_MPS / zero_twenty if zero_twenty > 0.0 else None,
             "grip_scale_vs_fleet_median_max_g": row["max_g"] / fleet_median_max_g,
             "corner_speed_multiplier_vs_fleet_median": math.sqrt(row["max_g"] / fleet_median_max_g),
             "grip_scale_vs_v064_ordinary_median_max_g": row["max_g"] / ordinary_field_reference_max_g,
@@ -454,7 +467,8 @@ def extract(handling_xml: Path, metadata_dir: Path, output_dir: Path) -> None:
     with (output_dir / "grip_priors.csv").open("w", newline="", encoding="utf-8") as stream:
         fields = [
             "key", "source_name", "model_id32", "max_g", "max_lateral_accel_mps2",
-            "roadest_avg_lat_g", "roadest_avg_lateral_accel_mps2", "traction_high_candidate",
+            "roadest_avg_lat_g", "roadest_avg_lateral_accel_mps2", "implied_braking_decel_mps2",
+            "average_zero_to_60mph_accel_mps2", "mass_kg", "traction_high_candidate",
             "traction_low_candidate", "flat_max_speed_raw", "topSpeed", "brakingSixtyZero",
             "turnRadius", "ratings_road_handling", "grip_scale_vs_fleet_median_max_g",
             "grip_scale_vs_v064_ordinary_median_max_g", "grip_scale_clamped_to_car_grip_book",
@@ -467,6 +481,9 @@ def extract(handling_xml: Path, metadata_dir: Path, output_dir: Path) -> None:
                 "max_g": row["max_g"], "max_lateral_accel_mps2": row["derived"]["max_lateral_accel_mps2"],
                 "roadest_avg_lat_g": row["roadest_avg_lat_g"],
                 "roadest_avg_lateral_accel_mps2": row["derived"]["roadest_avg_lateral_accel_mps2"],
+                "implied_braking_decel_mps2": row["derived"]["implied_braking_decel_mps2"],
+                "average_zero_to_60mph_accel_mps2": row["derived"]["average_zero_to_60mph_accel_mps2"],
+                "mass_kg": row["handling"]["mass_kg"],
                 "traction_high_candidate": row["handling"]["traction_high_candidate"],
                 "traction_low_candidate": row["handling"]["traction_low_candidate"],
                 "flat_max_speed_raw": row["handling"]["flat_max_speed_raw"],

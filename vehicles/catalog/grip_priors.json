@@ -65,6 +65,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 9200.0,
+        "drag_coefficient_candidate": 0.00046,
+        "centre_of_mass_y_candidate": -0.35,
+        "centre_of_mass_z_candidate": 0.58,
         "traction_high_candidate": 1.11,
         "traction_low_candidate": 0.91,
         "flat_max_speed_raw": 41.9,
@@ -74,6 +78,9 @@
       "derived": {
         "max_lateral_accel_mps2": 1.2835335786,
         "roadest_avg_lateral_accel_mps2": 9.1724735578,
+        "implied_braking_decel_mps2": 6.9997880506771235,
+        "average_zero_to_60mph_accel_mps2": null,
+        "average_zero_to_20mph_accel_mps2": 2.3634152788791964,
         "grip_scale_vs_fleet_median_max_g": 0.09694084256260262,
         "corner_speed_multiplier_vs_fleet_median": 0.3113532440213248,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.0851554977228367,
@@ -138,6 +145,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1295.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.025,
+        "centre_of_mass_z_candidate": 0.0,
         "traction_high_candidate": 1.59,
         "traction_low_candidate": 1.28,
         "flat_max_speed_raw": 63.2,
@@ -147,6 +158,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.8212571504,
         "roadest_avg_lateral_accel_mps2": 13.64429615115,
+        "implied_braking_decel_mps2": 12.926284571926024,
+        "average_zero_to_60mph_accel_mps2": 3.2445143340994314,
+        "average_zero_to_20mph_accel_mps2": 4.325495887760038,
         "grip_scale_vs_fleet_median_max_g": 1.0438716491512379,
         "corner_speed_multiplier_vs_fleet_median": 1.0217003715137025,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9169655172413793,
@@ -211,6 +225,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2550.0,
+        "drag_coefficient_candidate": 0.00044,
+        "centre_of_mass_y_candidate": -0.09,
+        "centre_of_mass_z_candidate": 0.31,
         "traction_high_candidate": 1.82,
         "traction_low_candidate": 1.35,
         "flat_max_speed_raw": 64.0,
@@ -220,6 +238,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.39024879005,
         "roadest_avg_lateral_accel_mps2": 15.198571722949998,
+        "implied_braking_decel_mps2": 14.866916096411622,
+        "average_zero_to_60mph_accel_mps2": 3.7868699703515456,
+        "average_zero_to_20mph_accel_mps2": 8.011469534050178,
         "grip_scale_vs_fleet_median_max_g": 1.0868456156125683,
         "corner_speed_multiplier_vs_fleet_median": 1.0425188802187557,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.954715029277814,
@@ -284,6 +305,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1650.0,
+        "drag_coefficient_candidate": 0.00058,
+        "centre_of_mass_y_candidate": -0.08,
+        "centre_of_mass_z_candidate": 0.245,
         "traction_high_candidate": 1.7,
         "traction_low_candidate": 1.28,
         "flat_max_speed_raw": 64.0,
@@ -293,6 +318,9 @@
       "derived": {
         "max_lateral_accel_mps2": 4.2105832439999995,
         "roadest_avg_lateral_accel_mps2": 14.4687117967,
+        "implied_braking_decel_mps2": 11.473236606009449,
+        "average_zero_to_60mph_accel_mps2": 2.8890995260663503,
+        "average_zero_to_20mph_accel_mps2": 5.059875495189587,
         "grip_scale_vs_fleet_median_max_g": 0.31801075886035773,
         "corner_speed_multiplier_vs_fleet_median": 0.5639244265505421,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.2793493819128172,
@@ -357,6 +385,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 260.0,
+        "drag_coefficient_candidate": 0.00065,
+        "centre_of_mass_y_candidate": 0.045,
+        "centre_of_mass_z_candidate": 0.035,
         "traction_high_candidate": 2.52,
         "traction_low_candidate": 2.11,
         "flat_max_speed_raw": 75.5,
@@ -366,6 +398,9 @@
       "derived": {
         "max_lateral_accel_mps2": 20.38315144495,
         "roadest_avg_lateral_accel_mps2": 23.0799311617,
+        "implied_braking_decel_mps2": 19.244223579304347,
+        "average_zero_to_60mph_accel_mps2": 7.249297297297296,
+        "average_zero_to_20mph_accel_mps2": 7.352631578947368,
         "grip_scale_vs_fleet_median_max_g": 1.5394687821956636,
         "corner_speed_multiplier_vs_fleet_median": 1.2407533123855297,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.3523116460637605,
@@ -430,6 +465,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 3350.0,
+        "drag_coefficient_candidate": 0.0004,
+        "centre_of_mass_y_candidate": -0.17,
+        "centre_of_mass_z_candidate": 0.4,
         "traction_high_candidate": 1.35,
         "traction_low_candidate": 1.12,
         "flat_max_speed_raw": 46.7,
@@ -439,6 +478,9 @@
       "derived": {
         "max_lateral_accel_mps2": 3.1664888317999997,
         "roadest_avg_lateral_accel_mps2": 11.81833714775,
+        "implied_braking_decel_mps2": 3.1881598856986404,
+        "average_zero_to_60mph_accel_mps2": 1.8022172949002218,
+        "average_zero_to_20mph_accel_mps2": 4.832864864864864,
         "grip_scale_vs_fleet_median_max_g": 0.23915392665813917,
         "corner_speed_multiplier_vs_fleet_median": 0.48903366618070293,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.21007937540663632,
@@ -503,6 +545,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 3980.0,
+        "drag_coefficient_candidate": 0.0004,
+        "centre_of_mass_y_candidate": 0.11,
+        "centre_of_mass_z_candidate": 0.56,
         "traction_high_candidate": 1.4,
         "traction_low_candidate": 1.3,
         "flat_max_speed_raw": 60.0,
@@ -512,6 +558,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.6586024283,
         "roadest_avg_lateral_accel_mps2": 12.87743573445,
+        "implied_braking_decel_mps2": 8.424462464315765,
+        "average_zero_to_60mph_accel_mps2": 1.5639881558031303,
+        "average_zero_to_20mph_accel_mps2": 3.331147540983606,
         "grip_scale_vs_fleet_median_max_g": 0.2007950268971509,
         "corner_speed_multiplier_vs_fleet_median": 0.4481015810027352,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.17638386467143788,
@@ -576,6 +625,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1970.0,
+        "drag_coefficient_candidate": 0.00053,
+        "centre_of_mass_y_candidate": 0.02,
+        "centre_of_mass_z_candidate": 0.23,
         "traction_high_candidate": 1.79,
         "traction_low_candidate": 1.53,
         "flat_max_speed_raw": 67.3,
@@ -585,6 +638,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.0737036485,
         "roadest_avg_lateral_accel_mps2": 16.05139723355,
+        "implied_braking_decel_mps2": 15.391685990250519,
+        "average_zero_to_60mph_accel_mps2": 4.433454545454545,
+        "average_zero_to_20mph_accel_mps2": 7.6613538988860315,
         "grip_scale_vs_fleet_median_max_g": 1.1384645922691152,
         "corner_speed_multiplier_vs_fleet_median": 1.0669885623890798,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0000585556278465,
@@ -649,6 +705,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 140.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": 0.1,
+        "centre_of_mass_z_candidate": -0.07,
         "traction_high_candidate": 1.9,
         "traction_low_candidate": 1.65,
         "flat_max_speed_raw": 36.0,
@@ -658,6 +718,9 @@
       "derived": {
         "max_lateral_accel_mps2": 16.215688041,
         "roadest_avg_lateral_accel_mps2": 15.66530942305,
+        "implied_braking_decel_mps2": 8.823383619001739,
+        "average_zero_to_60mph_accel_mps2": 2.0712276392874407,
+        "average_zero_to_20mph_accel_mps2": 5.475076546233925,
         "grip_scale_vs_fleet_median_max_g": 1.2247147154042202,
         "corner_speed_multiplier_vs_fleet_median": 1.1066682951111504,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0758230318802864,
@@ -722,6 +785,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1700.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.035,
+        "centre_of_mass_z_candidate": 0.145,
         "traction_high_candidate": 1.56,
         "traction_low_candidate": 1.29,
         "flat_max_speed_raw": 59.75,
@@ -731,6 +798,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.58845337225,
         "roadest_avg_lateral_accel_mps2": 13.857473108849998,
+        "implied_braking_decel_mps2": 13.597161295824197,
+        "average_zero_to_60mph_accel_mps2": 3.3183718916243965,
+        "average_zero_to_20mph_accel_mps2": 6.094614860259031,
         "grip_scale_vs_fleet_median_max_g": 0.9507622525910218,
         "corner_speed_multiplier_vs_fleet_median": 0.9750703834036915,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8351756668835394,
@@ -795,6 +865,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1350.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.075,
+        "centre_of_mass_z_candidate": 0.24,
         "traction_high_candidate": 1.56,
         "traction_low_candidate": 1.28,
         "flat_max_speed_raw": 56.85,
@@ -804,6 +878,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.0884846491,
         "roadest_avg_lateral_accel_mps2": 13.959158262699999,
+        "implied_braking_decel_mps2": 13.747752488718753,
+        "average_zero_to_60mph_accel_mps2": 2.915477943969788,
+        "average_zero_to_20mph_accel_mps2": 4.791425509110396,
         "grip_scale_vs_fleet_median_max_g": 0.9885278818614027,
         "corner_speed_multiplier_vs_fleet_median": 0.9942473946968142,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8683500325309044,
@@ -868,6 +945,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1920.0,
+        "drag_coefficient_candidate": 0.00063,
+        "centre_of_mass_y_candidate": 0.015,
+        "centre_of_mass_z_candidate": 0.22,
         "traction_high_candidate": 1.96,
         "traction_low_candidate": 1.63,
         "flat_max_speed_raw": 74.6,
@@ -877,6 +958,9 @@
       "derived": {
         "max_lateral_accel_mps2": 16.603364528799997,
         "roadest_avg_lateral_accel_mps2": 17.783800795949997,
+        "implied_braking_decel_mps2": 16.882630464717458,
+        "average_zero_to_60mph_accel_mps2": 5.960533333333333,
+        "average_zero_to_20mph_accel_mps2": 10.720383693045564,
         "grip_scale_vs_fleet_median_max_g": 1.2539945768707461,
         "corner_speed_multiplier_vs_fleet_median": 1.11981899290499,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.1015432661027977,
@@ -941,6 +1025,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1800.0,
+        "drag_coefficient_candidate": 0.00054,
+        "centre_of_mass_y_candidate": -0.08,
+        "centre_of_mass_z_candidate": -0.045,
         "traction_high_candidate": 1.82,
         "traction_low_candidate": 1.59,
         "flat_max_speed_raw": 64.0,
@@ -950,6 +1038,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.105536034399998,
         "roadest_avg_lateral_accel_mps2": 16.496001324599998,
+        "implied_braking_decel_mps2": 15.338329221457798,
+        "average_zero_to_60mph_accel_mps2": 4.8477137176938365,
+        "average_zero_to_20mph_accel_mps2": 7.89126213592233,
         "grip_scale_vs_fleet_median_max_g": 1.1408687820475312,
         "corner_speed_multiplier_vs_fleet_median": 1.0681145921892141,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0021704619388419,
@@ -1014,6 +1105,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2615.0,
+        "drag_coefficient_candidate": 0.00051,
+        "centre_of_mass_y_candidate": -0.015,
+        "centre_of_mass_z_candidate": 0.2,
         "traction_high_candidate": 1.8,
         "traction_low_candidate": 1.44,
         "flat_max_speed_raw": 64.7,
@@ -1023,6 +1118,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.951218589999998,
         "roadest_avg_lateral_accel_mps2": 15.7527749344,
+        "implied_braking_decel_mps2": 15.149863502355483,
+        "average_zero_to_60mph_accel_mps2": 4.907135016465422,
+        "average_zero_to_20mph_accel_mps2": 7.25125709651257,
         "grip_scale_vs_fleet_median_max_g": 1.1292137203244397,
         "corner_speed_multiplier_vs_fleet_median": 1.0626446820666067,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.991932335718933,
@@ -1087,6 +1185,10 @@
         "fStrengthRating": 0.350018
       },
       "handling": {
+        "mass_kg": 960.0,
+        "drag_coefficient_candidate": 0.00067,
+        "centre_of_mass_y_candidate": 0.125,
+        "centre_of_mass_z_candidate": 0.05,
         "traction_high_candidate": 1.69,
         "traction_low_candidate": 1.44,
         "flat_max_speed_raw": 46.6,
@@ -1096,6 +1198,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.13678240035,
         "roadest_avg_lateral_accel_mps2": 14.049399055999999,
+        "implied_braking_decel_mps2": 12.297520725709829,
+        "average_zero_to_60mph_accel_mps2": 4.520121334681496,
+        "average_zero_to_20mph_accel_mps2": 7.346589975349218,
         "grip_scale_vs_fleet_median_max_g": 0.9921756436170095,
         "corner_speed_multiplier_vs_fleet_median": 0.9960801391539786,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8715543266102799,
@@ -1160,6 +1265,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1565.0,
+        "drag_coefficient_candidate": 0.00051,
+        "centre_of_mass_y_candidate": -0.085,
+        "centre_of_mass_z_candidate": 0.075,
         "traction_high_candidate": 2.08,
         "traction_low_candidate": 1.79,
         "flat_max_speed_raw": 74.35,
@@ -1169,6 +1278,9 @@
       "derived": {
         "max_lateral_accel_mps2": 18.011177782849998,
         "roadest_avg_lateral_accel_mps2": 18.7096172025,
+        "implied_braking_decel_mps2": 17.157275517495744,
+        "average_zero_to_60mph_accel_mps2": 5.013532710280374,
+        "average_zero_to_20mph_accel_mps2": 7.774608695652174,
         "grip_scale_vs_fleet_median_max_g": 1.360321832576253,
         "corner_speed_multiplier_vs_fleet_median": 1.1663283553855033,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.1949440468445023,
@@ -1233,6 +1345,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 6250.0,
+        "drag_coefficient_candidate": 0.00045,
+        "centre_of_mass_y_candidate": -0.35,
+        "centre_of_mass_z_candidate": 0.42,
         "traction_high_candidate": 1.27,
         "traction_low_candidate": 1.06,
         "flat_max_speed_raw": 47.7,
@@ -1242,6 +1358,9 @@
       "derived": {
         "max_lateral_accel_mps2": 1.9910441494999997,
         "roadest_avg_lateral_accel_mps2": 10.466372765449998,
+        "implied_braking_decel_mps2": 6.439972387579094,
+        "average_zero_to_60mph_accel_mps2": 0.9489280071843201,
+        "average_zero_to_20mph_accel_mps2": 2.4953391013117496,
         "grip_scale_vs_fleet_median_max_g": 0.15037666380524134,
         "corner_speed_multiplier_vs_fleet_median": 0.38778430061729074,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.13209499024072868,
@@ -1306,6 +1425,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 930.0,
+        "drag_coefficient_candidate": 0.00065,
+        "centre_of_mass_y_candidate": -0.045,
+        "centre_of_mass_z_candidate": 0.1075,
         "traction_high_candidate": 1.75,
         "traction_low_candidate": 1.54,
         "flat_max_speed_raw": 58.9,
@@ -1315,6 +1438,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.6154744068,
         "roadest_avg_lateral_accel_mps2": 14.8898485743,
+        "implied_braking_decel_mps2": 14.802543261528573,
+        "average_zero_to_60mph_accel_mps2": 4.7473274336283176,
+        "average_zero_to_20mph_accel_mps2": 7.551351351351351,
         "grip_scale_vs_fleet_median_max_g": 1.028329591754355,
         "corner_speed_multiplier_vs_fleet_median": 1.014065871506558,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.903312947299935,
@@ -1379,6 +1505,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 5500.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.45,
+        "centre_of_mass_z_candidate": 0.35,
         "traction_high_candidate": 1.44,
         "traction_low_candidate": 1.25,
         "flat_max_speed_raw": 42.0,
@@ -1388,6 +1518,9 @@
       "derived": {
         "max_lateral_accel_mps2": 1.8186236292,
         "roadest_avg_lateral_accel_mps2": 12.033720601699999,
+        "implied_braking_decel_mps2": 5.764998212824542,
+        "average_zero_to_60mph_accel_mps2": 0.7770779165583384,
+        "average_zero_to_20mph_accel_mps2": 2.5185352112676056,
         "grip_scale_vs_fleet_median_max_g": 0.13735433950329706,
         "corner_speed_multiplier_vs_fleet_median": 0.3706134637372165,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.1206558230318803,
@@ -1452,6 +1585,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2130.0,
+        "drag_coefficient_candidate": 0.00057,
+        "centre_of_mass_y_candidate": 0.045,
+        "centre_of_mass_z_candidate": 0.21,
         "traction_high_candidate": 1.65,
         "traction_low_candidate": 1.43,
         "flat_max_speed_raw": 55.8,
@@ -1461,6 +1598,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.48548726105,
         "roadest_avg_lateral_accel_mps2": 14.5381821053,
+        "implied_braking_decel_mps2": 15.249430547945524,
+        "average_zero_to_60mph_accel_mps2": 3.1250611674239774,
+        "average_zero_to_20mph_accel_mps2": 5.1090285714285715,
         "grip_scale_vs_fleet_median_max_g": 1.0185121131613466,
         "corner_speed_multiplier_vs_fleet_median": 1.0092136112644075,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8946890045543267,
@@ -1525,6 +1665,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2235.0,
+        "drag_coefficient_candidate": 0.0006,
+        "centre_of_mass_y_candidate": 0.1,
+        "centre_of_mass_z_candidate": 0.105,
         "traction_high_candidate": 1.49,
         "traction_low_candidate": 1.24,
         "flat_max_speed_raw": 52.8,
@@ -1534,6 +1678,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.4291639563,
         "roadest_avg_lateral_accel_mps2": 12.9067870379,
+        "implied_braking_decel_mps2": 13.687980181760045,
+        "average_zero_to_60mph_accel_mps2": 3.3528,
+        "average_zero_to_20mph_accel_mps2": 5.960533333333333,
         "grip_scale_vs_fleet_median_max_g": 0.9387316750892313,
         "corner_speed_multiplier_vs_fleet_median": 0.9688816620667517,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8246076772934289,
@@ -1598,6 +1745,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2980.0,
+        "drag_coefficient_candidate": 0.00054,
+        "centre_of_mass_y_candidate": 0.06,
+        "centre_of_mass_z_candidate": -0.13,
         "traction_high_candidate": 1.5,
         "traction_low_candidate": 1.41,
         "flat_max_speed_raw": 49.5,
@@ -1607,6 +1758,9 @@
       "derived": {
         "max_lateral_accel_mps2": 3.0507311351999995,
         "roadest_avg_lateral_accel_mps2": 13.388126839849997,
+        "implied_braking_decel_mps2": 13.080748031999999,
+        "average_zero_to_60mph_accel_mps2": 2.8583117158661855,
+        "average_zero_to_20mph_accel_mps2": 5.5292517006802715,
         "grip_scale_vs_fleet_median_max_g": 0.23041114904124968,
         "corner_speed_multiplier_vs_fleet_median": 0.48001161344414334,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.20239947950553025,
@@ -1671,6 +1825,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2400.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": 0.16,
+        "centre_of_mass_z_candidate": -0.16,
         "traction_high_candidate": 1.48,
         "traction_low_candidate": 1.31,
         "flat_max_speed_raw": 51.8,
@@ -1680,6 +1838,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.393160030349998,
         "roadest_avg_lateral_accel_mps2": 12.29880415785,
+        "implied_braking_decel_mps2": 12.213519735097556,
+        "average_zero_to_60mph_accel_mps2": 3.0594730238393977,
+        "average_zero_to_20mph_accel_mps2": 4.625349198137609,
         "grip_scale_vs_fleet_median_max_g": 0.8604858892724695,
         "corner_speed_multiplier_vs_fleet_median": 0.9276237864956188,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7558744307091737,
@@ -1744,6 +1905,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1980.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": 0.155,
+        "centre_of_mass_z_candidate": 0.09,
         "traction_high_candidate": 1.475,
         "traction_low_candidate": 1.21,
         "flat_max_speed_raw": 55.8,
@@ -1753,6 +1918,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.8239171316,
         "roadest_avg_lateral_accel_mps2": 13.000450352049999,
+        "implied_braking_decel_mps2": 12.995258135661,
+        "average_zero_to_60mph_accel_mps2": 3.1433727879995312,
+        "average_zero_to_20mph_accel_mps2": 6.31412429378531,
         "grip_scale_vs_fleet_median_max_g": 0.8930194801587684,
         "corner_speed_multiplier_vs_fleet_median": 0.9449970794445708,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7844528301886794,
@@ -1817,6 +1985,10 @@
         "fStrengthRating": 0.350018
       },
       "handling": {
+        "mass_kg": 760.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": -0.025,
+        "centre_of_mass_z_candidate": 0.02,
         "traction_high_candidate": 1.56,
         "traction_low_candidate": 1.27,
         "flat_max_speed_raw": 32.6,
@@ -1826,6 +1998,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.521522985999999,
         "roadest_avg_lateral_accel_mps2": 12.4872193243,
+        "implied_braking_decel_mps2": 9.662290194440253,
+        "average_zero_to_60mph_accel_mps2": 2.15440946550928,
+        "average_zero_to_20mph_accel_mps2": 5.059875495189587,
         "grip_scale_vs_fleet_median_max_g": 0.9457072324931507,
         "corner_speed_multiplier_vs_fleet_median": 0.9724747978704388,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8307351984385166,
@@ -1890,6 +2065,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 260.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": -0.025,
+        "centre_of_mass_z_candidate": 0.05,
         "traction_high_candidate": 1.9,
         "traction_low_candidate": 1.57,
         "flat_max_speed_raw": 40.3,
@@ -1899,6 +2078,9 @@
       "derived": {
         "max_lateral_accel_mps2": 17.397458012549997,
         "roadest_avg_lateral_accel_mps2": 15.88370351855,
+        "implied_braking_decel_mps2": 15.927431866413814,
+        "average_zero_to_60mph_accel_mps2": 3.6003221476510063,
+        "average_zero_to_20mph_accel_mps2": 6.386285714285714,
         "grip_scale_vs_fleet_median_max_g": 1.3139697054312023,
         "corner_speed_multiplier_vs_fleet_median": 1.146285176311376,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.1542270657124267,
@@ -1963,6 +2145,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 920.0,
+        "drag_coefficient_candidate": 0.00059,
+        "centre_of_mass_y_candidate": -0.08,
+        "centre_of_mass_z_candidate": 0.115,
         "traction_high_candidate": 1.66,
         "traction_low_candidate": 1.39,
         "flat_max_speed_raw": 59.6,
@@ -1972,6 +2158,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.054027794799998,
         "roadest_avg_lateral_accel_mps2": 14.728764541399999,
+        "implied_braking_decel_mps2": 13.35123383398896,
+        "average_zero_to_60mph_accel_mps2": 3.1250611674239774,
+        "average_zero_to_20mph_accel_mps2": 5.1090285714285715,
         "grip_scale_vs_fleet_median_max_g": 1.0614520091575483,
         "corner_speed_multiplier_vs_fleet_median": 1.0302679307624538,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9324085881587508,
@@ -2036,6 +2225,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1800.0,
+        "drag_coefficient_candidate": 0.00057,
+        "centre_of_mass_y_candidate": -0.07,
+        "centre_of_mass_z_candidate": 0.14,
         "traction_high_candidate": 1.47,
         "traction_low_candidate": 1.21,
         "flat_max_speed_raw": 56.0,
@@ -2045,6 +2238,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.4500325075,
         "roadest_avg_lateral_accel_mps2": 12.78056564575,
+        "implied_braking_decel_mps2": 12.0605678422293,
+        "average_zero_to_60mph_accel_mps2": 3.1931424770068477,
+        "average_zero_to_20mph_accel_mps2": 5.1090285714285715,
         "grip_scale_vs_fleet_median_max_g": 0.9403078044325675,
         "corner_speed_multiplier_vs_fleet_median": 0.969694696506363,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8259921925829539,
@@ -2109,6 +2305,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1450.0,
+        "drag_coefficient_candidate": 0.00045,
+        "centre_of_mass_y_candidate": -0.01,
+        "centre_of_mass_z_candidate": -0.08,
         "traction_high_candidate": 1.54,
         "traction_low_candidate": 1.26,
         "flat_max_speed_raw": 54.43,
@@ -2118,6 +2318,9 @@
       "derived": {
         "max_lateral_accel_mps2": 3.3043507175,
         "roadest_avg_lateral_accel_mps2": 13.4801426368,
+        "implied_braking_decel_mps2": 9.762677398900324,
+        "average_zero_to_60mph_accel_mps2": 2.5706725540854363,
+        "average_zero_to_20mph_accel_mps2": 4.395673549655851,
         "grip_scale_vs_fleet_median_max_g": 0.24956615706632557,
         "corner_speed_multiplier_vs_fleet_median": 0.49956596868314157,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.21922576447625247,
@@ -2182,6 +2385,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 3850.0,
+        "drag_coefficient_candidate": 0.0008,
+        "centre_of_mass_y_candidate": -0.28,
+        "centre_of_mass_z_candidate": 0.46,
         "traction_high_candidate": 1.31,
         "traction_low_candidate": 1.11,
         "flat_max_speed_raw": 48.7,
@@ -2191,6 +2398,9 @@
       "derived": {
         "max_lateral_accel_mps2": 3.31767795485,
         "roadest_avg_lateral_accel_mps2": 11.30348802275,
+        "implied_braking_decel_mps2": 7.656237827075803,
+        "average_zero_to_60mph_accel_mps2": 1.8022172949002218,
+        "average_zero_to_20mph_accel_mps2": 3.4829762368523562,
         "grip_scale_vs_fleet_median_max_g": 0.25057271711218737,
         "corner_speed_multiplier_vs_fleet_median": 0.5005723894824677,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.22010995445673393,
@@ -2255,6 +2465,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 17000.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": 0.0,
+        "centre_of_mass_z_candidate": 0.0,
         "traction_high_candidate": 1.38,
         "traction_low_candidate": 1.16,
         "flat_max_speed_raw": 32.75,
@@ -2264,6 +2478,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.2579419359,
         "roadest_avg_lateral_accel_mps2": 10.29138290285,
+        "implied_braking_decel_mps2": 8.524479066811315,
+        "average_zero_to_60mph_accel_mps2": null,
+        "average_zero_to_20mph_accel_mps2": 2.7792353124028595,
         "grip_scale_vs_fleet_median_max_g": 0.170534528564752,
         "corner_speed_multiplier_vs_fleet_median": 0.4129582649188075,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.14980221210149644,
@@ -2328,6 +2545,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1910.0,
+        "drag_coefficient_candidate": 0.00054,
+        "centre_of_mass_y_candidate": -0.015,
+        "centre_of_mass_z_candidate": 0.27,
         "traction_high_candidate": 1.45,
         "traction_low_candidate": 1.235,
         "flat_max_speed_raw": 57.0,
@@ -2337,6 +2558,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.13056127045,
         "roadest_avg_lateral_accel_mps2": 12.888625122099999,
+        "implied_braking_decel_mps2": 12.562265422799952,
+        "average_zero_to_60mph_accel_mps2": 3.2445143340994314,
+        "average_zero_to_20mph_accel_mps2": 4.063999999999999,
         "grip_scale_vs_fleet_median_max_g": 0.9161792491610148,
         "corner_speed_multiplier_vs_fleet_median": 0.9571725284195189,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.804797007156799,
@@ -2401,6 +2625,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1880.0,
+        "drag_coefficient_candidate": 0.00042,
+        "centre_of_mass_y_candidate": 0.0,
+        "centre_of_mass_z_candidate": 0.089,
         "traction_high_candidate": 1.74,
         "traction_low_candidate": 1.48,
         "flat_max_speed_raw": 63.1,
@@ -2410,6 +2638,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.64708495355,
         "roadest_avg_lateral_accel_mps2": 15.2742888676,
+        "implied_braking_decel_mps2": 15.137568129048024,
+        "average_zero_to_60mph_accel_mps2": 3.9642920484776822,
+        "average_zero_to_20mph_accel_mps2": 6.54524158125915,
         "grip_scale_vs_fleet_median_max_g": 1.1062435608672563,
         "corner_speed_multiplier_vs_fleet_median": 1.0517811373414416,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9717547169811321,
@@ -2474,6 +2705,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2000.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": 0.04,
+        "centre_of_mass_z_candidate": 0.185,
         "traction_high_candidate": 1.84,
         "traction_low_candidate": 1.54,
         "flat_max_speed_raw": 71.5,
@@ -2483,6 +2718,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.157736832349999,
         "roadest_avg_lateral_accel_mps2": 16.59135138255,
+        "implied_braking_decel_mps2": 16.2134706034406,
+        "average_zero_to_60mph_accel_mps2": 6.46322891566265,
+        "average_zero_to_20mph_accel_mps2": 8.004297224709042,
         "grip_scale_vs_fleet_median_max_g": 1.1448113273927278,
         "corner_speed_multiplier_vs_fleet_median": 1.0699585633998767,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0056337020169162,
@@ -2547,6 +2785,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2350.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.015,
+        "centre_of_mass_z_candidate": 0.16,
         "traction_high_candidate": 1.53,
         "traction_low_candidate": 1.32,
         "flat_max_speed_raw": 53.35,
@@ -2556,6 +2798,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.017353302850001,
         "roadest_avg_lateral_accel_mps2": 13.73357589275,
+        "implied_braking_decel_mps2": 7.946938668981788,
+        "average_zero_to_60mph_accel_mps2": 2.2891864565002598,
+        "average_zero_to_20mph_accel_mps2": 5.475076546233925,
         "grip_scale_vs_fleet_median_max_g": 0.90762904373833,
         "corner_speed_multiplier_vs_fleet_median": 0.9526956721526187,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7972862719583605,
@@ -2620,6 +2865,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 10000.0,
+        "drag_coefficient_candidate": 0.00045,
+        "centre_of_mass_y_candidate": -0.375,
+        "centre_of_mass_z_candidate": 0.52,
         "traction_high_candidate": 1.11,
         "traction_low_candidate": 0.91,
         "flat_max_speed_raw": 47.9,
@@ -2629,6 +2878,9 @@
       "derived": {
         "max_lateral_accel_mps2": 1.57270226715,
         "roadest_avg_lateral_accel_mps2": 9.5066253499,
+        "implied_braking_decel_mps2": 7.0424342774067075,
+        "average_zero_to_60mph_accel_mps2": 0.8596922801380679,
+        "average_zero_to_20mph_accel_mps2": 2.2543620776601108,
         "grip_scale_vs_fleet_median_max_g": 0.11878075137226204,
         "corner_speed_multiplier_vs_fleet_median": 0.34464583469449045,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.10434027325959663,
@@ -2693,6 +2945,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 400.0,
+        "drag_coefficient_candidate": 0.00065,
+        "centre_of_mass_y_candidate": -0.18,
+        "centre_of_mass_z_candidate": 0.23,
         "traction_high_candidate": 1.33,
         "traction_low_candidate": 1.08,
         "flat_max_speed_raw": 20.0,
@@ -2702,6 +2958,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.69567928335,
         "roadest_avg_lateral_accel_mps2": 11.59443171495,
+        "implied_braking_decel_mps2": null,
+        "average_zero_to_60mph_accel_mps2": null,
+        "average_zero_to_20mph_accel_mps2": 2.7510153846153846,
         "grip_scale_vs_fleet_median_max_g": 0.9588606540196112,
         "corner_speed_multiplier_vs_fleet_median": 0.9792143044398459,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8422895250487964,
@@ -2766,6 +3025,10 @@
         "fStrengthRating": 0.350018
       },
       "handling": {
+        "mass_kg": 455.0,
+        "drag_coefficient_candidate": 0.00065,
+        "centre_of_mass_y_candidate": -0.06,
+        "centre_of_mass_z_candidate": 0.2,
         "traction_high_candidate": 1.33,
         "traction_low_candidate": 1.08,
         "flat_max_speed_raw": 20.0,
@@ -2775,6 +3038,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.8474568054,
         "roadest_avg_lateral_accel_mps2": 11.59443171495,
+        "implied_braking_decel_mps2": null,
+        "average_zero_to_60mph_accel_mps2": null,
+        "average_zero_to_20mph_accel_mps2": 2.4835555555555553,
         "grip_scale_vs_fleet_median_max_g": 0.9703238842107835,
         "corner_speed_multiplier_vs_fleet_median": 0.9850501937519649,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8523591411841249,
@@ -2839,6 +3105,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2340.0,
+        "drag_coefficient_candidate": 0.00058,
+        "centre_of_mass_y_candidate": 0.155,
+        "centre_of_mass_z_candidate": -0.22,
         "traction_high_candidate": 1.58,
         "traction_low_candidate": 1.335,
         "flat_max_speed_raw": 58.45,
@@ -2848,6 +3118,9 @@
       "derived": {
         "max_lateral_accel_mps2": 4.057158204749999,
         "roadest_avg_lateral_accel_mps2": 13.29335537425,
+        "implied_braking_decel_mps2": 8.346755462217905,
+        "average_zero_to_60mph_accel_mps2": 3.5061956201051476,
+        "average_zero_to_20mph_accel_mps2": 6.622814814814814,
         "grip_scale_vs_fleet_median_max_g": 0.3064230974052378,
         "corner_speed_multiplier_vs_fleet_median": 0.5535549633100925,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.2691704619388419,
@@ -2912,6 +3185,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1540.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.0175,
+        "centre_of_mass_z_candidate": 0.085,
         "traction_high_candidate": 2.12,
         "traction_low_candidate": 1.7,
         "flat_max_speed_raw": 73.5,
@@ -2921,6 +3198,9 @@
       "derived": {
         "max_lateral_accel_mps2": 17.71591916465,
         "roadest_avg_lateral_accel_mps2": 19.1086105644,
+        "implied_braking_decel_mps2": 17.900801930966573,
+        "average_zero_to_60mph_accel_mps2": 6.818098627351295,
+        "average_zero_to_20mph_accel_mps2": 9.572591006423982,
         "grip_scale_vs_fleet_median_max_g": 1.3380219724873588,
         "corner_speed_multiplier_vs_fleet_median": 1.1567289969942651,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.175355237475602,
@@ -2985,6 +3265,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 265.0,
+        "drag_coefficient_candidate": 0.00075,
+        "centre_of_mass_y_candidate": 0.045,
+        "centre_of_mass_z_candidate": 0.1,
         "traction_high_candidate": 2.5,
         "traction_low_candidate": 2.1,
         "flat_max_speed_raw": 75.5,
@@ -2994,6 +3278,9 @@
       "derived": {
         "max_lateral_accel_mps2": 20.132415017750002,
         "roadest_avg_lateral_accel_mps2": 23.1366920519,
+        "implied_braking_decel_mps2": 18.80243398825691,
+        "average_zero_to_60mph_accel_mps2": 6.622814814814815,
+        "average_zero_to_20mph_accel_mps2": 6.7939209726443766,
         "grip_scale_vs_fleet_median_max_g": 1.520531528882496,
         "corner_speed_multiplier_vs_fleet_median": 1.2330983451787194,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.3356766428106703,
@@ -3058,6 +3345,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2830.0,
+        "drag_coefficient_candidate": 0.00061,
+        "centre_of_mass_y_candidate": 0.04,
+        "centre_of_mass_z_candidate": 0.24,
         "traction_high_candidate": 1.8,
         "traction_low_candidate": 1.5,
         "flat_max_speed_raw": 76.0,
@@ -3067,6 +3358,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.179137321699999,
         "roadest_avg_lateral_accel_mps2": 15.866041741899998,
+        "implied_braking_decel_mps2": 9.968232085081102,
+        "average_zero_to_60mph_accel_mps2": 4.457769652650822,
+        "average_zero_to_20mph_accel_mps2": 8.646808510638298,
         "grip_scale_vs_fleet_median_max_g": 0.9953745640276622,
         "corner_speed_multiplier_vs_fleet_median": 0.9976846014786749,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8743643461288224,
@@ -3131,6 +3425,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1530.0,
+        "drag_coefficient_candidate": 0.00047,
+        "centre_of_mass_y_candidate": 0.065,
+        "centre_of_mass_z_candidate": 0.06,
         "traction_high_candidate": 1.74,
         "traction_low_candidate": 1.47,
         "flat_max_speed_raw": 72.7,
@@ -3140,6 +3438,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.913178594649999,
         "roadest_avg_lateral_accel_mps2": 15.768877453699998,
+        "implied_braking_decel_mps2": 15.587243027447533,
+        "average_zero_to_60mph_accel_mps2": 3.8045957446808507,
+        "average_zero_to_20mph_accel_mps2": 5.64801010739103,
         "grip_scale_vs_fleet_median_max_g": 1.1263406913193639,
         "corner_speed_multiplier_vs_fleet_median": 1.0612919915458534,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9894085881587509,
@@ -3204,6 +3505,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1630.0,
+        "drag_coefficient_candidate": 0.00036,
+        "centre_of_mass_y_candidate": -0.08,
+        "centre_of_mass_z_candidate": 0.02,
         "traction_high_candidate": 2.21,
         "traction_low_candidate": 1.72,
         "flat_max_speed_raw": 78.0,
@@ -3213,6 +3518,9 @@
       "derived": {
         "max_lateral_accel_mps2": 17.99338851975,
         "roadest_avg_lateral_accel_mps2": 19.501209990499998,
+        "implied_braking_decel_mps2": 16.844226639243566,
+        "average_zero_to_60mph_accel_mps2": 4.761654535771347,
+        "average_zero_to_20mph_accel_mps2": 5.159145989613386,
         "grip_scale_vs_fleet_median_max_g": 1.3589782711905332,
         "corner_speed_multiplier_vs_fleet_median": 1.1657522340491282,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.1937638256343528,
@@ -3277,6 +3585,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2400.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.045,
+        "centre_of_mass_z_candidate": 0.18,
         "traction_high_candidate": 1.49,
         "traction_low_candidate": 1.19,
         "flat_max_speed_raw": 60.5,
@@ -3286,6 +3598,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.006487534649999,
         "roadest_avg_lateral_accel_mps2": 12.71119340365,
+        "implied_braking_decel_mps2": 12.835970279630448,
+        "average_zero_to_60mph_accel_mps2": 3.1492779147587178,
+        "average_zero_to_20mph_accel_mps2": 4.788859132297803,
         "grip_scale_vs_fleet_median_max_g": 0.906808389926104,
         "corner_speed_multiplier_vs_fleet_median": 0.9522648738277097,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7965653871177619,
@@ -3350,6 +3665,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 350.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": 0.075,
+        "centre_of_mass_z_candidate": 0.05,
         "traction_high_candidate": 2.13,
         "traction_low_candidate": 1.74,
         "flat_max_speed_raw": 60.5,
@@ -3359,6 +3678,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.123455163,
         "roadest_avg_lateral_accel_mps2": 17.3269972323,
+        "implied_braking_decel_mps2": 10.75267438064909,
+        "average_zero_to_60mph_accel_mps2": 4.338088306647259,
+        "average_zero_to_20mph_accel_mps2": 7.667924528301887,
         "grip_scale_vs_fleet_median_max_g": 0.9911690835711475,
         "corner_speed_multiplier_vs_fleet_median": 0.9955747503684229,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8706701366297983,
@@ -3423,6 +3745,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 16500.0,
+        "drag_coefficient_candidate": 0.00045,
+        "centre_of_mass_y_candidate": -0.0,
+        "centre_of_mass_z_candidate": -0.15,
         "traction_high_candidate": 1.11,
         "traction_low_candidate": 0.91,
         "flat_max_speed_raw": 41.9,
@@ -3432,6 +3758,9 @@
       "derived": {
         "max_lateral_accel_mps2": 9.706582943399999,
         "roadest_avg_lateral_accel_mps2": 9.388072758049999,
+        "implied_braking_decel_mps2": 9.195052329432137,
+        "average_zero_to_60mph_accel_mps2": 0.7923899088691337,
+        "average_zero_to_20mph_accel_mps2": 2.2831460674157302,
         "grip_scale_vs_fleet_median_max_g": 0.7331045674421154,
         "corner_speed_multiplier_vs_fleet_median": 0.856215257655524,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.6439791802212101,
@@ -3496,6 +3825,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1700.0,
+        "drag_coefficient_candidate": 0.00049,
+        "centre_of_mass_y_candidate": -0.02,
+        "centre_of_mass_z_candidate": 0.14,
         "traction_high_candidate": 2.36,
         "traction_low_candidate": 2.01,
         "flat_max_speed_raw": 86.3,
@@ -3505,6 +3838,9 @@
       "derived": {
         "max_lateral_accel_mps2": 19.498248382199996,
         "roadest_avg_lateral_accel_mps2": 21.977928481249997,
+        "implied_braking_decel_mps2": 18.460146012071842,
+        "average_zero_to_60mph_accel_mps2": 8.605197305101058,
+        "average_zero_to_20mph_accel_mps2": 10.518588235294118,
         "grip_scale_vs_fleet_median_max_g": 1.4726351208723816,
         "corner_speed_multiplier_vs_fleet_median": 1.2135217842595087,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.2936031229668186,
@@ -3569,6 +3905,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1340.0,
+        "drag_coefficient_candidate": 0.00057,
+        "centre_of_mass_y_candidate": -0.075,
+        "centre_of_mass_z_candidate": 0.26,
         "traction_high_candidate": 2.14,
         "traction_low_candidate": 1.77,
         "flat_max_speed_raw": 68.6,
@@ -3578,6 +3918,9 @@
       "derived": {
         "max_lateral_accel_mps2": 17.638613342699998,
         "roadest_avg_lateral_accel_mps2": 19.13682429645,
+        "implied_braking_decel_mps2": 16.720744710629592,
+        "average_zero_to_60mph_accel_mps2": 5.895032967032967,
+        "average_zero_to_20mph_accel_mps2": 8.791347099311702,
         "grip_scale_vs_fleet_median_max_g": 1.332183331691532,
         "corner_speed_multiplier_vs_fleet_median": 1.1542024656408996,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.1702264150943396,
@@ -3642,6 +3985,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2850.0,
+        "drag_coefficient_candidate": 0.00059,
+        "centre_of_mass_y_candidate": 0.215,
+        "centre_of_mass_z_candidate": -0.26,
         "traction_high_candidate": 1.64,
         "traction_low_candidate": 1.3,
         "flat_max_speed_raw": 63.8,
@@ -3651,6 +3998,9 @@
       "derived": {
         "max_lateral_accel_mps2": 9.69368719865,
         "roadest_avg_lateral_accel_mps2": 13.32114742035,
+        "implied_braking_decel_mps2": 3.4744651544982244,
+        "average_zero_to_60mph_accel_mps2": 4.224,
+        "average_zero_to_20mph_accel_mps2": 9.582851018220792,
         "grip_scale_vs_fleet_median_max_g": 0.7321305965368112,
         "corner_speed_multiplier_vs_fleet_median": 0.8556463034086054,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.6431236174365648,
@@ -3715,6 +4065,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1500.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.02,
+        "centre_of_mass_z_candidate": 0.22,
         "traction_high_candidate": 2.0,
         "traction_low_candidate": 1.62,
         "flat_max_speed_raw": 74.35,
@@ -3724,6 +4078,9 @@
       "derived": {
         "max_lateral_accel_mps2": 16.53462971895,
         "roadest_avg_lateral_accel_mps2": 17.5303283134,
+        "implied_braking_decel_mps2": 16.915973934995304,
+        "average_zero_to_60mph_accel_mps2": 6.00456682337139,
+        "average_zero_to_20mph_accel_mps2": 9.2459152016546,
         "grip_scale_vs_fleet_median_max_g": 1.2488032749123612,
         "corner_speed_multiplier_vs_fleet_median": 1.1174986688637982,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0969830839297334,
@@ -3788,6 +4145,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1410.0,
+        "drag_coefficient_candidate": 0.00058,
+        "centre_of_mass_y_candidate": -0.035,
+        "centre_of_mass_z_candidate": 0.26,
         "traction_high_candidate": 1.51,
         "traction_low_candidate": 1.292,
         "flat_max_speed_raw": 70.0,
@@ -3797,6 +4158,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.00205492885,
         "roadest_avg_lateral_accel_mps2": 13.509954852799998,
+        "implied_braking_decel_mps2": 13.15056269564319,
+        "average_zero_to_60mph_accel_mps2": 4.433454545454545,
+        "average_zero_to_20mph_accel_mps2": 5.207221898660453,
         "grip_scale_vs_fleet_median_max_g": 0.9064736105731023,
         "corner_speed_multiplier_vs_fleet_median": 0.9520890770159598,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7962713077423553,
@@ -3861,6 +4225,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1600.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": -0.015,
+        "centre_of_mass_z_candidate": 0.22,
         "traction_high_candidate": 2.2,
         "traction_low_candidate": 1.79,
         "flat_max_speed_raw": 83.5,
@@ -3870,6 +4238,9 @@
       "derived": {
         "max_lateral_accel_mps2": 18.225541345199996,
         "roadest_avg_lateral_accel_mps2": 19.6747484689,
+        "implied_braking_decel_mps2": 18.64090883665875,
+        "average_zero_to_60mph_accel_mps2": 7.282758620689655,
+        "average_zero_to_20mph_accel_mps2": 9.582851018220792,
         "grip_scale_vs_fleet_median_max_g": 1.3765119694728631,
         "corner_speed_multiplier_vs_fleet_median": 1.1732484687707303,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.2091659076122316,
@@ -3934,6 +4305,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1350.0,
+        "drag_coefficient_candidate": 0.00054,
+        "centre_of_mass_y_candidate": 0.015,
+        "centre_of_mass_z_candidate": 0.43,
         "traction_high_candidate": 1.57,
         "traction_low_candidate": 1.31,
         "flat_max_speed_raw": 42.7,
@@ -3943,6 +4318,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.013428263799998,
         "roadest_avg_lateral_accel_mps2": 12.86788405735,
+        "implied_braking_decel_mps2": 7.895613423899934,
+        "average_zero_to_60mph_accel_mps2": 1.6834493388910223,
+        "average_zero_to_20mph_accel_mps2": 3.916250547525186,
         "grip_scale_vs_fleet_median_max_g": 1.0583856672959826,
         "corner_speed_multiplier_vs_fleet_median": 1.0287787261097416,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9297150292778139,
@@ -4007,6 +4385,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1550.0,
+        "drag_coefficient_candidate": 0.0006,
+        "centre_of_mass_y_candidate": 0.0,
+        "centre_of_mass_z_candidate": 0.225,
         "traction_high_candidate": 1.88,
         "traction_low_candidate": 1.555,
         "flat_max_speed_raw": 73.1,
@@ -4016,6 +4398,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.071546185499999,
         "roadest_avg_lateral_accel_mps2": 16.649073324449997,
+        "implied_braking_decel_mps2": 16.330994153820267,
+        "average_zero_to_60mph_accel_mps2": 6.595131546594541,
+        "average_zero_to_20mph_accel_mps2": 8.004297224709042,
         "grip_scale_vs_fleet_median_max_g": 1.1383016465663265,
         "corner_speed_multiplier_vs_fleet_median": 1.0669122019015091,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9999154196486663,
@@ -4080,6 +4465,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1640.0,
+        "drag_coefficient_candidate": 0.00045,
+        "centre_of_mass_y_candidate": -0.14,
+        "centre_of_mass_z_candidate": 0.0,
         "traction_high_candidate": 1.42,
         "traction_low_candidate": 1.16,
         "flat_max_speed_raw": 44.5,
@@ -4089,6 +4478,9 @@
       "derived": {
         "max_lateral_accel_mps2": 3.2485508789999997,
         "roadest_avg_lateral_accel_mps2": 12.173543817399999,
+        "implied_braking_decel_mps2": 8.40981936918693,
+        "average_zero_to_60mph_accel_mps2": 1.6539679562207585,
+        "average_zero_to_20mph_accel_mps2": 3.2126482213438736,
         "grip_scale_vs_fleet_median_max_g": 0.2453517886623861,
         "corner_speed_multiplier_vs_fleet_median": 0.4953299795715843,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.2155237475601822,
@@ -4153,6 +4545,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2220.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": -0.02,
+        "centre_of_mass_z_candidate": 0.16,
         "traction_high_candidate": 1.5,
         "traction_low_candidate": 1.2,
         "flat_max_speed_raw": 59.8,
@@ -4162,6 +4558,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.85362147445,
         "roadest_avg_lateral_accel_mps2": 12.977689117399999,
+        "implied_braking_decel_mps2": 12.271807024128021,
+        "average_zero_to_60mph_accel_mps2": 3.19961827508052,
+        "average_zero_to_20mph_accel_mps2": 5.897625329815303,
         "grip_scale_vs_fleet_median_max_g": 0.8952629462212521,
         "corner_speed_multiplier_vs_fleet_median": 0.9461833576116482,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7864235523747561,
@@ -4226,6 +4625,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1550.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.04,
+        "centre_of_mass_z_candidate": 0.181,
         "traction_high_candidate": 1.59,
         "traction_low_candidate": 1.28,
         "flat_max_speed_raw": 63.5,
@@ -4235,6 +4638,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.0398044385,
         "roadest_avg_lateral_accel_mps2": 14.03977873235,
+        "implied_braking_decel_mps2": 14.204193882279355,
+        "average_zero_to_60mph_accel_mps2": 4.191,
+        "average_zero_to_20mph_accel_mps2": 4.875027262813522,
         "grip_scale_vs_fleet_median_max_g": 0.9848512342766654,
         "corner_speed_multiplier_vs_fleet_median": 0.9923967121452315,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8651203643461289,
@@ -4299,6 +4705,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1580.0,
+        "drag_coefficient_candidate": 0.00053,
+        "centre_of_mass_y_candidate": -0.07,
+        "centre_of_mass_z_candidate": 0.42,
         "traction_high_candidate": 1.75,
         "traction_low_candidate": 1.4,
         "flat_max_speed_raw": 67.2,
@@ -4308,6 +4718,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.457924481700001,
         "roadest_avg_lateral_accel_mps2": 15.35759635935,
+        "implied_braking_decel_mps2": 14.985612255355226,
+        "average_zero_to_60mph_accel_mps2": 4.678597592883307,
+        "average_zero_to_20mph_accel_mps2": 7.774608695652174,
         "grip_scale_vs_fleet_median_max_g": 1.0919569260441302,
         "corner_speed_multiplier_vs_fleet_median": 1.0449674282216312,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9592049446974628,
@@ -4372,6 +4785,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1625.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": -0.0,
+        "centre_of_mass_z_candidate": 0.15,
         "traction_high_candidate": 1.82,
         "traction_low_candidate": 1.47,
         "flat_max_speed_raw": 73.12,
@@ -4381,6 +4798,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.214036809999998,
         "roadest_avg_lateral_accel_mps2": 15.801592438099998,
+        "implied_braking_decel_mps2": 15.039454292603047,
+        "average_zero_to_60mph_accel_mps2": 5.013532710280374,
+        "average_zero_to_20mph_accel_mps2": 8.127999999999998,
         "grip_scale_vs_fleet_median_max_g": 1.149063469573223,
         "corner_speed_multiplier_vs_fleet_median": 1.0719437809760468,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0093689004554327,
@@ -4445,6 +4865,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1820.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": 0.045,
+        "centre_of_mass_z_candidate": 0.23,
         "traction_high_candidate": 2.06,
         "traction_low_candidate": 1.65,
         "flat_max_speed_raw": 70.3,
@@ -4454,6 +4878,9 @@
       "derived": {
         "max_lateral_accel_mps2": 17.05597084625,
         "roadest_avg_lateral_accel_mps2": 18.422870756499997,
+        "implied_braking_decel_mps2": 17.22224274495264,
+        "average_zero_to_60mph_accel_mps2": 5.6863260546957815,
+        "average_zero_to_20mph_accel_mps2": 9.582851018220792,
         "grip_scale_vs_fleet_median_max_g": 1.2881783633289214,
         "corner_speed_multiplier_vs_fleet_median": 1.1349794550250332,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.1315712426805467,
@@ -4518,6 +4945,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1300.0,
+        "drag_coefficient_candidate": 0.000585,
+        "centre_of_mass_y_candidate": 0.015,
+        "centre_of_mass_z_candidate": 0.175,
         "traction_high_candidate": 1.62,
         "traction_low_candidate": 1.37,
         "flat_max_speed_raw": 58.75,
@@ -4527,6 +4958,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.306531798049999,
         "roadest_avg_lateral_accel_mps2": 13.98082115255,
+        "implied_braking_decel_mps2": 13.578736592896856,
+        "average_zero_to_60mph_accel_mps2": 4.81897233201581,
+        "average_zero_to_20mph_accel_mps2": 7.15264,
         "grip_scale_vs_fleet_median_max_g": 0.9294696932102747,
         "corner_speed_multiplier_vs_fleet_median": 0.964090085630111,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8164716981132076,
@@ -4591,6 +5025,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1400.0,
+        "drag_coefficient_candidate": 0.00057,
+        "centre_of_mass_y_candidate": 0.01,
+        "centre_of_mass_z_candidate": 0.38,
         "traction_high_candidate": 1.58,
         "traction_low_candidate": 1.3,
         "flat_max_speed_raw": 63.0,
@@ -4600,6 +5038,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.564574179500001,
         "roadest_avg_lateral_accel_mps2": 14.03760165605,
+        "implied_braking_decel_mps2": 13.626079593118302,
+        "average_zero_to_60mph_accel_mps2": 4.705684210526315,
+        "average_zero_to_20mph_accel_mps2": 6.963239875389408,
         "grip_scale_vs_fleet_median_max_g": 0.948958739926067,
         "corner_speed_multiplier_vs_fleet_median": 0.9741451328863,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8335914118412493,
@@ -4664,6 +5105,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2150.0,
+        "drag_coefficient_candidate": 0.00053,
+        "centre_of_mass_y_candidate": -0.055,
+        "centre_of_mass_z_candidate": 0.23,
         "traction_high_candidate": 1.53,
         "traction_low_candidate": 1.29,
         "flat_max_speed_raw": 53.7,
@@ -4673,6 +5118,9 @@
       "derived": {
         "max_lateral_accel_mps2": 3.8082948477,
         "roadest_avg_lateral_accel_mps2": 12.401773982849999,
+        "implied_braking_decel_mps2": 9.394313756158088,
+        "average_zero_to_60mph_accel_mps2": 2.391227387783954,
+        "average_zero_to_20mph_accel_mps2": 4.66395409494001,
         "grip_scale_vs_fleet_median_max_g": 0.2876273105885821,
         "corner_speed_multiplier_vs_fleet_median": 0.5363089693344519,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.25265972674040343,
@@ -4737,6 +5185,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 280.0,
+        "drag_coefficient_candidate": 0.00086,
+        "centre_of_mass_y_candidate": 0.03,
+        "centre_of_mass_z_candidate": 0.05,
         "traction_high_candidate": 2.48,
         "traction_low_candidate": 2.13,
         "flat_max_speed_raw": 71.5,
@@ -4746,6 +5198,9 @@
       "derived": {
         "max_lateral_accel_mps2": 19.174354346,
         "roadest_avg_lateral_accel_mps2": 23.1163726731,
+        "implied_braking_decel_mps2": 19.085194517784984,
+        "average_zero_to_60mph_accel_mps2": 7.120361029997345,
+        "average_zero_to_20mph_accel_mps2": 8.247970479704795,
         "grip_scale_vs_fleet_median_max_g": 1.4481725269101124,
         "corner_speed_multiplier_vs_fleet_median": 1.2034004017408804,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.2721145087833443,
@@ -4810,6 +5265,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1800.0,
+        "drag_coefficient_candidate": 0.00061,
+        "centre_of_mass_y_candidate": 0.095,
+        "centre_of_mass_z_candidate": 0.08,
         "traction_high_candidate": 1.94,
         "traction_low_candidate": 1.58,
         "flat_max_speed_raw": 71.1,
@@ -4819,6 +5278,9 @@
       "derived": {
         "max_lateral_accel_mps2": 16.46706190045,
         "roadest_avg_lateral_accel_mps2": 17.137395461199997,
+        "implied_braking_decel_mps2": 16.142771796398378,
+        "average_zero_to_60mph_accel_mps2": 5.768258064516128,
+        "average_zero_to_20mph_accel_mps2": 10.312341407151095,
         "grip_scale_vs_fleet_median_max_g": 1.2437001117659388,
         "corner_speed_multiplier_vs_fleet_median": 1.115213034252173,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0925003253090437,
@@ -4883,6 +5345,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2600.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": -0.06,
+        "centre_of_mass_z_candidate": 0.365,
         "traction_high_candidate": 1.71,
         "traction_low_candidate": 1.42,
         "flat_max_speed_raw": 65.5,
@@ -4892,6 +5358,9 @@
       "derived": {
         "max_lateral_accel_mps2": 4.58403028265,
         "roadest_avg_lateral_accel_mps2": 15.162561704149999,
+        "implied_braking_decel_mps2": 9.80865841177698,
+        "average_zero_to_60mph_accel_mps2": 3.7341495567103498,
+        "average_zero_to_20mph_accel_mps2": 7.15264,
         "grip_scale_vs_fleet_median_max_g": 0.34621591935076507,
         "corner_speed_multiplier_vs_fleet_median": 0.5884011551235815,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.3041255692908263,
@@ -4956,6 +5425,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 140.0,
+        "drag_coefficient_candidate": 0.003,
+        "centre_of_mass_y_candidate": 0.04,
+        "centre_of_mass_z_candidate": 0.0,
         "traction_high_candidate": 1.35,
         "traction_low_candidate": 1.22,
         "flat_max_speed_raw": 18.2,
@@ -4965,6 +5438,9 @@
       "derived": {
         "max_lateral_accel_mps2": 9.9017548917,
         "roadest_avg_lateral_accel_mps2": 11.2890428273,
+        "implied_braking_decel_mps2": null,
+        "average_zero_to_60mph_accel_mps2": null,
+        "average_zero_to_20mph_accel_mps2": 2.416432432432432,
         "grip_scale_vs_fleet_median_max_g": 0.7478452282461931,
         "corner_speed_multiplier_vs_fleet_median": 0.8647804508927067,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.6569277813923228,
@@ -5029,6 +5505,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1430.0,
+        "drag_coefficient_candidate": 0.00058,
+        "centre_of_mass_y_candidate": -0.025,
+        "centre_of_mass_z_candidate": 0.22,
         "traction_high_candidate": 1.85,
         "traction_low_candidate": 1.39,
         "flat_max_speed_raw": 68.2,
@@ -5038,6 +5518,9 @@
       "derived": {
         "max_lateral_accel_mps2": 16.2299272968,
         "roadest_avg_lateral_accel_mps2": 15.7514804566,
+        "implied_braking_decel_mps2": 16.40061623398552,
+        "average_zero_to_60mph_accel_mps2": 5.093505507026205,
+        "average_zero_to_20mph_accel_mps2": 8.127999999999998,
         "grip_scale_vs_fleet_median_max_g": 1.2257901570426244,
         "corner_speed_multiplier_vs_fleet_median": 1.1071540800821829,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.076767729342876,
@@ -5102,6 +5585,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1374.0,
+        "drag_coefficient_candidate": 0.000595,
+        "centre_of_mass_y_candidate": -0.15,
+        "centre_of_mass_z_candidate": 0.16,
         "traction_high_candidate": 2.67,
         "traction_low_candidate": 2.18,
         "flat_max_speed_raw": 89.6,
@@ -5111,6 +5598,9 @@
       "derived": {
         "max_lateral_accel_mps2": 21.81221570955,
         "roadest_avg_lateral_accel_mps2": 24.622262233799997,
+        "implied_braking_decel_mps2": 20.99988843199408,
+        "average_zero_to_60mph_accel_mps2": 9.195200548508742,
+        "average_zero_to_20mph_accel_mps2": 11.175999999999998,
         "grip_scale_vs_fleet_median_max_g": 1.6474010530736372,
         "corner_speed_multiplier_vs_fleet_median": 1.2835112204704862,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.4471223162003903,
@@ -5175,6 +5665,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1775.0,
+        "drag_coefficient_candidate": 0.0004,
+        "centre_of_mass_y_candidate": -0.03,
+        "centre_of_mass_z_candidate": 0.24,
         "traction_high_candidate": 1.33,
         "traction_low_candidate": 1.08,
         "flat_max_speed_raw": 47.9,
@@ -5184,6 +5678,9 @@
       "derived": {
         "max_lateral_accel_mps2": 10.7675447936,
         "roadest_avg_lateral_accel_mps2": 11.47404527955,
+        "implied_braking_decel_mps2": 7.944743326250614,
+        "average_zero_to_60mph_accel_mps2": 2.117502003828688,
+        "average_zero_to_20mph_accel_mps2": 5.1090285714285715,
         "grip_scale_vs_fleet_median_max_g": 0.813235338775226,
         "corner_speed_multiplier_vs_fleet_median": 0.9017956191816558,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7143682498373456,
@@ -5248,6 +5745,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 210.0,
+        "drag_coefficient_candidate": 0.00065,
+        "centre_of_mass_y_candidate": 0.07,
+        "centre_of_mass_z_candidate": 0.07,
         "traction_high_candidate": 2.16,
         "traction_low_candidate": 1.78,
         "flat_max_speed_raw": 49.2,
@@ -5257,6 +5758,9 @@
       "derived": {
         "max_lateral_accel_mps2": 16.0572714169,
         "roadest_avg_lateral_accel_mps2": 17.65146986085,
+        "implied_braking_decel_mps2": 16.21023316345632,
+        "average_zero_to_60mph_accel_mps2": 3.9932112550245646,
+        "average_zero_to_20mph_accel_mps2": 7.056669297553276,
         "grip_scale_vs_fleet_median_max_g": 1.2127500568458303,
         "corner_speed_multiplier_vs_fleet_median": 1.10124931638836,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.065312947299935,
@@ -5321,6 +5825,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 240.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": 0.15,
+        "centre_of_mass_z_candidate": 0.04,
         "traction_high_candidate": 2.18,
         "traction_low_candidate": 1.83,
         "flat_max_speed_raw": 66.2,
@@ -5330,6 +5838,9 @@
       "derived": {
         "max_lateral_accel_mps2": 17.18088795395,
         "roadest_avg_lateral_accel_mps2": 19.60097304095,
+        "implied_braking_decel_mps2": 16.61458739613821,
+        "average_zero_to_60mph_accel_mps2": 4.651014392231662,
+        "average_zero_to_20mph_accel_mps2": 5.832224396607958,
         "grip_scale_vs_fleet_median_max_g": 1.2976129195203765,
         "corner_speed_multiplier_vs_fleet_median": 1.1391281400792346,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.1398588158750813,
@@ -5394,6 +5905,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 230.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": -0.02,
+        "centre_of_mass_z_candidate": 0.08,
         "traction_high_candidate": 2.17,
         "traction_low_candidate": 1.78,
         "flat_max_speed_raw": 65.2,
@@ -5403,6 +5918,9 @@
       "derived": {
         "max_lateral_accel_mps2": 16.557675346449997,
         "roadest_avg_lateral_accel_mps2": 19.6577829644,
+        "implied_braking_decel_mps2": 15.810534561975004,
+        "average_zero_to_60mph_accel_mps2": 5.917140966247517,
+        "average_zero_to_20mph_accel_mps2": 8.011469534050178,
         "grip_scale_vs_fleet_median_max_g": 1.2505438312830566,
         "corner_speed_multiplier_vs_fleet_median": 1.118277171046184,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0985120364346128,
@@ -5467,6 +5985,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1680.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": -0.02,
+        "centre_of_mass_z_candidate": 0.15,
         "traction_high_candidate": 1.67,
         "traction_low_candidate": 1.32,
         "flat_max_speed_raw": 59.95,
@@ -5476,6 +5998,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.5502797976,
         "roadest_avg_lateral_accel_mps2": 14.378108157349999,
+        "implied_braking_decel_mps2": 14.290849912903104,
+        "average_zero_to_60mph_accel_mps2": 4.023762376237623,
+        "average_zero_to_20mph_accel_mps2": 7.89126213592233,
         "grip_scale_vs_fleet_median_max_g": 1.023405668881,
         "corner_speed_multiplier_vs_fleet_median": 1.0116351461277924,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8989876382563436,
@@ -5540,6 +6065,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 13000.0,
+        "drag_coefficient_candidate": 0.0004,
+        "centre_of_mass_y_candidate": 0.02,
+        "centre_of_mass_z_candidate": 0.4,
         "traction_high_candidate": 1.11,
         "traction_low_candidate": 0.91,
         "flat_max_speed_raw": 46.5,
@@ -5549,6 +6078,9 @@
       "derived": {
         "max_lateral_accel_mps2": 3.0278129941499996,
         "roadest_avg_lateral_accel_mps2": 9.21747627465,
+        "implied_braking_decel_mps2": 6.521695406051946,
+        "average_zero_to_60mph_accel_mps2": 1.1764210010341665,
+        "average_zero_to_20mph_accel_mps2": 3.2906882591093116,
         "grip_scale_vs_fleet_median_max_g": 0.22868022128026436,
         "corner_speed_multiplier_vs_fleet_median": 0.47820520833661395,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.200878985035784,
@@ -5613,6 +6145,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1520.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.045,
+        "centre_of_mass_z_candidate": 0.11,
         "traction_high_candidate": 1.71,
         "traction_low_candidate": 1.42,
         "flat_max_speed_raw": 63.3,
@@ -5622,6 +6158,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.436202751949999,
         "roadest_avg_lateral_accel_mps2": 15.005508204399998,
+        "implied_braking_decel_mps2": 15.5684647112691,
+        "average_zero_to_60mph_accel_mps2": 4.678597592883307,
+        "average_zero_to_20mph_accel_mps2": 7.557734573119188,
         "grip_scale_vs_fleet_median_max_g": 1.0903163590819638,
         "corner_speed_multiplier_vs_fleet_median": 1.044182148421416,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9577638256343527,
@@ -5686,6 +6225,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1465.0,
+        "drag_coefficient_candidate": 0.00058,
+        "centre_of_mass_y_candidate": -0.01,
+        "centre_of_mass_z_candidate": 0.155,
         "traction_high_candidate": 2.41,
         "traction_low_candidate": 2.02,
         "flat_max_speed_raw": 87.2,
@@ -5695,6 +6238,9 @@
       "derived": {
         "max_lateral_accel_mps2": 20.238640650549996,
         "roadest_avg_lateral_accel_mps2": 22.279463355449998,
+        "implied_braking_decel_mps2": 18.57207213750622,
+        "average_zero_to_60mph_accel_mps2": 9.63448275862069,
+        "average_zero_to_20mph_accel_mps2": 9.750054525627045,
         "grip_scale_vs_fleet_median_max_g": 1.5285543827579744,
         "corner_speed_multiplier_vs_fleet_median": 1.2363471934525407,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.3427241379310344,
@@ -5759,6 +6305,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1000.0,
+        "drag_coefficient_candidate": 0.000495,
+        "centre_of_mass_y_candidate": -0.0,
+        "centre_of_mass_z_candidate": 0.11,
         "traction_high_candidate": 1.52,
         "traction_low_candidate": 1.23,
         "flat_max_speed_raw": 58.6,
@@ -5768,6 +6318,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.22916104335,
         "roadest_avg_lateral_accel_mps2": 13.281744300649999,
+        "implied_braking_decel_mps2": 8.776296144923128,
+        "average_zero_to_60mph_accel_mps2": 2.985574354407836,
+        "average_zero_to_20mph_accel_mps2": 4.4327218641546855,
         "grip_scale_vs_fleet_median_max_g": 0.9991526823454997,
         "corner_speed_multiplier_vs_fleet_median": 0.9995762513913081,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8776831489915421,
@@ -5832,6 +6385,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1490.0,
+        "drag_coefficient_candidate": 0.00061,
+        "centre_of_mass_y_candidate": -0.05,
+        "centre_of_mass_z_candidate": 0.225,
         "traction_high_candidate": 1.56,
         "traction_low_candidate": 1.28,
         "flat_max_speed_raw": 58.8,
@@ -5841,6 +6398,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.56446630635,
         "roadest_avg_lateral_accel_mps2": 13.701184527799999,
+        "implied_braking_decel_mps2": 13.918397156646064,
+        "average_zero_to_60mph_accel_mps2": 4.084422110552763,
+        "average_zero_to_20mph_accel_mps2": 7.056669297553276,
         "grip_scale_vs_fleet_median_max_g": 0.9489505926409276,
         "corner_speed_multiplier_vs_fleet_median": 0.9741409511158678,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8335842550422903,
@@ -5905,6 +6465,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1945.0,
+        "drag_coefficient_candidate": 0.00054,
+        "centre_of_mass_y_candidate": 0.0,
+        "centre_of_mass_z_candidate": 0.235,
         "traction_high_candidate": 2.08,
         "traction_low_candidate": 1.76,
         "flat_max_speed_raw": 87.1,
@@ -5914,6 +6478,9 @@
       "derived": {
         "max_lateral_accel_mps2": 16.79093632335,
         "roadest_avg_lateral_accel_mps2": 18.944702216299998,
+        "implied_braking_decel_mps2": 17.165462777221638,
+        "average_zero_to_60mph_accel_mps2": 8.088781664656212,
+        "average_zero_to_20mph_accel_mps2": 9.095422177009155,
         "grip_scale_vs_fleet_median_max_g": 1.268161224403637,
         "corner_speed_multiplier_vs_fleet_median": 1.1261266466981577,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.1139876382563436,
@@ -5978,6 +6545,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1540.0,
+        "drag_coefficient_candidate": 0.00051,
+        "centre_of_mass_y_candidate": 0.09,
+        "centre_of_mass_z_candidate": 0.35,
         "traction_high_candidate": 1.54,
         "traction_low_candidate": 1.26,
         "flat_max_speed_raw": 68.0,
@@ -5987,6 +6558,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.796874104699999,
         "roadest_avg_lateral_accel_mps2": 13.6342443349,
+        "implied_braking_decel_mps2": 13.302292636808861,
+        "average_zero_to_60mph_accel_mps2": 3.81324992891669,
+        "average_zero_to_20mph_accel_mps2": 4.223334907888521,
         "grip_scale_vs_fleet_median_max_g": 0.9665035481426781,
         "corner_speed_multiplier_vs_fleet_median": 0.9831091232120055,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.849003253090436,
@@ -6051,6 +6625,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 400.0,
+        "drag_coefficient_candidate": 0.0047,
+        "centre_of_mass_y_candidate": -0.345,
+        "centre_of_mass_z_candidate": 0.155,
         "traction_high_candidate": 1.38,
         "traction_low_candidate": 1.12,
         "flat_max_speed_raw": 19.6,
@@ -6060,6 +6638,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.792196332649999,
         "roadest_avg_lateral_accel_mps2": 11.7140041984,
+        "implied_braking_decel_mps2": null,
+        "average_zero_to_60mph_accel_mps2": null,
+        "average_zero_to_20mph_accel_mps2": 2.655420255420255,
         "grip_scale_vs_fleet_median_max_g": 0.9661502522325413,
         "corner_speed_multiplier_vs_fleet_median": 0.9829294238308981,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8486929082628497,
@@ -6124,6 +6705,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2345.0,
+        "drag_coefficient_candidate": 0.0006,
+        "centre_of_mass_y_candidate": -0.08,
+        "centre_of_mass_z_candidate": 0.175,
         "traction_high_candidate": 1.62,
         "traction_low_candidate": 1.31,
         "flat_max_speed_raw": 68.8,
@@ -6133,6 +6718,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.37276962595,
         "roadest_avg_lateral_accel_mps2": 13.903054418049997,
+        "implied_braking_decel_mps2": 9.729360752099055,
+        "average_zero_to_60mph_accel_mps2": 2.6470344419224316,
+        "average_zero_to_20mph_accel_mps2": 5.768258064516129,
         "grip_scale_vs_fleet_median_max_g": 1.0099989408529317,
         "corner_speed_multiplier_vs_fleet_median": 1.0049870351665895,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8872108002602472,
@@ -6197,6 +6785,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2455.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.05,
+        "centre_of_mass_z_candidate": 0.43,
         "traction_high_candidate": 1.67,
         "traction_low_candidate": 1.36,
         "flat_max_speed_raw": 68.8,
@@ -6206,6 +6798,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.5698930976,
         "roadest_avg_lateral_accel_mps2": 14.6758870846,
+        "implied_braking_decel_mps2": 14.151806678727862,
+        "average_zero_to_60mph_accel_mps2": 3.030779661016949,
+        "average_zero_to_20mph_accel_mps2": 6.309668313338038,
         "grip_scale_vs_fleet_median_max_g": 1.0248869934518048,
         "corner_speed_multiplier_vs_fleet_median": 1.0123670250713448,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9002888744307093,
@@ -6270,6 +6865,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2500.0,
+        "drag_coefficient_candidate": 0.00061,
+        "centre_of_mass_y_candidate": -0.265,
+        "centre_of_mass_z_candidate": 0.11,
         "traction_high_candidate": 1.73,
         "traction_low_candidate": 1.4,
         "flat_max_speed_raw": 64.1,
@@ -6279,6 +6878,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.84588536235,
         "roadest_avg_lateral_accel_mps2": 14.88295449935,
+        "implied_braking_decel_mps2": 14.966585726629662,
+        "average_zero_to_60mph_accel_mps2": 4.280625598467922,
+        "average_zero_to_20mph_accel_mps2": 8.799999999999999,
         "grip_scale_vs_fleet_median_max_g": 1.1212582667169328,
         "corner_speed_multiplier_vs_fleet_median": 1.0588948326991368,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9849440468445023,
@@ -6343,6 +6945,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1390.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": 0.055,
+        "centre_of_mass_z_candidate": 0.06,
         "traction_high_candidate": 1.77,
         "traction_low_candidate": 1.49,
         "flat_max_speed_raw": 61.4,
@@ -6352,6 +6958,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.5460470386,
         "roadest_avg_lateral_accel_mps2": 15.9300595531,
+        "implied_braking_decel_mps2": 14.923380720343621,
+        "average_zero_to_60mph_accel_mps2": 3.1127302874863307,
+        "average_zero_to_20mph_accel_mps2": 4.361365853658537,
         "grip_scale_vs_fleet_median_max_g": 1.0986125173407557,
         "corner_speed_multiplier_vs_fleet_median": 1.0481471830524356,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9650513988288876,
@@ -6416,6 +7025,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1320.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": -0.065,
+        "centre_of_mass_z_candidate": 0.085,
         "traction_high_candidate": 1.49,
         "traction_low_candidate": 1.22,
         "flat_max_speed_raw": 54.3,
@@ -6425,6 +7038,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.5467064632,
         "roadest_avg_lateral_accel_mps2": 13.257512068499999,
+        "implied_braking_decel_mps2": 13.303975189819521,
+        "average_zero_to_60mph_accel_mps2": 2.499058744148072,
+        "average_zero_to_20mph_accel_mps2": 4.125888324873096,
         "grip_scale_vs_fleet_median_max_g": 0.947609253242064,
         "corner_speed_multiplier_vs_fleet_median": 0.9734522346998151,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8324059856864022,
@@ -6489,6 +7105,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1420.0,
+        "drag_coefficient_candidate": 0.00062,
+        "centre_of_mass_y_candidate": -0.045,
+        "centre_of_mass_z_candidate": 0.205,
         "traction_high_candidate": 2.24,
         "traction_low_candidate": 1.85,
         "flat_max_speed_raw": 64.8,
@@ -6498,6 +7118,9 @@
       "derived": {
         "max_lateral_accel_mps2": 18.83807451085,
         "roadest_avg_lateral_accel_mps2": 20.057590278249997,
+        "implied_braking_decel_mps2": 16.136583993047264,
+        "average_zero_to_60mph_accel_mps2": 4.585025641025641,
+        "average_zero_to_20mph_accel_mps2": 6.31412429378531,
         "grip_scale_vs_fleet_median_max_g": 1.4227744764813801,
         "corner_speed_multiplier_vs_fleet_median": 1.1928011051643859,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.249804163955758,
@@ -6562,6 +7185,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 10000.0,
+        "drag_coefficient_candidate": 0.00048,
+        "centre_of_mass_y_candidate": 0.58,
+        "centre_of_mass_z_candidate": 0.2,
         "traction_high_candidate": 1.18,
         "traction_low_candidate": 1.02,
         "flat_max_speed_raw": 44.5,
@@ -6571,6 +7198,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.5601436623,
         "roadest_avg_lateral_accel_mps2": 10.145763957,
+        "implied_braking_decel_mps2": 5.450030673115444,
+        "average_zero_to_60mph_accel_mps2": 0.7580588905921862,
+        "average_zero_to_20mph_accel_mps2": 2.4388434260774687,
         "grip_scale_vs_fleet_median_max_g": 0.1933587775517112,
         "corner_speed_multiplier_vs_fleet_median": 0.4397257981421049,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.16985165907612235,
@@ -6635,6 +7265,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1980.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": -0.025,
+        "centre_of_mass_z_candidate": 0.285,
         "traction_high_candidate": 1.52,
         "traction_low_candidate": 1.24,
         "flat_max_speed_raw": 52.5,
@@ -6644,6 +7278,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.4449881756,
         "roadest_avg_lateral_accel_mps2": 12.30386438925,
+        "implied_braking_decel_mps2": 8.388348163560497,
+        "average_zero_to_60mph_accel_mps2": 2.125893467076685,
+        "average_zero_to_20mph_accel_mps2": 5.5292517006802715,
         "grip_scale_vs_fleet_median_max_g": 0.8644002894508211,
         "corner_speed_multiplier_vs_fleet_median": 0.929731299597266,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.759312947299935,
@@ -6708,6 +7345,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1900.0,
+        "drag_coefficient_candidate": 0.00058,
+        "centre_of_mass_y_candidate": 0.03,
+        "centre_of_mass_z_candidate": 0.18,
         "traction_high_candidate": 1.63,
         "traction_low_candidate": 1.39,
         "flat_max_speed_raw": 64.3,
@@ -6717,6 +7358,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.2709275657,
         "roadest_avg_lateral_accel_mps2": 14.70563065405,
+        "implied_braking_decel_mps2": 13.148801446906845,
+        "average_zero_to_60mph_accel_mps2": 4.638146290852498,
+        "average_zero_to_20mph_accel_mps2": 6.707276819204801,
         "grip_scale_vs_fleet_median_max_g": 1.0023071630190283,
         "corner_speed_multiplier_vs_fleet_median": 1.001152916900824,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8804541314248537,
@@ -6781,6 +7425,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1100.0,
+        "drag_coefficient_candidate": 0.00046,
+        "centre_of_mass_y_candidate": -0.045,
+        "centre_of_mass_z_candidate": 0.32,
         "traction_high_candidate": 1.46,
         "traction_low_candidate": 1.19,
         "flat_max_speed_raw": 45.3,
@@ -6790,6 +7438,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.05081359265,
         "roadest_avg_lateral_accel_mps2": 12.33771694505,
+        "implied_braking_decel_mps2": 8.112652907940095,
+        "average_zero_to_60mph_accel_mps2": 1.6405137614678897,
+        "average_zero_to_20mph_accel_mps2": 3.700662251655629,
         "grip_scale_vs_fleet_median_max_g": 0.9101561834561228,
         "corner_speed_multiplier_vs_fleet_median": 0.9540210602791339,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7995061808718283,
@@ -6854,6 +7505,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1840.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": -0.04,
+        "centre_of_mass_z_candidate": 0.275,
         "traction_high_candidate": 1.62,
         "traction_low_candidate": 1.35,
         "flat_max_speed_raw": 64.85,
@@ -6863,6 +7518,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.108951127649998,
         "roadest_avg_lateral_accel_mps2": 14.08614457355,
+        "implied_braking_decel_mps2": 14.736216767061388,
+        "average_zero_to_60mph_accel_mps2": 3.4609548387096774,
+        "average_zero_to_20mph_accel_mps2": 5.644444444444444,
         "grip_scale_vs_fleet_median_max_g": 0.9900736440510375,
         "corner_speed_multiplier_vs_fleet_median": 0.9950244439464979,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.869707872478855,
@@ -6927,6 +7585,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1640.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": 0.08,
+        "centre_of_mass_z_candidate": 0.155,
         "traction_high_candidate": 1.52,
         "traction_low_candidate": 1.23,
         "flat_max_speed_raw": 56.0,
@@ -6936,6 +7598,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.217605095849999,
         "roadest_avg_lateral_accel_mps2": 13.345448299049998,
+        "implied_braking_decel_mps2": 13.088181643239482,
+        "average_zero_to_60mph_accel_mps2": 3.0479999999999996,
+        "average_zero_to_20mph_accel_mps2": 4.625349198137609,
         "grip_scale_vs_fleet_median_max_g": 0.922753367606246,
         "corner_speed_multiplier_vs_fleet_median": 0.9606005244669847,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8105718932986338,
@@ -7000,6 +7665,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1575.0,
+        "drag_coefficient_candidate": 0.00054,
+        "centre_of_mass_y_candidate": -0.01,
+        "centre_of_mass_z_candidate": 0.0,
         "traction_high_candidate": 2.225,
         "traction_low_candidate": 1.84,
         "flat_max_speed_raw": 85.45,
@@ -7009,6 +7678,9 @@
       "derived": {
         "max_lateral_accel_mps2": 18.487525999949998,
         "roadest_avg_lateral_accel_mps2": 19.841010412999996,
+        "implied_braking_decel_mps2": 17.90798375997565,
+        "average_zero_to_60mph_accel_mps2": 6.819832189168573,
+        "average_zero_to_20mph_accel_mps2": 8.655179090029042,
         "grip_scale_vs_fleet_median_max_g": 1.3962987624273873,
         "corner_speed_multiplier_vs_fleet_median": 1.1816508631687226,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.2265471698113208,
@@ -7073,6 +7745,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1885.0,
+        "drag_coefficient_candidate": 0.00051,
+        "centre_of_mass_y_candidate": 0.02,
+        "centre_of_mass_z_candidate": 0.13,
         "traction_high_candidate": 1.62,
         "traction_low_candidate": 1.31,
         "flat_max_speed_raw": 71.7,
@@ -7082,6 +7758,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.28215617995,
         "roadest_avg_lateral_accel_mps2": 13.915165630799999,
+        "implied_braking_decel_mps2": 14.436474751058292,
+        "average_zero_to_60mph_accel_mps2": 4.507966386554622,
+        "average_zero_to_20mph_accel_mps2": 7.8843033509700176,
         "grip_scale_vs_fleet_median_max_g": 1.003155221335814,
         "corner_speed_multiplier_vs_fleet_median": 1.0015763681995566,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.881199089134678,
@@ -7146,6 +7825,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 3450.0,
+        "drag_coefficient_candidate": 0.00046,
+        "centre_of_mass_y_candidate": 0.05,
+        "centre_of_mass_z_candidate": 0.2,
         "traction_high_candidate": 1.26,
         "traction_low_candidate": 1.06,
         "flat_max_speed_raw": 48.7,
@@ -7155,6 +7838,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.9520468162499998,
         "roadest_avg_lateral_accel_mps2": 10.876830101199998,
+        "implied_braking_decel_mps2": 7.347525922496837,
+        "average_zero_to_60mph_accel_mps2": 1.1487109207708779,
+        "average_zero_to_20mph_accel_mps2": 3.4614014711575685,
         "grip_scale_vs_fleet_median_max_g": 0.22295786446324573,
         "corner_speed_multiplier_vs_fleet_median": 0.4721841425368346,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.1958523096942095,
@@ -7219,6 +7905,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1770.0,
+        "drag_coefficient_candidate": 0.00059,
+        "centre_of_mass_y_candidate": 0.0575,
+        "centre_of_mass_z_candidate": 0.135,
         "traction_high_candidate": 2.35,
         "traction_low_candidate": 1.93,
         "flat_max_speed_raw": 84.95,
@@ -7228,6 +7918,9 @@
       "derived": {
         "max_lateral_accel_mps2": 20.4298605189,
         "roadest_avg_lateral_accel_mps2": 21.53729608345,
+        "implied_braking_decel_mps2": 19.884949776927613,
+        "average_zero_to_60mph_accel_mps2": 10.31630769230769,
+        "average_zero_to_20mph_accel_mps2": 16.77448405253283,
         "grip_scale_vs_fleet_median_max_g": 1.542996556661035,
         "corner_speed_multiplier_vs_fleet_median": 1.2421741249362084,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.3554105400130125,
@@ -7292,6 +7985,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 4000.0,
+        "drag_coefficient_candidate": 0.00042,
+        "centre_of_mass_y_candidate": -0.04,
+        "centre_of_mass_z_candidate": 0.515,
         "traction_high_candidate": 1.26,
         "traction_low_candidate": 1.02,
         "flat_max_speed_raw": 45.9,
@@ -7301,6 +7998,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.2494297637,
         "roadest_avg_lateral_accel_mps2": 10.55922212765,
+        "implied_braking_decel_mps2": 6.6989930162382345,
+        "average_zero_to_60mph_accel_mps2": 1.283368298242268,
+        "average_zero_to_20mph_accel_mps2": 3.1371228070175436,
         "grip_scale_vs_fleet_median_max_g": 0.16989163370102275,
         "corner_speed_multiplier_vs_fleet_median": 0.41217912817247643,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.14923747560182174,
@@ -7365,6 +8065,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2660.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.012,
+        "centre_of_mass_z_candidate": 0.135,
         "traction_high_candidate": 1.84,
         "traction_low_candidate": 1.5,
         "flat_max_speed_raw": 65.85,
@@ -7374,6 +8078,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.441017817099999,
         "roadest_avg_lateral_accel_mps2": 16.10276446625,
+        "implied_braking_decel_mps2": 16.32411600142021,
+        "average_zero_to_60mph_accel_mps2": 4.705684210526315,
+        "average_zero_to_20mph_accel_mps2": 8.247970479704795,
         "grip_scale_vs_fleet_median_max_g": 1.0906800242640964,
         "corner_speed_multiplier_vs_fleet_median": 1.0443562726694835,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9580832791151594,
@@ -7438,6 +8145,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1745.0,
+        "drag_coefficient_candidate": 0.000575,
+        "centre_of_mass_y_candidate": -0.05,
+        "centre_of_mass_z_candidate": 0.156,
         "traction_high_candidate": 2.09,
         "traction_low_candidate": 1.64,
         "flat_max_speed_raw": 72.75,
@@ -7447,6 +8158,9 @@
       "derived": {
         "max_lateral_accel_mps2": 17.65033228945,
         "roadest_avg_lateral_accel_mps2": 18.22409976765,
+        "implied_braking_decel_mps2": 16.917332722331338,
+        "average_zero_to_60mph_accel_mps2": 7.282758620689655,
+        "average_zero_to_20mph_accel_mps2": 11.656844850065188,
         "grip_scale_vs_fleet_median_max_g": 1.3330684231225878,
         "corner_speed_multiplier_vs_fleet_median": 1.1545858231948753,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.1710039037085231,
@@ -7511,6 +8225,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 3000.0,
+        "drag_coefficient_candidate": 0.00059,
+        "centre_of_mass_y_candidate": -0.03,
+        "centre_of_mass_z_candidate": 0.34,
         "traction_high_candidate": 1.66,
         "traction_low_candidate": 1.38,
         "flat_max_speed_raw": 58.5,
@@ -7520,6 +8238,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.2218906019,
         "roadest_avg_lateral_accel_mps2": 13.9122824757,
+        "implied_braking_decel_mps2": 8.535033344518165,
+        "average_zero_to_60mph_accel_mps2": 3.002619164601011,
+        "average_zero_to_20mph_accel_mps2": 4.4704,
         "grip_scale_vs_fleet_median_max_g": 0.9230770370249669,
         "corner_speed_multiplier_vs_fleet_median": 0.9607689821309631,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8108562134027326,
@@ -7584,6 +8305,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2720.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.03,
+        "centre_of_mass_z_candidate": 0.11,
         "traction_high_candidate": 1.72,
         "traction_low_candidate": 1.44,
         "flat_max_speed_raw": 66.1,
@@ -7593,6 +8318,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.9114783304,
         "roadest_avg_lateral_accel_mps2": 15.228609491899999,
+        "implied_braking_decel_mps2": 14.340085473502915,
+        "average_zero_to_60mph_accel_mps2": 3.3319751552795025,
+        "average_zero_to_20mph_accel_mps2": 4.875027262813522,
         "grip_scale_vs_fleet_median_max_g": 1.0506857421769398,
         "corner_speed_multiplier_vs_fleet_median": 1.0250296299019555,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9229512036434614,
@@ -7657,6 +8385,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1530.0,
+        "drag_coefficient_candidate": 0.00044,
+        "centre_of_mass_y_candidate": -0.05,
+        "centre_of_mass_z_candidate": 0.24,
         "traction_high_candidate": 1.67,
         "traction_low_candidate": 1.38,
         "flat_max_speed_raw": 58.95,
@@ -7666,6 +8398,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.8008004785,
         "roadest_avg_lateral_accel_mps2": 14.809718437149998,
+        "implied_braking_decel_mps2": 14.131447349874625,
+        "average_zero_to_60mph_accel_mps2": 3.2512,
+        "average_zero_to_20mph_accel_mps2": 5.3124183006535945,
         "grip_scale_vs_fleet_median_max_g": 1.0423266276238885,
         "corner_speed_multiplier_vs_fleet_median": 1.020943988485112,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9156083279115159,
@@ -7730,6 +8465,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 280.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": 0.04,
+        "centre_of_mass_z_candidate": 0.015,
         "traction_high_candidate": 2.37,
         "traction_low_candidate": 1.95,
         "flat_max_speed_raw": 71.5,
@@ -7739,6 +8478,9 @@
       "derived": {
         "max_lateral_accel_mps2": 20.0446945335,
         "roadest_avg_lateral_accel_mps2": 21.393893440499998,
+        "implied_braking_decel_mps2": 20.02384415003475,
+        "average_zero_to_60mph_accel_mps2": 5.706893617021276,
+        "average_zero_to_20mph_accel_mps2": 7.056669297553276,
         "grip_scale_vs_fleet_median_max_g": 1.513906304739572,
         "corner_speed_multiplier_vs_fleet_median": 1.2304089989672427,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.32985686402082,
@@ -7803,6 +8545,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1980.0,
+        "drag_coefficient_candidate": 0.00054,
+        "centre_of_mass_y_candidate": -0.065,
+        "centre_of_mass_z_candidate": 0.065,
         "traction_high_candidate": 1.83,
         "traction_low_candidate": 1.5,
         "flat_max_speed_raw": 64.3,
@@ -7812,6 +8558,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.5140418468,
         "roadest_avg_lateral_accel_mps2": 16.083670918699998,
+        "implied_braking_decel_mps2": 15.005603560358704,
+        "average_zero_to_60mph_accel_mps2": 4.224,
+        "average_zero_to_20mph_accel_mps2": 8.127999999999998,
         "grip_scale_vs_fleet_median_max_g": 1.171721810208252,
         "corner_speed_multiplier_vs_fleet_median": 1.082460997084076,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0292726089785298,
@@ -7876,6 +8625,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1050.0,
+        "drag_coefficient_candidate": 0.00053,
+        "centre_of_mass_y_candidate": -0.0,
+        "centre_of_mass_z_candidate": 0.14,
         "traction_high_candidate": 2.15,
         "traction_low_candidate": 1.86,
         "flat_max_speed_raw": 78.4,
@@ -7885,6 +8638,9 @@
       "derived": {
         "max_lateral_accel_mps2": 17.480157492,
         "roadest_avg_lateral_accel_mps2": 20.1121642855,
+        "implied_braking_decel_mps2": 15.220916874724038,
+        "average_zero_to_60mph_accel_mps2": 6.790481012658227,
+        "average_zero_to_20mph_accel_mps2": 9.411368421052632,
         "grip_scale_vs_fleet_median_max_g": 1.3202157104840004,
         "corner_speed_multiplier_vs_fleet_median": 1.1490064014112369,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.1597137280416396,
@@ -7949,6 +8705,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1980.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": -0.02,
+        "centre_of_mass_z_candidate": 0.2,
         "traction_high_candidate": 1.52,
         "traction_low_candidate": 1.28,
         "flat_max_speed_raw": 51.7,
@@ -7958,6 +8718,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.90863678095,
         "roadest_avg_lateral_accel_mps2": 13.345281586,
+        "implied_braking_decel_mps2": 12.85994511258869,
+        "average_zero_to_60mph_accel_mps2": 2.718670180417596,
+        "average_zero_to_20mph_accel_mps2": 4.191654946085325,
         "grip_scale_vs_fleet_median_max_g": 0.8994180616423593,
         "corner_speed_multiplier_vs_fleet_median": 0.9483765400105378,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7900735198438517,
@@ -8022,6 +8785,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 220.0,
+        "drag_coefficient_candidate": 0.00061,
+        "centre_of_mass_y_candidate": 0.035,
+        "centre_of_mass_z_candidate": 0.09,
         "traction_high_candidate": 2.16,
         "traction_low_candidate": 1.81,
         "flat_max_speed_raw": 49.2,
@@ -8031,6 +8798,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.746459451799998,
         "roadest_avg_lateral_accel_mps2": 17.78587980575,
+        "implied_braking_decel_mps2": 15.920175612022058,
+        "average_zero_to_60mph_accel_mps2": 4.033443609022556,
+        "average_zero_to_20mph_accel_mps2": 6.877538461538461,
         "grip_scale_vs_fleet_median_max_g": 1.1892755063722877,
         "corner_speed_multiplier_vs_fleet_median": 1.090539089795633,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0446922576447626,
@@ -8095,6 +8865,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 5000.0,
+        "drag_coefficient_candidate": 0.00058,
+        "centre_of_mass_y_candidate": 0.0,
+        "centre_of_mass_z_candidate": 0.36,
         "traction_high_candidate": 1.46,
         "traction_low_candidate": 1.34,
         "flat_max_speed_raw": 46.5,
@@ -8104,6 +8878,9 @@
       "derived": {
         "max_lateral_accel_mps2": 10.801073729949998,
         "roadest_avg_lateral_accel_mps2": 12.35780096425,
+        "implied_braking_decel_mps2": 11.597952354003043,
+        "average_zero_to_60mph_accel_mps2": 2.7230862944162437,
+        "average_zero_to_20mph_accel_mps2": 5.363407318536292,
         "grip_scale_vs_fleet_median_max_g": 0.8157676631290166,
         "corner_speed_multiplier_vs_fleet_median": 0.9031985734759641,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7165927130774236,
@@ -8168,6 +8945,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 10000.0,
+        "drag_coefficient_candidate": 0.0006,
+        "centre_of_mass_y_candidate": 0.215,
+        "centre_of_mass_z_candidate": 0.25,
         "traction_high_candidate": 1.42,
         "traction_low_candidate": 1.23,
         "flat_max_speed_raw": 41.5,
@@ -8177,6 +8958,9 @@
       "derived": {
         "max_lateral_accel_mps2": 1.68310553285,
         "roadest_avg_lateral_accel_mps2": 12.796707391650001,
+        "implied_braking_decel_mps2": 8.585448234414155,
+        "average_zero_to_60mph_accel_mps2": 0.772623507377851,
+        "average_zero_to_20mph_accel_mps2": 2.838349206349206,
         "grip_scale_vs_fleet_median_max_g": 0.12711912738132183,
         "corner_speed_multiplier_vs_fleet_median": 0.35653769419420694,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.11166493168510086,
@@ -8241,6 +9025,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1715.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.015,
+        "centre_of_mass_z_candidate": 0.12,
         "traction_high_candidate": 1.73,
         "traction_low_candidate": 1.48,
         "flat_max_speed_raw": 66.4,
@@ -8250,6 +9038,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.7727534595,
         "roadest_avg_lateral_accel_mps2": 15.529693260199998,
+        "implied_braking_decel_mps2": 14.256698030797699,
+        "average_zero_to_60mph_accel_mps2": 3.6577662621028226,
+        "average_zero_to_20mph_accel_mps2": 5.587999999999999,
         "grip_scale_vs_fleet_median_max_g": 1.040208333487638,
         "corner_speed_multiplier_vs_fleet_median": 1.0199060414997245,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9137475601821732,
@@ -8314,6 +9105,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1680.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.01,
+        "centre_of_mass_z_candidate": 0.34,
         "traction_high_candidate": 1.625,
         "traction_low_candidate": 1.32,
         "flat_max_speed_raw": 59.5,
@@ -8323,6 +9118,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.85680254285,
         "roadest_avg_lateral_accel_mps2": 13.1945729888,
+        "implied_braking_decel_mps2": 13.766892455030053,
+        "average_zero_to_60mph_accel_mps2": 4.0033432835820895,
+        "average_zero_to_20mph_accel_mps2": 6.968667186282151,
         "grip_scale_vs_fleet_median_max_g": 0.971029735368772,
         "corner_speed_multiplier_vs_fleet_median": 0.9854084104414637,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8529791802212102,
@@ -8387,6 +9185,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2050.0,
+        "drag_coefficient_candidate": 0.00051,
+        "centre_of_mass_y_candidate": -0.025,
+        "centre_of_mass_z_candidate": 0.125,
         "traction_high_candidate": 1.72,
         "traction_low_candidate": 1.44,
         "flat_max_speed_raw": 61.5,
@@ -8396,6 +9198,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.83169751885,
         "roadest_avg_lateral_accel_mps2": 14.9182878593,
+        "implied_braking_decel_mps2": 13.448479841537589,
+        "average_zero_to_60mph_accel_mps2": 2.868705882352941,
+        "average_zero_to_20mph_accel_mps2": 5.011659192825111,
         "grip_scale_vs_fleet_median_max_g": 0.969133639918142,
         "corner_speed_multiplier_vs_fleet_median": 0.9844458542338131,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8513135979180222,
@@ -8460,6 +9265,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2100.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": -0.11,
+        "centre_of_mass_z_candidate": 0.015,
         "traction_high_candidate": 1.73,
         "traction_low_candidate": 1.44,
         "flat_max_speed_raw": 59.0,
@@ -8469,6 +9278,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.223172894,
         "roadest_avg_lateral_accel_mps2": 15.35787094555,
+        "implied_braking_decel_mps2": 14.322106453151413,
+        "average_zero_to_60mph_accel_mps2": 4.361365853658536,
+        "average_zero_to_20mph_accel_mps2": 8.004297224709042,
         "grip_scale_vs_fleet_median_max_g": 1.0742269522561685,
         "corner_speed_multiplier_vs_fleet_median": 1.0364492038957667,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9436304489264803,
@@ -8533,6 +9345,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2205.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": -0.0,
+        "centre_of_mass_z_candidate": -0.13,
         "traction_high_candidate": 1.66,
         "traction_low_candidate": 1.62,
         "flat_max_speed_raw": 59.8,
@@ -8542,6 +9358,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.864484863599998,
         "roadest_avg_lateral_accel_mps2": 15.8104380364,
+        "implied_braking_decel_mps2": 14.508973970082083,
+        "average_zero_to_60mph_accel_mps2": 2.8086282722513083,
+        "average_zero_to_20mph_accel_mps2": 6.028860418071476,
         "grip_scale_vs_fleet_median_max_g": 1.0471364885052916,
         "corner_speed_multiplier_vs_fleet_median": 1.0232968721271904,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9198334417696812,
@@ -8606,6 +9425,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1900.0,
+        "drag_coefficient_candidate": 0.00051,
+        "centre_of_mass_y_candidate": 0.075,
+        "centre_of_mass_z_candidate": 0.16,
         "traction_high_candidate": 1.57,
         "traction_low_candidate": 1.32,
         "flat_max_speed_raw": 57.0,
@@ -8615,6 +9438,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.0246629709,
         "roadest_avg_lateral_accel_mps2": 13.681002442099999,
+        "implied_braking_decel_mps2": 8.668562336448076,
+        "average_zero_to_60mph_accel_mps2": 2.3914405856418877,
+        "average_zero_to_20mph_accel_mps2": 4.5850256410256405,
         "grip_scale_vs_fleet_median_max_g": 0.9837076517080042,
         "corner_speed_multiplier_vs_fleet_median": 0.9918203727026402,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8641158100195186,
@@ -8679,6 +9505,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 4535.0,
+        "drag_coefficient_candidate": 0.00043,
+        "centre_of_mass_y_candidate": -0.07,
+        "centre_of_mass_z_candidate": 0.58,
         "traction_high_candidate": 1.32,
         "traction_low_candidate": 1.07,
         "flat_max_speed_raw": 43.9,
@@ -8688,6 +9518,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.3972552058,
         "roadest_avg_lateral_accel_mps2": 11.35528674805,
+        "implied_braking_decel_mps2": 6.666267199287696,
+        "average_zero_to_60mph_accel_mps2": 1.0601738711393724,
+        "average_zero_to_20mph_accel_mps2": 2.4381783474229617,
         "grip_scale_vs_fleet_median_max_g": 0.18105637699117796,
         "corner_speed_multiplier_vs_fleet_median": 0.4255071996937043,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.15904489264801563,
@@ -8752,6 +9585,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 5050.0,
+        "drag_coefficient_candidate": 0.00042,
+        "centre_of_mass_y_candidate": 0.12,
+        "centre_of_mass_z_candidate": 0.4,
         "traction_high_candidate": 1.23,
         "traction_low_candidate": 1.0,
         "flat_max_speed_raw": 44.7,
@@ -8761,6 +9598,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.80896779275,
         "roadest_avg_lateral_accel_mps2": 10.314408917049999,
+        "implied_braking_decel_mps2": 7.06302669023466,
+        "average_zero_to_60mph_accel_mps2": 1.0808509767205852,
+        "average_zero_to_20mph_accel_mps2": 3.0661179698216734,
         "grip_scale_vs_fleet_median_max_g": 0.21215160171922529,
         "corner_speed_multiplier_vs_fleet_median": 0.4605991768546979,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.1863597918022121,
@@ -8825,6 +9665,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2295.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.02,
+        "centre_of_mass_z_candidate": -0.085,
         "traction_high_candidate": 2.15,
         "traction_low_candidate": 1.73,
         "flat_max_speed_raw": 74.7,
@@ -8834,6 +9678,9 @@
       "derived": {
         "max_lateral_accel_mps2": 18.6950249073,
         "roadest_avg_lateral_accel_mps2": 19.09473415465,
+        "implied_braking_decel_mps2": 17.172671572604525,
+        "average_zero_to_60mph_accel_mps2": 8.89336870026525,
+        "average_zero_to_20mph_accel_mps2": 11.175999999999998,
         "grip_scale_vs_fleet_median_max_g": 1.4119704357242158,
         "corner_speed_multiplier_vs_fleet_median": 1.188263622149654,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.2403135979180222,
@@ -8898,6 +9745,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 300.0,
+        "drag_coefficient_candidate": 0.00079,
+        "centre_of_mass_y_candidate": 0.035,
+        "centre_of_mass_z_candidate": 0.05,
         "traction_high_candidate": 2.09,
         "traction_low_candidate": 1.72,
         "flat_max_speed_raw": 55.0,
@@ -8907,6 +9758,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.734760118349998,
         "roadest_avg_lateral_accel_mps2": 18.10134012295,
+        "implied_braking_decel_mps2": 13.485280455862636,
+        "average_zero_to_60mph_accel_mps2": 4.384894556154977,
+        "average_zero_to_20mph_accel_mps2": 8.791347099311702,
         "grip_scale_vs_fleet_median_max_g": 1.1883918962658029,
         "corner_speed_multiplier_vs_fleet_median": 1.0901338891465593,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0439160702667534,
@@ -8971,6 +9825,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 190.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.02,
+        "centre_of_mass_z_candidate": 0.16,
         "traction_high_candidate": 1.89,
         "traction_low_candidate": 1.6,
         "flat_max_speed_raw": 39.0,
@@ -8980,6 +9838,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.92598236575,
         "roadest_avg_lateral_accel_mps2": 17.08242918795,
+        "implied_braking_decel_mps2": 7.519183919423372,
+        "average_zero_to_60mph_accel_mps2": 1.7626600668554862,
+        "average_zero_to_20mph_accel_mps2": 3.673294987674609,
         "grip_scale_vs_fleet_median_max_g": 1.05178118169705,
         "corner_speed_multiplier_vs_fleet_median": 1.0255638359931818,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9239134677944048,
@@ -9044,6 +9905,10 @@
         "fStrengthRating": 0.350018
       },
       "handling": {
+        "mass_kg": 780.0,
+        "drag_coefficient_candidate": 0.00065,
+        "centre_of_mass_y_candidate": 0.025,
+        "centre_of_mass_z_candidate": 0.045,
         "traction_high_candidate": 1.61,
         "traction_low_candidate": 1.39,
         "flat_max_speed_raw": 48.6,
@@ -9053,6 +9918,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.455576978549999,
         "roadest_avg_lateral_accel_mps2": 13.0708719057,
+        "implied_braking_decel_mps2": 13.386407915785888,
+        "average_zero_to_60mph_accel_mps2": 5.511074583932607,
+        "average_zero_to_20mph_accel_mps2": 6.877538461538461,
         "grip_scale_vs_fleet_median_max_g": 1.0162530931908693,
         "corner_speed_multiplier_vs_fleet_median": 1.0080937918620814,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.892704619388419,
@@ -9117,6 +9985,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 9500.0,
+        "drag_coefficient_candidate": 0.00028,
+        "centre_of_mass_y_candidate": 0.42,
+        "centre_of_mass_z_candidate": 0.24,
         "traction_high_candidate": 1.14,
         "traction_low_candidate": 1.1,
         "flat_max_speed_raw": 44.5,
@@ -9126,6 +9998,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.2073592351999998,
         "roadest_avg_lateral_accel_mps2": 10.670096112549999,
+        "implied_braking_decel_mps2": 6.108544770746196,
+        "average_zero_to_60mph_accel_mps2": 1.04775,
+        "average_zero_to_20mph_accel_mps2": 2.6296470588235294,
         "grip_scale_vs_fleet_median_max_g": 0.16671419249664665,
         "corner_speed_multiplier_vs_fleet_median": 0.408306493331476,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.14644632400780744,
@@ -9190,6 +10065,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2160.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.06,
+        "centre_of_mass_z_candidate": 0.18,
         "traction_high_candidate": 2.12,
         "traction_low_candidate": 1.76,
         "flat_max_speed_raw": 70.5,
@@ -9199,6 +10078,9 @@
       "derived": {
         "max_lateral_accel_mps2": 18.62448567385,
         "roadest_avg_lateral_accel_mps2": 18.979594277,
+        "implied_braking_decel_mps2": 17.700808338911777,
+        "average_zero_to_60mph_accel_mps2": 6.763086232980332,
+        "average_zero_to_20mph_accel_mps2": 13.0904831625183,
         "grip_scale_vs_fleet_median_max_g": 1.4066428519053167,
         "corner_speed_multiplier_vs_fleet_median": 1.1860197519035325,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.2356337020169161,
@@ -9263,6 +10145,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2220.0,
+        "drag_coefficient_candidate": 0.00057,
+        "centre_of_mass_y_candidate": -0.11,
+        "centre_of_mass_z_candidate": 0.215,
         "traction_high_candidate": 1.46,
         "traction_low_candidate": 1.21,
         "flat_max_speed_raw": 53.08,
@@ -9272,6 +10158,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.013744455649999,
         "roadest_avg_lateral_accel_mps2": 12.6487544631,
+        "implied_braking_decel_mps2": 3.303775350686214,
+        "average_zero_to_60mph_accel_mps2": 2.5955484231131773,
+        "average_zero_to_20mph_accel_mps2": 3.8045957446808507,
         "grip_scale_vs_fleet_median_max_g": 0.9073564800173017,
         "corner_speed_multiplier_vs_fleet_median": 0.9525526127292402,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7970468445022771,
@@ -9336,6 +10225,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 3430.0,
+        "drag_coefficient_candidate": 0.00042,
+        "centre_of_mass_y_candidate": 0.02,
+        "centre_of_mass_z_candidate": 0.21,
         "traction_high_candidate": 1.46,
         "traction_low_candidate": 1.3,
         "flat_max_speed_raw": 38.8,
@@ -9345,6 +10238,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.236116337249998,
         "roadest_avg_lateral_accel_mps2": 12.0372902223,
+        "implied_braking_decel_mps2": 7.65481957353751,
+        "average_zero_to_60mph_accel_mps2": 2.1063609235118577,
+        "average_zero_to_20mph_accel_mps2": 4.125888324873096,
         "grip_scale_vs_fleet_median_max_g": 0.8486249234340362,
         "corner_speed_multiplier_vs_fleet_median": 0.9212084039097973,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.745455432661028,
@@ -9409,6 +10305,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1500.0,
+        "drag_coefficient_candidate": 0.00053,
+        "centre_of_mass_y_candidate": 0.0,
+        "centre_of_mass_z_candidate": 0.11,
         "traction_high_candidate": 1.795,
         "traction_low_candidate": 1.495,
         "flat_max_speed_raw": 67.75,
@@ -9418,6 +10318,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.6603925776,
         "roadest_avg_lateral_accel_mps2": 15.8033968617,
+        "implied_braking_decel_mps2": 14.845644087679624,
+        "average_zero_to_60mph_accel_mps2": 4.013526859194972,
+        "average_zero_to_20mph_accel_mps2": 6.239218422889043,
         "grip_scale_vs_fleet_median_max_g": 1.1072486395885472,
         "corner_speed_multiplier_vs_fleet_median": 1.0522588272799365,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9726376057254392,
@@ -9482,6 +10385,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1330.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": -0.015,
+        "centre_of_mass_z_candidate": -0.03,
         "traction_high_candidate": 1.835,
         "traction_low_candidate": 1.565,
         "flat_max_speed_raw": 65.56,
@@ -9491,6 +10398,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.9654419463,
         "roadest_avg_lateral_accel_mps2": 16.2336538238,
+        "implied_braking_decel_mps2": 14.381940788893697,
+        "average_zero_to_60mph_accel_mps2": 3.925420752231816,
+        "average_zero_to_20mph_accel_mps2": 6.386285714285714,
         "grip_scale_vs_fleet_median_max_g": 1.2058144952053227,
         "corner_speed_multiplier_vs_fleet_median": 1.0980958497350415,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0592205595315551,
@@ -9555,6 +10465,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 10000.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.35,
+        "centre_of_mass_z_candidate": 0.32,
         "traction_high_candidate": 1.14,
         "traction_low_candidate": 1.1,
         "flat_max_speed_raw": 44.5,
@@ -9564,6 +10478,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.27293630375,
         "roadest_avg_lateral_accel_mps2": 10.592231311549998,
+        "implied_braking_decel_mps2": 7.78492389681958,
+        "average_zero_to_60mph_accel_mps2": 0.7249297297297297,
+        "average_zero_to_20mph_accel_mps2": 3.3323891166604547,
         "grip_scale_vs_fleet_median_max_g": 0.17166700119913222,
         "corner_speed_multiplier_vs_fleet_median": 0.4143271668610836,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.15079700715679897,
@@ -9628,6 +10545,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1660.0,
+        "drag_coefficient_candidate": 0.00049,
+        "centre_of_mass_y_candidate": -0.025,
+        "centre_of_mass_z_candidate": 0.21,
         "traction_high_candidate": 1.49,
         "traction_low_candidate": 1.2,
         "flat_max_speed_raw": 60.0,
@@ -9637,6 +10558,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.2672757781,
         "roadest_avg_lateral_accel_mps2": 12.821106336849999,
+        "implied_braking_decel_mps2": 12.88682705842482,
+        "average_zero_to_60mph_accel_mps2": 3.339026515623055,
+        "average_zero_to_20mph_accel_mps2": 6.028860418071476,
         "grip_scale_vs_fleet_median_max_g": 0.9265048220818091,
         "corner_speed_multiplier_vs_fleet_median": 0.962551204914216,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8138672739102149,
@@ -9701,6 +10625,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1740.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": 0.0,
+        "centre_of_mass_z_candidate": -0.01,
         "traction_high_candidate": 1.52,
         "traction_low_candidate": 1.26,
         "flat_max_speed_raw": 64.0,
@@ -9710,6 +10638,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.57019338995,
         "roadest_avg_lateral_accel_mps2": 13.4079853061,
+        "implied_braking_decel_mps2": 13.378144674594216,
+        "average_zero_to_60mph_accel_mps2": 3.5292631578947367,
+        "average_zero_to_20mph_accel_mps2": 4.4704,
         "grip_scale_vs_fleet_median_max_g": 0.9493831394156026,
         "corner_speed_multiplier_vs_fleet_median": 0.9743629402925804,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.833964216005205,
@@ -9774,6 +10705,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2000.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": -0.025,
+        "centre_of_mass_z_candidate": 0.0,
         "traction_high_candidate": 1.75,
         "traction_low_candidate": 1.44,
         "flat_max_speed_raw": 69.3,
@@ -9783,6 +10718,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.608446752549998,
         "roadest_avg_lateral_accel_mps2": 15.4096794775,
+        "implied_braking_decel_mps2": 15.013249713577181,
+        "average_zero_to_60mph_accel_mps2": 5.473959183673468,
+        "average_zero_to_20mph_accel_mps2": 8.011469534050178,
         "grip_scale_vs_fleet_median_max_g": 1.1033253514627708,
         "corner_speed_multiplier_vs_fleet_median": 1.0503929509772858,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9691912817176318,
@@ -9847,6 +10785,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1830.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": -0.09,
+        "centre_of_mass_z_candidate": 0.125,
         "traction_high_candidate": 1.47,
         "traction_low_candidate": 1.19,
         "flat_max_speed_raw": 54.2,
@@ -9856,6 +10798,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.380581812199999,
         "roadest_avg_lateral_accel_mps2": 12.696434395399999,
+        "implied_braking_decel_mps2": 12.991821611434055,
+        "average_zero_to_60mph_accel_mps2": 2.7697645600991327,
+        "average_zero_to_20mph_accel_mps2": 4.189690721649485,
         "grip_scale_vs_fleet_median_max_g": 0.9350624341273479,
         "corner_speed_multiplier_vs_fleet_median": 0.9669862636704556,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.821384515289525,
@@ -9920,6 +10865,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 300.0,
+        "drag_coefficient_candidate": 0.00022,
+        "centre_of_mass_y_candidate": -0.18,
+        "centre_of_mass_z_candidate": 0.035,
         "traction_high_candidate": 2.39,
         "traction_low_candidate": 2.38,
         "flat_max_speed_raw": 90.5,
@@ -9929,6 +10878,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.816024113100001,
         "roadest_avg_lateral_accel_mps2": 23.28619443115,
+        "implied_braking_decel_mps2": 20.305047741510126,
+        "average_zero_to_60mph_accel_mps2": 6.489813694652794,
+        "average_zero_to_20mph_accel_mps2": 7.557734573119188,
         "grip_scale_vs_fleet_median_max_g": 1.1190029500578829,
         "corner_speed_multiplier_vs_fleet_median": 1.05782935772169,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9829629147690307,
@@ -9993,6 +10945,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 220.0,
+        "drag_coefficient_candidate": 0.00065,
+        "centre_of_mass_y_candidate": 0.01,
+        "centre_of_mass_z_candidate": 0.185,
         "traction_high_candidate": 1.87,
         "traction_low_candidate": 1.53,
         "flat_max_speed_raw": 39.0,
@@ -10002,6 +10958,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.0867857196,
         "roadest_avg_lateral_accel_mps2": 16.68902561655,
+        "implied_braking_decel_mps2": 8.964889620283246,
+        "average_zero_to_60mph_accel_mps2": 1.864738468802943,
+        "average_zero_to_20mph_accel_mps2": 3.8045957446808507,
         "grip_scale_vs_fleet_median_max_g": 1.1394526357578418,
         "corner_speed_multiplier_vs_fleet_median": 1.0674514676358087,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0009264801561484,
@@ -10066,6 +11025,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2100.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.035,
+        "centre_of_mass_z_candidate": -0.075,
         "traction_high_candidate": 1.875,
         "traction_low_candidate": 1.55,
         "flat_max_speed_raw": 70.8,
@@ -10075,6 +11038,9 @@
       "derived": {
         "max_lateral_accel_mps2": 16.3455084737,
         "roadest_avg_lateral_accel_mps2": 16.777422759649998,
+        "implied_braking_decel_mps2": 15.932776425835504,
+        "average_zero_to_60mph_accel_mps2": 7.122251725969198,
+        "average_zero_to_20mph_accel_mps2": 7.25125709651257,
         "grip_scale_vs_fleet_median_max_g": 1.2345196027383767,
         "corner_speed_multiplier_vs_fleet_median": 1.1110893765752496,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0844359141184126,
@@ -10139,6 +11105,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2015.0,
+        "drag_coefficient_candidate": 0.000525,
+        "centre_of_mass_y_candidate": 0.07,
+        "centre_of_mass_z_candidate": 0.23,
         "traction_high_candidate": 1.54,
         "traction_low_candidate": 1.24,
         "flat_max_speed_raw": 48.25,
@@ -10148,6 +11118,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.0662945792,
         "roadest_avg_lateral_accel_mps2": 12.25675324265,
+        "implied_braking_decel_mps2": 8.459874264812646,
+        "average_zero_to_60mph_accel_mps2": 1.9967541132469204,
+        "average_zero_to_20mph_accel_mps2": 4.063999999999999,
         "grip_scale_vs_fleet_median_max_g": 0.8357988746377234,
         "corner_speed_multiplier_vs_fleet_median": 0.9142203643748719,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.734188679245283,
@@ -10212,6 +11185,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1580.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.07,
+        "centre_of_mass_z_candidate": 0.215,
         "traction_high_candidate": 1.61,
         "traction_low_candidate": 1.33,
         "flat_max_speed_raw": 51.8,
@@ -10221,6 +11198,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.29192360335,
         "roadest_avg_lateral_accel_mps2": 13.22076655095,
+        "implied_braking_decel_mps2": 8.636124069878164,
+        "average_zero_to_60mph_accel_mps2": 2.9912345265975238,
+        "average_zero_to_20mph_accel_mps2": 6.166068965517241,
         "grip_scale_vs_fleet_median_max_g": 1.0038929209720748,
         "corner_speed_multiplier_vs_fleet_median": 1.001944569810164,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8818471047495121,
@@ -10285,6 +11265,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2360.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.18,
+        "centre_of_mass_z_candidate": 0.375,
         "traction_high_candidate": 1.84,
         "traction_low_candidate": 1.54,
         "flat_max_speed_raw": 64.1,
@@ -10294,6 +11278,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.11550939745,
         "roadest_avg_lateral_accel_mps2": 16.352265255549998,
+        "implied_braking_decel_mps2": 15.95174904584329,
+        "average_zero_to_60mph_accel_mps2": 4.558531611148878,
+        "average_zero_to_20mph_accel_mps2": 7.450666666666667,
         "grip_scale_vs_fleet_median_max_g": 1.1416220355917854,
         "corner_speed_multiplier_vs_fleet_median": 1.068467142963126,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0028321405335068,
@@ -10358,6 +11345,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2025.0,
+        "drag_coefficient_candidate": 0.00062,
+        "centre_of_mass_y_candidate": -0.345,
+        "centre_of_mass_z_candidate": -0.07,
         "traction_high_candidate": 1.58,
         "traction_low_candidate": 1.38,
         "flat_max_speed_raw": 56.0,
@@ -10367,6 +11358,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.742888496449998,
         "roadest_avg_lateral_accel_mps2": 14.196086926699998,
+        "implied_braking_decel_mps2": 13.7423649475354,
+        "average_zero_to_60mph_accel_mps2": 3.7868699703515456,
+        "average_zero_to_20mph_accel_mps2": 6.707276819204801,
         "grip_scale_vs_fleet_median_max_g": 0.9624262022615381,
         "corner_speed_multiplier_vs_fleet_median": 0.9810332319863267,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8454216005204944,
@@ -10431,6 +11425,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2730.0,
+        "drag_coefficient_candidate": 0.00054,
+        "centre_of_mass_y_candidate": -0.0,
+        "centre_of_mass_z_candidate": 0.37,
         "traction_high_candidate": 1.4,
         "traction_low_candidate": 1.2,
         "flat_max_speed_raw": 57.5,
@@ -10440,6 +11438,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.544790452649998,
         "roadest_avg_lateral_accel_mps2": 12.54891295945,
+        "implied_braking_decel_mps2": 7.243012465826443,
+        "average_zero_to_60mph_accel_mps2": 1.6590833178697344,
+        "average_zero_to_20mph_accel_mps2": 3.394381169324222,
         "grip_scale_vs_fleet_median_max_g": 0.8719380095293608,
         "corner_speed_multiplier_vs_fleet_median": 0.9337762095541741,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7659342875731946,
@@ -10504,6 +11505,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 3450.0,
+        "drag_coefficient_candidate": 0.00047,
+        "centre_of_mass_y_candidate": -0.5,
+        "centre_of_mass_z_candidate": 0.37,
         "traction_high_candidate": 1.32,
         "traction_low_candidate": 1.27,
         "flat_max_speed_raw": 53.35,
@@ -10513,6 +11518,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.5210837753499997,
         "roadest_avg_lateral_accel_mps2": 11.945951084199999,
+        "implied_braking_decel_mps2": 3.11069349503241,
+        "average_zero_to_60mph_accel_mps2": 1.6781829645133601,
+        "average_zero_to_20mph_accel_mps2": 3.6748047677764077,
         "grip_scale_vs_fleet_median_max_g": 0.19040871966895356,
         "corner_speed_multiplier_vs_fleet_median": 0.4363584761053159,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.16726024723487315,
@@ -10577,6 +11585,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2030.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.12,
+        "centre_of_mass_z_candidate": 0.225,
         "traction_high_candidate": 1.745,
         "traction_low_candidate": 1.41,
         "flat_max_speed_raw": 60.7,
@@ -10586,6 +11598,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.939211536599998,
         "roadest_avg_lateral_accel_mps2": 14.300880788599999,
+        "implied_braking_decel_mps2": 13.908936163335163,
+        "average_zero_to_60mph_accel_mps2": 4.408678500986193,
+        "average_zero_to_20mph_accel_mps2": 7.245380875202593,
         "grip_scale_vs_fleet_median_max_g": 1.0527803351200575,
         "corner_speed_multiplier_vs_fleet_median": 1.0260508443152598,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9247911515940143,
@@ -10650,6 +11665,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1450.0,
+        "drag_coefficient_candidate": 0.00048,
+        "centre_of_mass_y_candidate": -0.05,
+        "centre_of_mass_z_candidate": 0.43,
         "traction_high_candidate": 1.57,
         "traction_low_candidate": 1.34,
         "flat_max_speed_raw": 42.7,
@@ -10659,6 +11678,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.03675828415,
         "roadest_avg_lateral_accel_mps2": 12.8883309226,
+        "implied_braking_decel_mps2": 7.565811028331994,
+        "average_zero_to_60mph_accel_mps2": 1.5965713335374203,
+        "average_zero_to_20mph_accel_mps2": 4.191654946085325,
         "grip_scale_vs_fleet_median_max_g": 1.060147702872955,
         "corner_speed_multiplier_vs_fleet_median": 1.0296347424562533,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.931262849707222,
@@ -10723,6 +11745,10 @@
         "fStrengthRating": 0.350018
       },
       "handling": {
+        "mass_kg": 14000.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": 0.02,
+        "centre_of_mass_z_candidate": 0.24,
         "traction_high_candidate": 1.43,
         "traction_low_candidate": 1.26,
         "flat_max_speed_raw": 30.0,
@@ -10732,6 +11758,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.43324114365,
         "roadest_avg_lateral_accel_mps2": 11.8911907506,
+        "implied_braking_decel_mps2": null,
+        "average_zero_to_60mph_accel_mps2": null,
+        "average_zero_to_20mph_accel_mps2": 1.6505076610670113,
         "grip_scale_vs_fleet_median_max_g": 1.0900926790717724,
         "corner_speed_multiplier_vs_fleet_median": 1.0440750351731298,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9575673389720235,
@@ -10796,6 +11825,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 17500.0,
+        "drag_coefficient_candidate": 0.00045,
+        "centre_of_mass_y_candidate": -0.15,
+        "centre_of_mass_z_candidate": 0.55,
         "traction_high_candidate": 1.36,
         "traction_low_candidate": 1.17,
         "flat_max_speed_raw": 38.4,
@@ -10805,6 +11838,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.0737534356,
         "roadest_avg_lateral_accel_mps2": 11.562108996549998,
+        "implied_braking_decel_mps2": 7.221199467994451,
+        "average_zero_to_60mph_accel_mps2": 1.2191998891636464,
+        "average_zero_to_20mph_accel_mps2": 2.9962466487935653,
         "grip_scale_vs_fleet_median_max_g": 0.15662340952032489,
         "corner_speed_multiplier_vs_fleet_median": 0.3957567554954999,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.13758230318802864,
@@ -10869,6 +11905,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 12836.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.4,
+        "centre_of_mass_z_candidate": 0.23,
         "traction_high_candidate": 1.435,
         "traction_low_candidate": 1.24,
         "flat_max_speed_raw": 49.5,
@@ -10878,6 +11918,9 @@
       "derived": {
         "max_lateral_accel_mps2": 1.4663491479,
         "roadest_avg_lateral_accel_mps2": 12.95357456505,
+        "implied_braking_decel_mps2": 7.888068089716741,
+        "average_zero_to_60mph_accel_mps2": 1.2100694757737074,
+        "average_zero_to_20mph_accel_mps2": 4.434920634920634,
         "grip_scale_vs_fleet_median_max_g": 0.11074826888707343,
         "corner_speed_multiplier_vs_fleet_median": 0.3327886249364203,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.09728432010409889,
@@ -10942,6 +11985,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1415.0,
+        "drag_coefficient_candidate": 0.000455,
+        "centre_of_mass_y_candidate": -0.015,
+        "centre_of_mass_z_candidate": -0.075,
         "traction_high_candidate": 1.59,
         "traction_low_candidate": 1.355,
         "flat_max_speed_raw": 60.7,
@@ -10951,6 +11998,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.5050711411,
         "roadest_avg_lateral_accel_mps2": 14.1001778897,
+        "implied_braking_decel_mps2": 13.847498101130382,
+        "average_zero_to_60mph_accel_mps2": 3.186693217691194,
+        "average_zero_to_20mph_accel_mps2": 6.166068965517241,
         "grip_scale_vs_fleet_median_max_g": 1.019991215745295,
         "corner_speed_multiplier_vs_fleet_median": 1.0099461449727383,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8959882888744308,
@@ -11015,6 +12065,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2350.0,
+        "drag_coefficient_candidate": 0.000625,
+        "centre_of_mass_y_candidate": -0.05,
+        "centre_of_mass_z_candidate": 0.33,
         "traction_high_candidate": 1.45,
         "traction_low_candidate": 1.2,
         "flat_max_speed_raw": 53.35,
@@ -11024,6 +12078,9 @@
       "derived": {
         "max_lateral_accel_mps2": 3.851855987,
         "roadest_avg_lateral_accel_mps2": 12.6012706638,
+        "implied_braking_decel_mps2": 12.515314322740677,
+        "average_zero_to_60mph_accel_mps2": 2.2167272727272724,
+        "average_zero_to_20mph_accel_mps2": 5.363407318536292,
         "grip_scale_vs_fleet_median_max_g": 0.2909173324603394,
         "corner_speed_multiplier_vs_fleet_median": 0.5393675300389702,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.2555497722836695,
@@ -11088,6 +12145,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 210.0,
+        "drag_coefficient_candidate": 0.00065,
+        "centre_of_mass_y_candidate": 0.07,
+        "centre_of_mass_z_candidate": 0.11,
         "traction_high_candidate": 2.16,
         "traction_low_candidate": 1.82,
         "flat_max_speed_raw": 49.2,
@@ -11097,6 +12158,9 @@
       "derived": {
         "max_lateral_accel_mps2": 16.47084726735,
         "roadest_avg_lateral_accel_mps2": 17.830676582949998,
+        "implied_braking_decel_mps2": 16.074766173118682,
+        "average_zero_to_60mph_accel_mps2": 3.795980752901217,
+        "average_zero_to_20mph_accel_mps2": 6.386285714285714,
         "grip_scale_vs_fleet_median_max_g": 1.2439860074081042,
         "corner_speed_multiplier_vs_fleet_median": 1.1153412067202144,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0927514638906963,
@@ -11161,6 +12225,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 3700.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": 0.05,
+        "centre_of_mass_z_candidate": 0.13,
         "traction_high_candidate": 1.54,
         "traction_low_candidate": 1.32,
         "flat_max_speed_raw": 59.5,
@@ -11170,6 +12238,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.55060179185,
         "roadest_avg_lateral_accel_mps2": 13.285343341199999,
+        "implied_braking_decel_mps2": 13.70350924173985,
+        "average_zero_to_60mph_accel_mps2": 3.0654171428571426,
+        "average_zero_to_20mph_accel_mps2": 7.450666666666667,
         "grip_scale_vs_fleet_median_max_g": 0.19263811314801468,
         "corner_speed_multiplier_vs_fleet_median": 0.43890558568787286,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.16921860767729344,
@@ -11234,6 +12305,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 3855.0,
+        "drag_coefficient_candidate": 0.00058,
+        "centre_of_mass_y_candidate": 0.13,
+        "centre_of_mass_z_candidate": 0.035,
         "traction_high_candidate": 1.5,
         "traction_low_candidate": 1.31,
         "flat_max_speed_raw": 59.5,
@@ -11243,6 +12318,9 @@
       "derived": {
         "max_lateral_accel_mps2": 7.926283702399999,
         "roadest_avg_lateral_accel_mps2": 13.1561897607,
+        "implied_braking_decel_mps2": 13.886521254755532,
+        "average_zero_to_60mph_accel_mps2": 3.036612702366127,
+        "average_zero_to_20mph_accel_mps2": 7.346589975349218,
         "grip_scale_vs_fleet_median_max_g": 0.5986447361501707,
         "corner_speed_multiplier_vs_fleet_median": 0.773721355624989,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.5258659726740403,
@@ -11307,6 +12385,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2250.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": -0.035,
+        "centre_of_mass_z_candidate": 0.1,
         "traction_high_candidate": 1.81,
         "traction_low_candidate": 1.53,
         "flat_max_speed_raw": 77.0,
@@ -11316,6 +12398,9 @@
       "derived": {
         "max_lateral_accel_mps2": 17.89547892615,
         "roadest_avg_lateral_accel_mps2": 16.35508957075,
+        "implied_braking_decel_mps2": 16.921415170345437,
+        "average_zero_to_60mph_accel_mps2": 6.050620347394541,
+        "average_zero_to_20mph_accel_mps2": 9.760698689956332,
         "grip_scale_vs_fleet_median_max_g": 1.351583498933076,
         "corner_speed_multiplier_vs_fleet_median": 1.1625762336006513,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.1872680546519194,
@@ -11380,6 +12465,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1575.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": 0.09,
+        "centre_of_mass_z_candidate": 0.105,
         "traction_high_candidate": 1.76,
         "traction_low_candidate": 1.46,
         "flat_max_speed_raw": 75.9,
@@ -11389,6 +12478,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.231586999699998,
         "roadest_avg_lateral_accel_mps2": 15.432715298349999,
+        "implied_braking_decel_mps2": 15.804429366632302,
+        "average_zero_to_60mph_accel_mps2": 4.326193548387097,
+        "average_zero_to_20mph_accel_mps2": 8.127999999999998,
         "grip_scale_vs_fleet_median_max_g": 1.0748624404970435,
         "corner_speed_multiplier_vs_fleet_median": 1.0367557284611661,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.944188679245283,
@@ -11453,6 +12545,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2250.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": 0.235,
+        "centre_of_mass_z_candidate": 0.07,
         "traction_high_candidate": 2.13,
         "traction_low_candidate": 1.79,
         "flat_max_speed_raw": 79.0,
@@ -11462,6 +12558,9 @@
       "derived": {
         "max_lateral_accel_mps2": 17.76618805255,
         "roadest_avg_lateral_accel_mps2": 19.32921115615,
+        "implied_braking_decel_mps2": 16.472491545108277,
+        "average_zero_to_60mph_accel_mps2": 6.7613813965213,
+        "average_zero_to_20mph_accel_mps2": 10.114027149321267,
         "grip_scale_vs_fleet_median_max_g": 1.3418186073623313,
         "corner_speed_multiplier_vs_fleet_median": 1.1583689426785972,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.178690305790501,
@@ -11526,6 +12625,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1300.0,
+        "drag_coefficient_candidate": 0.00048,
+        "centre_of_mass_y_candidate": 0.045,
+        "centre_of_mass_z_candidate": 0.175,
         "traction_high_candidate": 1.68,
         "traction_low_candidate": 1.4,
         "flat_max_speed_raw": 63.2,
@@ -11535,6 +12638,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.662928786150001,
         "roadest_avg_lateral_accel_mps2": 14.99127875525,
+        "implied_braking_decel_mps2": 13.804295936741946,
+        "average_zero_to_60mph_accel_mps2": 3.388377968671046,
+        "average_zero_to_20mph_accel_mps2": 6.028860418071476,
         "grip_scale_vs_fleet_median_max_g": 1.031913656553417,
         "corner_speed_multiplier_vs_fleet_median": 1.0158315099234798,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9064612882238128,
@@ -11599,6 +12705,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 260.0,
+        "drag_coefficient_candidate": 0.0006,
+        "centre_of_mass_y_candidate": 0.03,
+        "centre_of_mass_z_candidate": 0.03,
         "traction_high_candidate": 2.56,
         "traction_low_candidate": 2.16,
         "flat_max_speed_raw": 75.5,
@@ -11608,6 +12718,9 @@
       "derived": {
         "max_lateral_accel_mps2": 20.889802210550002,
         "roadest_avg_lateral_accel_mps2": 23.7872455996,
+        "implied_braking_decel_mps2": 20.578414945127363,
+        "average_zero_to_60mph_accel_mps2": 7.8519906323185005,
+        "average_zero_to_20mph_accel_mps2": 8.127999999999998,
         "grip_scale_vs_fleet_median_max_g": 1.5777343585086914,
         "corner_speed_multiplier_vs_fleet_median": 1.2560789618924009,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.3859251789199742,
@@ -11672,6 +12785,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2350.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.08,
+        "centre_of_mass_z_candidate": 0.225,
         "traction_high_candidate": 1.58,
         "traction_low_candidate": 1.3,
         "flat_max_speed_raw": 53.35,
@@ -11681,6 +12798,9 @@
       "derived": {
         "max_lateral_accel_mps2": 3.87997165255,
         "roadest_avg_lateral_accel_mps2": 13.952754520249998,
+        "implied_braking_decel_mps2": 9.459192855917278,
+        "average_zero_to_60mph_accel_mps2": 2.6911206983044043,
+        "average_zero_to_20mph_accel_mps2": 6.166068965517241,
         "grip_scale_vs_fleet_median_max_g": 0.29304081123258796,
         "corner_speed_multiplier_vs_fleet_median": 0.5413324405876558,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.2574150943396227,
@@ -11745,6 +12865,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2350.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.025,
+        "centre_of_mass_z_candidate": 0.48,
         "traction_high_candidate": 1.59,
         "traction_low_candidate": 1.24,
         "flat_max_speed_raw": 59.8,
@@ -11754,6 +12878,9 @@
       "derived": {
         "max_lateral_accel_mps2": 3.3721146689999997,
         "roadest_avg_lateral_accel_mps2": 13.3832921614,
+        "implied_braking_decel_mps2": 11.924739106303019,
+        "average_zero_to_60mph_accel_mps2": 1.979512915129151,
+        "average_zero_to_20mph_accel_mps2": 4.063999999999999,
         "grip_scale_vs_fleet_median_max_g": 0.25468413345845586,
         "corner_speed_multiplier_vs_fleet_median": 0.5046623955264111,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.22372153545868576,
@@ -11818,6 +12945,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 3030.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": 0.0,
+        "centre_of_mass_z_candidate": 0.19,
         "traction_high_candidate": 1.46,
         "traction_low_candidate": 1.4,
         "flat_max_speed_raw": 45.5,
@@ -11827,6 +12958,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.216836463349999,
         "roadest_avg_lateral_accel_mps2": 13.80702770125,
+        "implied_braking_decel_mps2": 12.046268786349387,
+        "average_zero_to_60mph_accel_mps2": 2.0319998460606175,
+        "average_zero_to_20mph_accel_mps2": 4.191654946085325,
         "grip_scale_vs_fleet_median_max_g": 0.8471687813809351,
         "corner_speed_multiplier_vs_fleet_median": 0.920417721135863,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7441763175016266,
@@ -11891,6 +13025,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 380.0,
+        "drag_coefficient_candidate": 0.00047,
+        "centre_of_mass_y_candidate": 0.03,
+        "centre_of_mass_z_candidate": 0.05,
         "traction_high_candidate": 2.04,
         "traction_low_candidate": 1.67,
         "flat_max_speed_raw": 57.0,
@@ -11900,6 +13038,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.7929196457,
         "roadest_avg_lateral_accel_mps2": 18.212272947749998,
+        "implied_braking_decel_mps2": 14.865562617591157,
+        "average_zero_to_60mph_accel_mps2": 4.789714285714286,
+        "average_zero_to_20mph_accel_mps2": 5.893737640079103,
         "grip_scale_vs_fleet_median_max_g": 1.1172579497134747,
         "corner_speed_multiplier_vs_fleet_median": 1.0570042335362118,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9814300585556279,
@@ -11964,6 +13105,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2350.0,
+        "drag_coefficient_candidate": 0.000545,
+        "centre_of_mass_y_candidate": -0.16,
+        "centre_of_mass_z_candidate": 0.16,
         "traction_high_candidate": 1.43,
         "traction_low_candidate": 1.24,
         "flat_max_speed_raw": 53.35,
@@ -11973,6 +13118,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.7941245289,
         "roadest_avg_lateral_accel_mps2": 12.837885514999998,
+        "implied_braking_decel_mps2": 12.0385932779496,
+        "average_zero_to_60mph_accel_mps2": 2.3122758620689656,
+        "average_zero_to_20mph_accel_mps2": 4.705684210526316,
         "grip_scale_vs_fleet_median_max_g": 0.890769348135716,
         "corner_speed_multiplier_vs_fleet_median": 0.9438057788208949,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7824762524398179,
@@ -12037,6 +13185,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 3450.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.03,
+        "centre_of_mass_z_candidate": 0.39,
         "traction_high_candidate": 1.43,
         "traction_low_candidate": 1.22,
         "flat_max_speed_raw": 50.35,
@@ -12046,6 +13198,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.3031505923999998,
         "roadest_avg_lateral_accel_mps2": 12.778516055899999,
+        "implied_braking_decel_mps2": 9.878267025401813,
+        "average_zero_to_60mph_accel_mps2": 1.230385264661226,
+        "average_zero_to_20mph_accel_mps2": 3.2126482213438736,
         "grip_scale_vs_fleet_median_max_g": 0.17394898170045692,
         "corner_speed_multiplier_vs_fleet_median": 0.4170719143031054,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.15280156148340926,
@@ -12110,6 +13265,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1560.0,
+        "drag_coefficient_candidate": 0.00059,
+        "centre_of_mass_y_candidate": -0.03,
+        "centre_of_mass_z_candidate": 0.23,
         "traction_high_candidate": 1.58,
         "traction_low_candidate": 1.34,
         "flat_max_speed_raw": 64.8,
@@ -12119,6 +13278,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.27995577655,
         "roadest_avg_lateral_accel_mps2": 14.14867177395,
+        "implied_braking_decel_mps2": 13.391032872044773,
+        "average_zero_to_60mph_accel_mps2": 4.80429876410532,
+        "average_zero_to_20mph_accel_mps2": 6.7939209726443766,
         "grip_scale_vs_fleet_median_max_g": 0.9274624984168344,
         "corner_speed_multiplier_vs_fleet_median": 0.9630485441642256,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8147085230969422,
@@ -12183,6 +13345,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1825.0,
+        "drag_coefficient_candidate": 0.00047,
+        "centre_of_mass_y_candidate": -0.045,
+        "centre_of_mass_z_candidate": 0.025,
         "traction_high_candidate": 1.66,
         "traction_low_candidate": 1.4,
         "flat_max_speed_raw": 65.6,
@@ -12192,6 +13358,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.21568670625,
         "roadest_avg_lateral_accel_mps2": 14.23714737025,
+        "implied_braking_decel_mps2": 13.545161375324971,
+        "average_zero_to_60mph_accel_mps2": 3.077021911207984,
+        "average_zero_to_20mph_accel_mps2": 5.159145989613386,
         "grip_scale_vs_fleet_median_max_g": 0.9981350123653568,
         "corner_speed_multiplier_vs_fleet_median": 0.999067071004423,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8767891997397529,
@@ -12256,6 +13425,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1530.0,
+        "drag_coefficient_candidate": 0.00053,
+        "centre_of_mass_y_candidate": -0.05,
+        "centre_of_mass_z_candidate": 0.39,
         "traction_high_candidate": 1.45,
         "traction_low_candidate": 1.21,
         "flat_max_speed_raw": 50.7,
@@ -12265,6 +13438,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.79988103245,
         "roadest_avg_lateral_accel_mps2": 12.918025458799999,
+        "implied_braking_decel_mps2": 11.98834437234408,
+        "average_zero_to_60mph_accel_mps2": 2.49116745611591,
+        "average_zero_to_20mph_accel_mps2": 3.8587829089339656,
         "grip_scale_vs_fleet_median_max_g": 0.8912041168972471,
         "corner_speed_multiplier_vs_fleet_median": 0.9440360781756422,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7828581652569941,
@@ -12329,6 +13505,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1875.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": -0.045,
+        "centre_of_mass_z_candidate": 0.02,
         "traction_high_candidate": 1.71,
         "traction_low_candidate": 1.45,
         "flat_max_speed_raw": 62.6,
@@ -12338,6 +13518,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.7666537232,
         "roadest_avg_lateral_accel_mps2": 15.420172592999998,
+        "implied_braking_decel_mps2": 3.4461387378650903,
+        "average_zero_to_60mph_accel_mps2": 3.2057364400936486,
+        "average_zero_to_20mph_accel_mps2": 5.418666666666667,
         "grip_scale_vs_fleet_median_max_g": 1.0397476415461175,
         "corner_speed_multiplier_vs_fleet_median": 1.019680166300256,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9133428757319454,
@@ -12402,6 +13585,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 7100.0,
+        "drag_coefficient_candidate": 0.00032,
+        "centre_of_mass_y_candidate": -0.11,
+        "centre_of_mass_z_candidate": 0.7,
         "traction_high_candidate": 1.36,
         "traction_low_candidate": 1.17,
         "flat_max_speed_raw": 39.7,
@@ -12411,6 +13598,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.48319087975,
         "roadest_avg_lateral_accel_mps2": 12.04302711255,
+        "implied_braking_decel_mps2": 7.038972601235947,
+        "average_zero_to_60mph_accel_mps2": 1.0567072033759917,
+        "average_zero_to_20mph_accel_mps2": 2.8841290322580644,
         "grip_scale_vs_fleet_median_max_g": 0.18754680059815887,
         "corner_speed_multiplier_vs_fleet_median": 0.43306673919634936,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.16474625894599873,
@@ -12475,6 +13665,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1300.0,
+        "drag_coefficient_candidate": 0.0006,
+        "centre_of_mass_y_candidate": 0.02,
+        "centre_of_mass_z_candidate": 0.225,
         "traction_high_candidate": 1.82,
         "traction_low_candidate": 1.49,
         "flat_max_speed_raw": 64.6,
@@ -12484,6 +13678,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.4982923669,
         "roadest_avg_lateral_accel_mps2": 16.32029557655,
+        "implied_braking_decel_mps2": 15.319194921625952,
+        "average_zero_to_60mph_accel_mps2": 4.246066170650625,
+        "average_zero_to_20mph_accel_mps2": 6.540453547915142,
         "grip_scale_vs_fleet_median_max_g": 1.1705323065778959,
         "corner_speed_multiplier_vs_fleet_median": 1.0819114134613312,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.028227716330514,
@@ -12548,6 +13745,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1360.0,
+        "drag_coefficient_candidate": 0.0006,
+        "centre_of_mass_y_candidate": -0.075,
+        "centre_of_mass_z_candidate": 0.165,
         "traction_high_candidate": 1.78,
         "traction_low_candidate": 1.42,
         "flat_max_speed_raw": 57.0,
@@ -12557,6 +13758,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.144919540799998,
         "roadest_avg_lateral_accel_mps2": 15.78848094705,
+        "implied_braking_decel_mps2": 15.68631240070973,
+        "average_zero_to_60mph_accel_mps2": 4.7752180879473025,
+        "average_zero_to_20mph_accel_mps2": 7.774608695652174,
         "grip_scale_vs_fleet_median_max_g": 1.143843281785707,
         "corner_speed_multiplier_vs_fleet_median": 1.0695060924490831,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0047833441769682,
@@ -12621,6 +13825,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1200.0,
+        "drag_coefficient_candidate": 0.00053,
+        "centre_of_mass_y_candidate": 0.0,
+        "centre_of_mass_z_candidate": 0.16,
         "traction_high_candidate": 1.48,
         "traction_low_candidate": 1.23,
         "flat_max_speed_raw": 53.7,
@@ -12630,6 +13838,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.10276922435,
         "roadest_avg_lateral_accel_mps2": 12.879200931449999,
+        "implied_braking_decel_mps2": 7.82520766787341,
+        "average_zero_to_60mph_accel_mps2": 2.6865384615384613,
+        "average_zero_to_20mph_accel_mps2": 4.66395409494001,
         "grip_scale_vs_fleet_median_max_g": 0.9140802122441846,
         "corner_speed_multiplier_vs_fleet_median": 0.9560754218387714,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.802953155497723,
@@ -12694,6 +13905,10 @@
         "fStrengthRating": 0.350018
       },
       "handling": {
+        "mass_kg": 5000.0,
+        "drag_coefficient_candidate": 0.0009,
+        "centre_of_mass_y_candidate": 0.0,
+        "centre_of_mass_z_candidate": 0.38,
         "traction_high_candidate": 1.31,
         "traction_low_candidate": 1.07,
         "flat_max_speed_raw": 29.6,
@@ -12703,6 +13918,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.312923354799999,
         "roadest_avg_lateral_accel_mps2": 10.54802293335,
+        "implied_braking_decel_mps2": null,
+        "average_zero_to_60mph_accel_mps2": null,
+        "average_zero_to_20mph_accel_mps2": 3.231225153595952,
         "grip_scale_vs_fleet_median_max_g": 1.0810054934921707,
         "corner_speed_multiplier_vs_fleet_median": 1.0397141402771104,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9495849056603773,
@@ -12767,6 +13985,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 4500.0,
+        "drag_coefficient_candidate": 0.00048,
+        "centre_of_mass_y_candidate": -1.15,
+        "centre_of_mass_z_candidate": 0.46,
         "traction_high_candidate": 1.31,
         "traction_low_candidate": 1.11,
         "flat_max_speed_raw": 48.7,
@@ -12776,6 +13998,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.7078906511999996,
         "roadest_avg_lateral_accel_mps2": 10.98377161945,
+        "implied_braking_decel_mps2": 7.224768594776904,
+        "average_zero_to_60mph_accel_mps2": 1.6206887238254544,
+        "average_zero_to_20mph_accel_mps2": 3.154834156669019,
         "grip_scale_vs_fleet_median_max_g": 0.20451759554358315,
         "corner_speed_multiplier_vs_fleet_median": 0.45223621653244794,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.17965387117761875,
@@ -12840,6 +14065,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1525.0,
+        "drag_coefficient_candidate": 0.00053,
+        "centre_of_mass_y_candidate": -0.0,
+        "centre_of_mass_z_candidate": 0.18,
         "traction_high_candidate": 1.8,
         "traction_low_candidate": 1.46,
         "flat_max_speed_raw": 61.95,
@@ -12849,6 +14078,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.7017019012,
         "roadest_avg_lateral_accel_mps2": 15.909416554849999,
+        "implied_braking_decel_mps2": 15.633716276488602,
+        "average_zero_to_60mph_accel_mps2": 4.533874239350912,
+        "average_zero_to_20mph_accel_mps2": 8.011469534050178,
         "grip_scale_vs_fleet_median_max_g": 1.1858951237017117,
         "corner_speed_multiplier_vs_fleet_median": 1.0889881191738098,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0417228366948603,
@@ -12913,6 +14145,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1575.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": 0.02,
+        "centre_of_mass_z_candidate": 0.17,
         "traction_high_candidate": 2.33,
         "traction_low_candidate": 1.95,
         "flat_max_speed_raw": 76.3,
@@ -12922,6 +14158,9 @@
       "derived": {
         "max_lateral_accel_mps2": 19.7789343185,
         "roadest_avg_lateral_accel_mps2": 21.52393942615,
+        "implied_braking_decel_mps2": 20.170504238255152,
+        "average_zero_to_60mph_accel_mps2": 9.63794466403162,
+        "average_zero_to_20mph_accel_mps2": 12.469735006973501,
         "grip_scale_vs_fleet_median_max_g": 1.493834356805168,
         "corner_speed_multiplier_vs_fleet_median": 1.2222251661642252,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.3122251138581653,
@@ -12986,6 +14225,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1960.0,
+        "drag_coefficient_candidate": 0.00051,
+        "centre_of_mass_y_candidate": -0.015,
+        "centre_of_mass_z_candidate": 0.15,
         "traction_high_candidate": 2.5,
         "traction_low_candidate": 1.35,
         "flat_max_speed_raw": 90.3,
@@ -12995,6 +14238,9 @@
       "derived": {
         "max_lateral_accel_mps2": 21.1645747369,
         "roadest_avg_lateral_accel_mps2": 19.186318459,
+        "implied_braking_decel_mps2": 21.460207603852783,
+        "average_zero_to_60mph_accel_mps2": 11.024414303329223,
+        "average_zero_to_20mph_accel_mps2": 12.197544338335607,
         "grip_scale_vs_fleet_median_max_g": 1.5984869750833801,
         "corner_speed_multiplier_vs_fleet_median": 1.2643128469976805,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.4041548471047496,
@@ -13059,6 +14305,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 5200.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": 0.65,
+        "centre_of_mass_z_candidate": 0.65,
         "traction_high_candidate": 1.3,
         "traction_low_candidate": 1.23,
         "flat_max_speed_raw": 48.0,
@@ -13068,6 +14318,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.8301305434499997,
         "roadest_avg_lateral_accel_mps2": 11.96828082625,
+        "implied_braking_decel_mps2": 7.258213729236934,
+        "average_zero_to_60mph_accel_mps2": 1.724913072352857,
+        "average_zero_to_20mph_accel_mps2": 3.6008054772452676,
         "grip_scale_vs_fleet_median_max_g": 0.21374995093112356,
         "corner_speed_multiplier_vs_fleet_median": 0.4623309971558511,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.18776382563435265,
@@ -13132,6 +14385,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2200.0,
+        "drag_coefficient_candidate": 0.00059,
+        "centre_of_mass_y_candidate": 0.03,
+        "centre_of_mass_z_candidate": 0.25,
         "traction_high_candidate": 1.88,
         "traction_low_candidate": 1.57,
         "flat_max_speed_raw": 70.1,
@@ -13141,6 +14398,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.676704750349998,
         "roadest_avg_lateral_accel_mps2": 16.9515594437,
+        "implied_braking_decel_mps2": 15.87030711722055,
+        "average_zero_to_60mph_accel_mps2": 6.622814814814815,
+        "average_zero_to_20mph_accel_mps2": 13.0904831625183,
         "grip_scale_vs_fleet_median_max_g": 1.184007175536221,
         "corner_speed_multiplier_vs_fleet_median": 1.0881209379183092,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0400644111906312,
@@ -13205,6 +14465,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 5000.0,
+        "drag_coefficient_candidate": 0.00046,
+        "centre_of_mass_y_candidate": 0.45,
+        "centre_of_mass_z_candidate": 0.2,
         "traction_high_candidate": 1.41,
         "traction_low_candidate": 1.26,
         "flat_max_speed_raw": 41.5,
@@ -13214,6 +14478,9 @@
       "derived": {
         "max_lateral_accel_mps2": 2.16586729905,
         "roadest_avg_lateral_accel_mps2": 12.622855100449998,
+        "implied_braking_decel_mps2": 8.495361516356803,
+        "average_zero_to_60mph_accel_mps2": 1.2926456585401775,
+        "average_zero_to_20mph_accel_mps2": 3.4164310278945353,
         "grip_scale_vs_fleet_median_max_g": 0.16358045036710925,
         "corner_speed_multiplier_vs_fleet_median": 0.4044508009228184,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.1436935588809369,
@@ -13278,6 +14545,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1700.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.05,
+        "centre_of_mass_z_candidate": 0.28,
         "traction_high_candidate": 1.47,
         "traction_low_candidate": 1.36,
         "flat_max_speed_raw": 60.0,
@@ -13287,6 +14558,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.167787313849999,
         "roadest_avg_lateral_accel_mps2": 13.8152947072,
+        "implied_braking_decel_mps2": 13.046696155035358,
+        "average_zero_to_60mph_accel_mps2": 3.6085559520306805,
+        "average_zero_to_20mph_accel_mps2": 6.877538461538461,
         "grip_scale_vs_fleet_median_max_g": 0.9189908031964021,
         "corner_speed_multiplier_vs_fleet_median": 0.9586400801116143,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.807266753415745,
@@ -13351,6 +14625,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 6500.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.53,
+        "centre_of_mass_z_candidate": 0.0,
         "traction_high_candidate": 1.34,
         "traction_low_candidate": 1.17,
         "flat_max_speed_raw": 41.6,
@@ -13360,6 +14638,9 @@
       "derived": {
         "max_lateral_accel_mps2": 1.8992735188,
         "roadest_avg_lateral_accel_mps2": 11.668530762349999,
+        "implied_braking_decel_mps2": 6.231305889058021,
+        "average_zero_to_60mph_accel_mps2": 1.0601738711393724,
+        "average_zero_to_20mph_accel_mps2": 2.617330210772834,
         "grip_scale_vs_fleet_median_max_g": 0.14344554613844607,
         "corner_speed_multiplier_vs_fleet_median": 0.3787420575252319,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.12600650618087184,
@@ -13424,6 +14705,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1700.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.06,
+        "centre_of_mass_z_candidate": 0.25,
         "traction_high_candidate": 1.49,
         "traction_low_candidate": 1.29,
         "flat_max_speed_raw": 61.35,
@@ -13433,6 +14718,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.00527151005,
         "roadest_avg_lateral_accel_mps2": 13.5233311234,
+        "implied_braking_decel_mps2": 13.612860904384942,
+        "average_zero_to_60mph_accel_mps2": 3.57632,
+        "average_zero_to_20mph_accel_mps2": 3.973688888888889,
         "grip_scale_vs_fleet_median_max_g": 0.9067165478027142,
         "corner_speed_multiplier_vs_fleet_median": 0.9522166496143166,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7964847104749513,
@@ -13497,6 +14785,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1425.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.02,
+        "centre_of_mass_z_candidate": 0.185,
         "traction_high_candidate": 1.45,
         "traction_low_candidate": 1.23,
         "flat_max_speed_raw": 56.0,
@@ -13506,6 +14798,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.594480748199999,
         "roadest_avg_lateral_accel_mps2": 13.0463356674,
+        "implied_braking_decel_mps2": 12.433465008537537,
+        "average_zero_to_60mph_accel_mps2": 2.7003319540589996,
+        "average_zero_to_20mph_accel_mps2": 3.9438906043228936,
         "grip_scale_vs_fleet_median_max_g": 0.8756909453294947,
         "corner_speed_multiplier_vs_fleet_median": 0.9357835996262676,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7692309694209499,
@@ -13570,6 +14865,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1560.0,
+        "drag_coefficient_candidate": 0.00046,
+        "centre_of_mass_y_candidate": 0.01,
+        "centre_of_mass_z_candidate": 0.1,
         "traction_high_candidate": 1.48,
         "traction_low_candidate": 1.2,
         "flat_max_speed_raw": 57.0,
@@ -13579,6 +14878,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.9941409623,
         "roadest_avg_lateral_accel_mps2": 13.0184651681,
+        "implied_braking_decel_mps2": 13.560616840463469,
+        "average_zero_to_60mph_accel_mps2": 3.1250611674239774,
+        "average_zero_to_20mph_accel_mps2": 3.8587829089339656,
         "grip_scale_vs_fleet_median_max_g": 0.9058758961087826,
         "corner_speed_multiplier_vs_fleet_median": 0.9517751289610286,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7957462589459988,
@@ -13643,6 +14945,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1830.0,
+        "drag_coefficient_candidate": 0.00054,
+        "centre_of_mass_y_candidate": -0.015,
+        "centre_of_mass_z_candidate": 0.26,
         "traction_high_candidate": 1.91,
         "traction_low_candidate": 1.56,
         "flat_max_speed_raw": 82.4,
@@ -13652,6 +14958,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.63947870695,
         "roadest_avg_lateral_accel_mps2": 16.72801685695,
+        "implied_braking_decel_mps2": 16.23812729349867,
+        "average_zero_to_60mph_accel_mps2": 5.66710331713501,
+        "average_zero_to_20mph_accel_mps2": 8.799999999999999,
         "grip_scale_vs_fleet_median_max_g": 1.1811956215008337,
         "corner_speed_multiplier_vs_fleet_median": 1.086828239189999,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.0375946649316852,
@@ -13716,6 +15025,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 365.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": 0.04,
+        "centre_of_mass_z_candidate": -0.12,
         "traction_high_candidate": 1.8,
         "traction_low_candidate": 1.51,
         "flat_max_speed_raw": 39.7,
@@ -13725,6 +15038,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.251598658549998,
         "roadest_avg_lateral_accel_mps2": 14.7431607036,
+        "implied_braking_decel_mps2": 15.853056819888547,
+        "average_zero_to_60mph_accel_mps2": 2.7795230280287018,
+        "average_zero_to_20mph_accel_mps2": 5.418666666666667,
         "grip_scale_vs_fleet_median_max_g": 1.0008473176545,
         "corner_speed_multiplier_vs_fleet_median": 1.0004235691218495,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8791717631750162,
@@ -13789,6 +15105,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1790.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": 0.02,
+        "centre_of_mass_z_candidate": 0.185,
         "traction_high_candidate": 1.995,
         "traction_low_candidate": 1.635,
         "flat_max_speed_raw": 79.5,
@@ -13798,6 +15118,9 @@
       "derived": {
         "max_lateral_accel_mps2": 17.1832317433,
         "roadest_avg_lateral_accel_mps2": 18.0050094,
+        "implied_braking_decel_mps2": 16.641423954406307,
+        "average_zero_to_60mph_accel_mps2": 5.852585642592188,
+        "average_zero_to_20mph_accel_mps2": 8.799999999999999,
         "grip_scale_vs_fleet_median_max_g": 1.2977899378065878,
         "corner_speed_multiplier_vs_fleet_median": 1.1392058364521258,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.1400143135979182,
@@ -13862,6 +15185,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1575.0,
+        "drag_coefficient_candidate": 0.0005,
+        "centre_of_mass_y_candidate": -0.015,
+        "centre_of_mass_z_candidate": 0.09,
         "traction_high_candidate": 2.62,
         "traction_low_candidate": 1.93,
         "flat_max_speed_raw": 82.1,
@@ -13871,6 +15198,9 @@
       "derived": {
         "max_lateral_accel_mps2": 20.42765402265,
         "roadest_avg_lateral_accel_mps2": 22.96647802785,
+        "implied_braking_decel_mps2": 19.11391587148574,
+        "average_zero_to_60mph_accel_mps2": 9.753599999999999,
+        "average_zero_to_20mph_accel_mps2": 12.772571428571428,
         "grip_scale_vs_fleet_median_max_g": 1.5428299076468197,
         "corner_speed_multiplier_vs_fleet_median": 1.2421070435541455,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.3552641509433965,
@@ -13935,6 +15265,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2180.0,
+        "drag_coefficient_candidate": 0.00054,
+        "centre_of_mass_y_candidate": -0.175,
+        "centre_of_mass_z_candidate": 0.2,
         "traction_high_candidate": 1.72,
         "traction_low_candidate": 1.45,
         "flat_max_speed_raw": 68.5,
@@ -13944,6 +15278,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.766889082799999,
         "roadest_avg_lateral_accel_mps2": 15.1460571122,
+        "implied_braking_decel_mps2": 14.715613042662936,
+        "average_zero_to_60mph_accel_mps2": 2.868705882352941,
+        "average_zero_to_20mph_accel_mps2": 3.7772708069286014,
         "grip_scale_vs_fleet_median_max_g": 1.0397654174409672,
         "corner_speed_multiplier_vs_fleet_median": 1.0196888826700854,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9133584905660378,
@@ -14008,6 +15345,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1880.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": -0.02,
+        "centre_of_mass_z_candidate": 0.09,
         "traction_high_candidate": 1.8,
         "traction_low_candidate": 1.48,
         "flat_max_speed_raw": 81.85,
@@ -14017,6 +15358,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.0272789674,
         "roadest_avg_lateral_accel_mps2": 15.88929330905,
+        "implied_braking_decel_mps2": 15.577191172563712,
+        "average_zero_to_60mph_accel_mps2": 6.790481012658227,
+        "average_zero_to_20mph_accel_mps2": 8.387242026266415,
         "grip_scale_vs_fleet_median_max_g": 1.1349582970100205,
         "corner_speed_multiplier_vs_fleet_median": 1.0653442152703607,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.996978529603123,
@@ -14081,6 +15425,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1455.0,
+        "drag_coefficient_candidate": 0.00046,
+        "centre_of_mass_y_candidate": 0.0,
+        "centre_of_mass_z_candidate": 0.315,
         "traction_high_candidate": 1.56,
         "traction_low_candidate": 1.23,
         "flat_max_speed_raw": 56.4,
@@ -14090,6 +15438,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.111098784,
         "roadest_avg_lateral_accel_mps2": 13.27966529085,
+        "implied_braking_decel_mps2": 8.255165325074385,
+        "average_zero_to_60mph_accel_mps2": 2.325708633858611,
+        "average_zero_to_20mph_accel_mps2": 5.64801010739103,
         "grip_scale_vs_fleet_median_max_g": 0.9902358490915405,
         "corner_speed_multiplier_vs_fleet_median": 0.9951059486765922,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8698503578399479,
@@ -14154,6 +15505,10 @@
         "fStrengthRating": 0.350018
       },
       "handling": {
+        "mass_kg": 5850.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.045,
+        "centre_of_mass_z_candidate": 0.54,
         "traction_high_candidate": 1.42,
         "traction_low_candidate": 1.26,
         "flat_max_speed_raw": 49.4,
@@ -14163,6 +15518,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.297441033499998,
         "roadest_avg_lateral_accel_mps2": 11.53321860565,
+        "implied_braking_decel_mps2": 3.087777956807727,
+        "average_zero_to_60mph_accel_mps2": 2.595799864511758,
+        "average_zero_to_20mph_accel_mps2": 7.352631578947368,
         "grip_scale_vs_fleet_median_max_g": 0.9287830992717067,
         "corner_speed_multiplier_vs_fleet_median": 0.96373393593445,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8158685751463891,
@@ -14227,6 +15585,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1700.0,
+        "drag_coefficient_candidate": 0.00057,
+        "centre_of_mass_y_candidate": 0.01,
+        "centre_of_mass_z_candidate": -0.055,
         "traction_high_candidate": 1.72,
         "traction_low_candidate": 1.455,
         "flat_max_speed_raw": 63.85,
@@ -14236,6 +15598,9 @@
       "derived": {
         "max_lateral_accel_mps2": 4.06149274405,
         "roadest_avg_lateral_accel_mps2": 15.051305259899998,
+        "implied_braking_decel_mps2": 11.27874004395353,
+        "average_zero_to_60mph_accel_mps2": 3.424281884335503,
+        "average_zero_to_20mph_accel_mps2": 5.587999999999999,
         "grip_scale_vs_fleet_median_max_g": 0.30675047013538564,
         "corner_speed_multiplier_vs_fleet_median": 0.5538505846664655,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.26945803513337674,
@@ -14300,6 +15665,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2380.0,
+        "drag_coefficient_candidate": 0.00057,
+        "centre_of_mass_y_candidate": 0.01,
+        "centre_of_mass_z_candidate": 0.24,
         "traction_high_candidate": 1.85,
         "traction_low_candidate": 1.53,
         "flat_max_speed_raw": 77.75,
@@ -14309,6 +15678,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.6618831884,
         "roadest_avg_lateral_accel_mps2": 16.55861678485,
+        "implied_braking_decel_mps2": 16.658547229907313,
+        "average_zero_to_60mph_accel_mps2": 5.768258064516128,
+        "average_zero_to_20mph_accel_mps2": 9.095422177009155,
         "grip_scale_vs_fleet_median_max_g": 1.1073612202559284,
         "corner_speed_multiplier_vs_fleet_median": 1.0523123206804756,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.972736499674691,
@@ -14373,6 +15745,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1240.0,
+        "drag_coefficient_candidate": 0.00048,
+        "centre_of_mass_y_candidate": -0.035,
+        "centre_of_mass_z_candidate": 0.14,
         "traction_high_candidate": 1.54,
         "traction_low_candidate": 1.26,
         "flat_max_speed_raw": 51.02,
@@ -14382,6 +15758,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.8951759643,
         "roadest_avg_lateral_accel_mps2": 13.562655789899999,
+        "implied_braking_decel_mps2": 12.849963619928884,
+        "average_zero_to_60mph_accel_mps2": 2.5709189522746136,
+        "average_zero_to_20mph_accel_mps2": 3.4164310278945353,
         "grip_scale_vs_fleet_median_max_g": 0.9739279468915515,
         "corner_speed_multiplier_vs_fleet_median": 0.9868778784082413,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8555250487963566,
@@ -14446,6 +15825,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 910.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": 0.02,
+        "centre_of_mass_z_candidate": 0.08,
         "traction_high_candidate": 2.0,
         "traction_low_candidate": 1.7,
         "flat_max_speed_raw": 71.1,
@@ -14455,6 +15838,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.308126568199999,
         "roadest_avg_lateral_accel_mps2": 17.98058103485,
+        "implied_braking_decel_mps2": 11.186985440303989,
+        "average_zero_to_60mph_accel_mps2": 2.9208752127980815,
+        "average_zero_to_20mph_accel_mps2": 4.361365853658537,
         "grip_scale_vs_fleet_median_max_g": 0.8540636065957458,
         "corner_speed_multiplier_vs_fleet_median": 0.9241556181703089,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7502329212752115,
@@ -14519,6 +15905,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1955.0,
+        "drag_coefficient_candidate": 0.00056,
+        "centre_of_mass_y_candidate": -0.115,
+        "centre_of_mass_z_candidate": -0.05,
         "traction_high_candidate": 1.76,
         "traction_low_candidate": 1.48,
         "flat_max_speed_raw": 66.3,
@@ -14528,6 +15918,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.491316124949998,
         "roadest_avg_lateral_accel_mps2": 15.355036823699997,
+        "implied_braking_decel_mps2": 14.560304786378905,
+        "average_zero_to_60mph_accel_mps2": 3.751384090715512,
+        "average_zero_to_20mph_accel_mps2": 8.127999999999998,
         "grip_scale_vs_fleet_median_max_g": 1.0944788811259252,
         "corner_speed_multiplier_vs_fleet_median": 1.04617344696084,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9614202992843202,
@@ -14592,6 +15985,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2000.0,
+        "drag_coefficient_candidate": 0.00055,
+        "centre_of_mass_y_candidate": -0.02,
+        "centre_of_mass_z_candidate": 0.23,
         "traction_high_candidate": 1.52,
         "traction_low_candidate": 1.19,
         "flat_max_speed_raw": 52.0,
@@ -14601,6 +15998,9 @@
       "derived": {
         "max_lateral_accel_mps2": 12.573566877549998,
         "roadest_avg_lateral_accel_mps2": 12.782595622299999,
+        "implied_braking_decel_mps2": 13.340355225519213,
+        "average_zero_to_60mph_accel_mps2": 2.6913904584195802,
+        "average_zero_to_20mph_accel_mps2": 4.003940886699507,
         "grip_scale_vs_fleet_median_max_g": 0.949637927241781,
         "corner_speed_multiplier_vs_fleet_median": 0.9744936773739381,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.8341880286271959,
@@ -14665,6 +16065,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2050.0,
+        "drag_coefficient_candidate": 0.00053,
+        "centre_of_mass_y_candidate": 0.05,
+        "centre_of_mass_z_candidate": 0.245,
         "traction_high_candidate": 1.62,
         "traction_low_candidate": 1.39,
         "flat_max_speed_raw": 55.4,
@@ -14674,6 +16078,9 @@
       "derived": {
         "max_lateral_accel_mps2": 13.6482286178,
         "roadest_avg_lateral_accel_mps2": 14.3861201904,
+        "implied_braking_decel_mps2": 13.478986905783783,
+        "average_zero_to_60mph_accel_mps2": 3.0951303946457416,
+        "average_zero_to_20mph_accel_mps2": 5.587999999999999,
         "grip_scale_vs_fleet_median_max_g": 1.0308034037875986,
         "corner_speed_multiplier_vs_fleet_median": 1.0152848879933152,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9054860117111256,
@@ -14738,6 +16145,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2150.0,
+        "drag_coefficient_candidate": 0.00049,
+        "centre_of_mass_y_candidate": 0.14,
+        "centre_of_mass_z_candidate": -0.03,
         "traction_high_candidate": 1.48,
         "traction_low_candidate": 1.18,
         "flat_max_speed_raw": 48.5,
@@ -14747,6 +16158,9 @@
       "derived": {
         "max_lateral_accel_mps2": 3.8320269406999996,
         "roadest_avg_lateral_accel_mps2": 12.663003525549998,
+        "implied_braking_decel_mps2": 7.156487615299254,
+        "average_zero_to_60mph_accel_mps2": 1.6455459113162014,
+        "average_zero_to_20mph_accel_mps2": 3.193142857142857,
         "grip_scale_vs_fleet_median_max_g": 0.2894197133192558,
         "corner_speed_multiplier_vs_fleet_median": 0.5379774282618703,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.25423422251138583,
@@ -14811,6 +16225,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 2160.0,
+        "drag_coefficient_candidate": 0.00052,
+        "centre_of_mass_y_candidate": 0.275,
+        "centre_of_mass_z_candidate": 0.36,
         "traction_high_candidate": 1.47,
         "traction_low_candidate": 1.19,
         "flat_max_speed_raw": 53.7,
@@ -14820,6 +16238,9 @@
       "derived": {
         "max_lateral_accel_mps2": 11.22658427345,
         "roadest_avg_lateral_accel_mps2": 12.873405201299999,
+        "implied_braking_decel_mps2": 8.256585659358082,
+        "average_zero_to_60mph_accel_mps2": 1.906895925856965,
+        "average_zero_to_20mph_accel_mps2": 4.397835710772258,
         "grip_scale_vs_fleet_median_max_g": 0.847904999692625,
         "corner_speed_multiplier_vs_fleet_median": 0.9208175713422421,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.7448230318802863,
@@ -14884,6 +16305,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1710.0,
+        "drag_coefficient_candidate": 0.00051,
+        "centre_of_mass_y_candidate": 0.015,
+        "centre_of_mass_z_candidate": 0.165,
         "traction_high_candidate": 1.74,
         "traction_low_candidate": 1.39,
         "flat_max_speed_raw": 64.7,
@@ -14893,6 +16318,9 @@
       "derived": {
         "max_lateral_accel_mps2": 14.12142890025,
         "roadest_avg_lateral_accel_mps2": 15.298864332499999,
+        "implied_braking_decel_mps2": 15.037764949889942,
+        "average_zero_to_60mph_accel_mps2": 3.9537735849056603,
+        "average_zero_to_20mph_accel_mps2": 7.245380875202593,
         "grip_scale_vs_fleet_median_max_g": 1.066542581045119,
         "corner_speed_multiplier_vs_fleet_median": 1.032735484548255,
         "grip_scale_vs_v064_ordinary_median_max_g": 0.9368802862719584,
@@ -14957,6 +16385,10 @@
         "fStrengthRating": 0.4
       },
       "handling": {
+        "mass_kg": 295.0,
+        "drag_coefficient_candidate": 0.00065,
+        "centre_of_mass_y_candidate": 0.04,
+        "centre_of_mass_z_candidate": 0.03,
         "traction_high_candidate": 1.98,
         "traction_low_candidate": 1.64,
         "flat_max_speed_raw": 56.0,
@@ -14966,6 +16398,9 @@
       "derived": {
         "max_lateral_accel_mps2": 15.259049333499998,
         "roadest_avg_lateral_accel_mps2": 17.416924212799998,
+        "implied_braking_decel_mps2": 12.765463821348234,
+        "average_zero_to_60mph_accel_mps2": 3.5921253515468057,
+        "average_zero_to_20mph_accel_mps2": 7.6613538988860315,
         "grip_scale_vs_fleet_median_max_g": 1.1524631094632198,
         "corner_speed_multiplier_vs_fleet_median": 1.0735283459057892,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.012355237475602,
@@ -15030,6 +16465,10 @@
         "fStrengthRating": 0.300018
       },
       "handling": {
+        "mass_kg": 1600.0,
+        "drag_coefficient_candidate": 0.00053,
+        "centre_of_mass_y_candidate": -0.07,
+        "centre_of_mass_z_candidate": 0.0,
         "traction_high_candidate": 2.34,
         "traction_low_candidate": 1.84,
         "flat_max_speed_raw": 76.2,
@@ -15039,6 +16478,9 @@
       "derived": {
         "max_lateral_accel_mps2": 18.818833863549997,
         "roadest_avg_lateral_accel_mps2": 20.648352680899997,
+        "implied_braking_decel_mps2": 19.726281059027393,
+        "average_zero_to_60mph_accel_mps2": 7.62649985783338,
+        "average_zero_to_20mph_accel_mps2": 9.750054525627045,
         "grip_scale_vs_fleet_median_max_g": 1.4213212970774205,
         "corner_speed_multiplier_vs_fleet_median": 1.1921918038123818,
         "grip_scale_vs_v064_ordinary_median_max_g": 1.2485276512687054,

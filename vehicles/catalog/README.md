@@ -28,5 +28,7 @@ mapped, so the neutral `traction_high_candidate` / `traction_low_candidate`
 labels are retained.
 
 Full findings, limits and validation are in `docs/VEHICLE_GRIP_FROM_ASSETS.md`.
+Racing-relevant acceleration, braking, mass, drivetrain, aero, suspension,
+surface and damage findings are mapped in `docs/RACING_PHYSICS_ASSET_MAP.md`.
 Rebuild with `python tools\extract_game_vehicle_assets.py` while the converted
 inputs under `cache/` are present.

@@ -1,14 +1,14 @@
 {
-  "schema": "gta6-game-research-bundle-v4",
+  "schema": "gta6-game-research-bundle-v5",
   "source_build": "GTA VI Xbox Series 1.0.2.1",
-  "file_count_excluding_manifest": 1639,
-  "total_bytes_excluding_manifest": 179706556,
+  "file_count_excluding_manifest": 1640,
+  "total_bytes_excluding_manifest": 179800310,
   "files_by_area": {
     "derived": 1,
     "derived/empirical_tracks": 3,
     "derived/game_seeds": 12,
     "derived/racetrack_catalog": 142,
-    "docs": 3,
+    "docs": 4,
     "map/collision": 6,
     "map/navmesh": 64,
     "map/world": 1,
@@ -820,6 +820,11 @@
       "path": "docs/GAME_FILE_TRACK_SOURCES.md",
       "bytes": 19138,
       "sha256": "42151f6f39e1514e3e57138d14fb211e77cbc6bddfcd87d08b428fc62db0948b"
+    },
+    {
+      "path": "docs/RACING_PHYSICS_ASSET_MAP.md",
+      "bytes": 10233,
+      "sha256": "e95e37908af4b54710580f76319ff3946aabf4c59af3389c2685ce7867aa977c"
     },
     {
       "path": "docs/VEHICLE_GRIP_FROM_ASSETS.md",
@@ -8103,8 +8108,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12133,
-      "sha256": "197668217397d2d8fd085b4e3a8c7421bec0311e0419c56ae5792aba75a6ce2a"
+      "bytes": 12752,
+      "sha256": "dc90937b7fde885191defeef2167f01f636bc6e5f43c0ca15d40417b01a813b5"
     },
     {
       "path": "tools/analyze_game_navmesh.py",
@@ -8138,8 +8143,8 @@
     },
     {
       "path": "tools/extract_game_vehicle_assets.py",
-      "bytes": 26483,
-      "sha256": "a23d76dfcb63de737807547495b6095a143fb3124faad60a7aedff0d797962f8"
+      "bytes": 27868,
+      "sha256": "ea2835a22379a5e10d2306e38ea095f10ae48efb532c37eec24a36603e9501ef"
     },
     {
       "path": "tools/extract_race_menu_catalog.py",
@@ -8158,13 +8163,13 @@
     },
     {
       "path": "vehicles/catalog/grip_priors.csv",
-      "bytes": 38119,
-      "sha256": "a9da93f0754ec13fe5f0e95ac031dc4a0bdaed0bc6bf61b8a5c2c81e93a8c5ea"
+      "bytes": 46884,
+      "sha256": "91e6041e7a3d0670060b97ac4cc69b369a8158cd1b88d05ded15c7267e39374a"
     },
     {
       "path": "vehicles/catalog/grip_priors.json",
-      "bytes": 535279,
-      "sha256": "e7f270d0bfd0e0177d8b4cf862d1defdc2b05c81ac5acb6733f0fcfe52e02b3e"
+      "bytes": 607878,
+      "sha256": "82630d4a91d19a62800c57cc8e04fa00498f8a3da42fb0f157ade5ed65cc5ea9"
     },
     {
       "path": "vehicles/catalog/handling_numeric.json",
@@ -8173,8 +8178,8 @@
     },
     {
       "path": "vehicles/catalog/README.md",
-      "bytes": 1738,
-      "sha256": "176b58e6d8b2088b2fa610d56909b292b71f9005e28b6cbaa8b0405fb065c8bf"
+      "bytes": 1891,
+      "sha256": "8d6fc518b54ebfdec25190b3e507bf9e56d045ced2ca25c319c0f1f938e28705"
     },
     {
       "path": "vehicles/catalog/tyre_compounds.json",
