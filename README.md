@@ -86,6 +86,50 @@ empirical course and 0% of reverse resource steps do. This confirms that the
 general registry contains the actual Gellhorn track shapes and that our
 learner reconstructed them correctly.
 
+## Vehicle grip metrics from car assets
+
+The same archive pass decoded per-car handling and performance data for the
+controller's other missing prior: how much lateral grip each model has before
+its first observed race.
+
+- `vehicles/source/vehiclehandling.zmt.xml`: 1,097 game handling records (319
+  with plain model-like names), including mass/geometry and per-model traction
+  curves under original schema tag hashes.
+- `vehicles/source/vehicleperformancedata_nonwater.meta` and three companion
+  meta files: plain XML road/water performance, road/off-road estimates and
+  ratings, and 40 tyre/terrain compounds.
+- `vehicles/catalog/vehicle_catalog.json`: joined identities and plain metrics
+  for 206 road-going models.
+- `vehicles/catalog/handling_numeric.json`: 121,424 flattened numeric values
+  from the named handling records.
+- `vehicles/catalog/grip_priors.json` and `.csv`: all 206 road models with raw
+  metrics, physical lateral limits and candidate normalized grip scales.
+- `vehicles/catalog/grip_analysis.json`: correlations, regressions, limits and
+  validation checks.
+
+The main direct metric is `maxGforceLateral` from the game's road performance
+map. Its value is in g and corresponds to `maxGforceLateral * 9.80665` m/s² of
+peak lateral acceleration. It ranges from 0.131 to 2.224 g across the 206
+models. For familiar cars: Phoenix 1.251 g, Dominator 1.474, Buffalo6 1.546,
+Elegy 1.655, Gauntlet4 1.712, Growler 1.921, Comet7 1.988, Furia 2.064 and
+Emerus 2.224 g.
+
+The raw handling fields `_0xEEC0C4FA` and `_0x7CE64D35` behave like high- and
+low-limit traction-curve values. Across the 206 models they correlate 0.983
+and 0.970 with the game's road lateral-traction estimate. A fitted formula
+`-0.15694 + 0.623653*high + 0.434652*low` predicts that estimate with RMSE
+0.0472 g and R²0.978. These neutral candidate names are retained because the
+engine symbols for the obfuscated tags are not yet mapped.
+
+For the existing controller, a candidate first-race prior is
+`clamp(maxGforceLateral / 1.537, 0.80, 1.80)`; corner speed scales with its
+square root. The 1.537 g divisor is the median of the 12 ordinary models seen
+in v0.64, so the current ordinary-car prior remains near1.0 while Emerus gets
+about1.447. This is a calibration choice and an offline prior only; no live
+controller code was changed in this pass. The v0.64 online grip/slide counts
+are too noisy to validate it directly. Full reasoning is in
+`docs/VEHICLE_GRIP_FROM_ASSETS.md`.
+
 ## Folder map
 
 ### `race/`
@@ -150,6 +194,7 @@ non-Gellhorn tracks has not been reconstructed.
   this renamed share copy in place.
 - `docs/ALL_RACETRACK_CATALOG.md` is the authoritative all-track method and
   findings note. `docs/GAME_FILE_TRACK_SOURCES.md` is the Gellhorn deep dive.
+  `docs/VEHICLE_GRIP_FROM_ASSETS.md` covers vehicle grip and its limits.
 
 ## Limits and next work
 
@@ -163,6 +208,9 @@ non-Gellhorn tracks has not been reconstructed.
   have a strong established identity so far.
 - The enriched Gellhorn runtime seed is offline-tested only; no live race has
   evaluated a game-authored or enriched seed.
+- Static vehicle grip priors are extracted and fitted offline but not yet
+  loaded by `CarGripBook` or the live controller. A controlled equal-class run
+  is needed to calibrate and validate the normalization.
 - Natural next steps are tracing the engine lookup from race descriptor to
   racetrack resource, deriving centreline/lane bounds from every edge ribbon,
   and validating those bounds before adding seeds to `RaceDirector`.

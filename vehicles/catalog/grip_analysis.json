@@ -1,0 +1,398 @@
+{
+  "schema": "gta6-vehicle-grip-analysis-v1",
+  "road_model_count": 206,
+  "units": {
+    "max_g": "g; performance table field maxGforceLateral",
+    "roadest_avg_lat_g": "g; ratings table estimatesRoad/fAvgLatTraction, inferred from magnitude and correlation",
+    "lateral_accel_mps2": "g * 9.80665"
+  },
+  "reference_values": {
+    "fleet_median_max_g": 1.350143,
+    "fleet_median_roadest_avg_lat_g": 1.4402905000000001,
+    "v064_ordinary_race_12_model_median_max_g": 1.537,
+    "v064_ordinary_race_12_model_median_roadest_avg_lat_g": 1.62
+  },
+  "recommended_prior": {
+    "raw_metric": "maxGforceLateral",
+    "physical_lateral_limit_mps2": "maxGforceLateral * 9.80665",
+    "controller_scale_for_current_plan": "clamp(maxGforceLateral / 1.537, 0.80, 1.80)",
+    "why": "maxGforceLateral is already a direct game-produced peak lateral-g metric per model; it spans 1.251-2.224 g on observed road models and linearly tracks the six known UI asphalt-handling bars best of the tested metrics.",
+    "caveat": "1.537 g is the median of the 12 ordinary-race models observed in v0.64, chosen as the operational reference where the online learner starts at 1.0. All 19 observed models have median 1.712 g and the seven supercars alone 2.003 g. This normalization is a calibration choice, not a field read from a file."
+  },
+  "field_correlations": {
+    "max_g": {
+      "traction_high_candidate": 0.7807425440985071,
+      "traction_low_candidate": 0.7246128867101878,
+      "flat_max_speed_raw": 0.5749971713609126,
+      "front_length_raw": -0.5416147877034717
+    },
+    "roadest_avg_lat_g": {
+      "traction_high_candidate": 0.9828559471424296,
+      "traction_low_candidate": 0.9698526421113467,
+      "flat_max_speed_raw": 0.7455130536871922,
+      "front_length_raw": -0.5850416744485877
+    },
+    "roadest_corner_speed_mps": {
+      "traction_high_candidate": 0.9336175528257977,
+      "traction_low_candidate": 0.8829036390787958,
+      "flat_max_speed_raw": 0.8612667429646482,
+      "front_length_raw": -0.5277969729698272
+    },
+    "ratings_road_handling": {
+      "traction_high_candidate": 0.957720722999556,
+      "traction_low_candidate": 0.9142703426548098,
+      "flat_max_speed_raw": 0.8092589798963172,
+      "front_length_raw": -0.5362932968649106
+    }
+  },
+  "regressions": [
+    {
+      "target": "roadest_avg_lat_g",
+      "features": [
+        "traction_high_candidate"
+      ],
+      "intercept": -0.11047352,
+      "coefficients": {
+        "traction_high_candidate": 0.95841309
+      },
+      "rmse": 0.05839503,
+      "mae": 0.0407124,
+      "max_abs_error": 0.3290992,
+      "r2": 0.96600581
+    },
+    {
+      "target": "roadest_avg_lat_g",
+      "features": [
+        "traction_high_candidate",
+        "traction_low_candidate"
+      ],
+      "intercept": -0.15694,
+      "coefficients": {
+        "traction_high_candidate": 0.62365311,
+        "traction_low_candidate": 0.43465175
+      },
+      "rmse": 0.04720399,
+      "mae": 0.03387525,
+      "max_abs_error": 0.16388184,
+      "r2": 0.97778684
+    },
+    {
+      "target": "max_g",
+      "features": [
+        "traction_high_candidate"
+      ],
+      "intercept": -0.90080251,
+      "coefficients": {
+        "traction_high_candidate": 1.26303092
+      },
+      "rmse": 0.3283179,
+      "mae": 0.26524071,
+      "max_abs_error": 0.85745366,
+      "r2": 0.60955892
+    },
+    {
+      "target": "roadest_corner_speed_mps",
+      "features": [
+        "traction_high_candidate",
+        "flat_max_speed_raw"
+      ],
+      "intercept": -5.4617201,
+      "coefficients": {
+        "traction_high_candidate": 17.49505813,
+        "flat_max_speed_raw": 0.254197
+      },
+      "rmse": 1.97101477,
+      "mae": 1.47035222,
+      "max_abs_error": 7.7916051,
+      "r2": 0.94916205
+    }
+  ],
+  "observed_v064_sanity_check": {
+    "caveat": "Online learned grip is feedback from sparse hold/slide events, not a clean measurement of intrinsic car grip. Do not fit asset priors directly to it.",
+    "correlation_online_grip_vs_max_g": -0.12985369558821783,
+    "correlation_slide_fraction_vs_max_g": 0.04269196747220591,
+    "models": [
+      {
+        "model": "D3E3CCE2",
+        "name": "growler",
+        "course": "course_-6823_2338_c13",
+        "online_grip": 1.037,
+        "held": 7,
+        "slid": 0,
+        "slide_fraction": 0.0,
+        "max_g": 1.920949,
+        "roadest_avg_lat_g": 2.045305,
+        "traction_high_candidate": 2.24
+      },
+      {
+        "model": "0225A12A",
+        "name": "tempesta",
+        "course": "course_-6823_2338_c13",
+        "online_grip": 1.0084,
+        "held": 2,
+        "slid": 0,
+        "slide_fraction": 0.0,
+        "max_g": 2.01689,
+        "roadest_avg_lat_g": 2.194831,
+        "traction_high_candidate": 2.33
+      },
+      {
+        "model": "9E76DE37",
+        "name": "banshee",
+        "course": "course_-6823_2338_c13",
+        "online_grip": 1.0242,
+        "held": 5,
+        "slid": 0,
+        "slide_fraction": 0.0,
+        "max_g": 1.836629,
+        "roadest_avg_lat_g": 1.90785,
+        "traction_high_candidate": 2.08
+      },
+      {
+        "model": "497E0C3B",
+        "name": "furia",
+        "course": "course_-6823_2338_c13",
+        "online_grip": 0.9488,
+        "held": 2,
+        "slid": 2,
+        "slide_fraction": 0.5,
+        "max_g": 2.063767,
+        "roadest_avg_lat_g": 2.271873,
+        "traction_high_candidate": 2.41
+      },
+      {
+        "model": "3405B7E9",
+        "name": "coquette4",
+        "course": "course_-6823_2338_c13",
+        "online_grip": 1.0133,
+        "held": 3,
+        "slid": 0,
+        "slide_fraction": 0.0,
+        "max_g": 1.858488,
+        "roadest_avg_lat_g": 2.006266,
+        "traction_high_candidate": 2.2
+      },
+      {
+        "model": "E5ACCBE0",
+        "name": "vitello",
+        "course": "course_-6823_2338_c13",
+        "online_grip": 1.0084,
+        "held": 2,
+        "slid": 0,
+        "slide_fraction": 0.0,
+        "max_g": 2.083041,
+        "roadest_avg_lat_g": 2.341929,
+        "traction_high_candidate": 2.62
+      },
+      {
+        "model": "6B156C7C",
+        "name": "emerus",
+        "course": "course_-6823_2338_c13",
+        "online_grip": 1.004,
+        "held": 1,
+        "slid": 0,
+        "slide_fraction": 0.0,
+        "max_g": 2.224227,
+        "roadest_avg_lat_g": 2.510772,
+        "traction_high_candidate": 2.67
+      },
+      {
+        "model": "18DF81F2",
+        "name": "comet7",
+        "course": "course_-6823_2338_c13",
+        "online_grip": 1.004,
+        "held": 1,
+        "slid": 0,
+        "slide_fraction": 0.0,
+        "max_g": 1.988268,
+        "roadest_avg_lat_g": 2.241125,
+        "traction_high_candidate": 2.36
+      },
+      {
+        "model": "B2380F78",
+        "name": "dominator",
+        "course": "course_-6784_2386_c41",
+        "online_grip": 0.9872,
+        "held": 12,
+        "slid": 2,
+        "slide_fraction": 0.14285714285714285,
+        "max_g": 1.474298,
+        "roadest_avg_lat_g": 1.566039,
+        "traction_high_candidate": 1.75
+      },
+      {
+        "model": "B7CCF553",
+        "name": "dominator7",
+        "course": "course_-6784_2386_c41",
+        "online_grip": 0.8942,
+        "held": 8,
+        "slid": 4,
+        "slide_fraction": 0.3333333333333333,
+        "max_g": 1.5514,
+        "roadest_avg_lat_g": 1.611314,
+        "traction_high_candidate": 1.82
+      },
+      {
+        "model": "FE63D53A",
+        "name": "buffalo",
+        "course": "course_-6784_2386_c41",
+        "online_grip": 0.9661,
+        "held": 19,
+        "slid": 2,
+        "slide_fraction": 0.09523809523809523,
+        "max_g": 1.493587,
+        "roadest_avg_lat_g": 1.557544,
+        "traction_high_candidate": 1.74
+      },
+      {
+        "model": "ED35894A",
+        "name": "drafter",
+        "course": "course_-6784_2386_c41",
+        "online_grip": 0.9892,
+        "held": 11,
+        "slid": 1,
+        "slide_fraction": 0.08333333333333333,
+        "max_g": 1.679173,
+        "roadest_avg_lat_g": 1.747528,
+        "traction_high_candidate": 1.94
+      },
+      {
+        "model": "5D528CAE",
+        "name": "buffalo6",
+        "course": "course_-6784_2386_c41",
+        "online_grip": 1.044,
+        "held": 8,
+        "slid": 0,
+        "slide_fraction": 0.0,
+        "max_g": 1.545659,
+        "roadest_avg_lat_g": 1.691847,
+        "traction_high_candidate": 1.84
+      },
+      {
+        "model": "05866BAD",
+        "name": "cypher",
+        "course": "course_-6784_2386_c41",
+        "online_grip": 0.9942,
+        "held": 15,
+        "slid": 1,
+        "slide_fraction": 0.0625,
+        "max_g": 1.53687,
+        "roadest_avg_lat_g": 1.697733,
+        "traction_high_candidate": 1.88
+      },
+      {
+        "model": "355A3150",
+        "name": "mambagt",
+        "course": "course_-6784_2386_c41",
+        "online_grip": 0.9903,
+        "held": 9,
+        "slid": 1,
+        "slide_fraction": 0.1,
+        "max_g": 1.78248,
+        "roadest_avg_lat_g": 2.05087,
+        "traction_high_candidate": 2.15
+      },
+      {
+        "model": "186F2E11",
+        "name": "vstr",
+        "course": "course_-6784_2386_c41",
+        "online_grip": 1.0304,
+        "held": 6,
+        "slid": 0,
+        "slide_fraction": 0.0,
+        "max_g": 1.532356,
+        "roadest_avg_lat_g": 1.620257,
+        "traction_high_candidate": 1.8
+      },
+      {
+        "model": "9626C217",
+        "name": "gauntlet4",
+        "course": "course_-6784_2386_c41",
+        "online_grip": 1.0042,
+        "held": 23,
+        "slid": 1,
+        "slide_fraction": 0.041666666666666664,
+        "max_g": 1.712199,
+        "roadest_avg_lat_g": 1.931822,
+        "traction_high_candidate": 2.08
+      },
+      {
+        "model": "1EEEAB2F",
+        "name": "schafters",
+        "course": "course_-6784_2386_c41",
+        "online_grip": 1.068,
+        "held": 11,
+        "slid": 0,
+        "slide_fraction": 0.0,
+        "max_g": 1.451218,
+        "roadest_avg_lat_g": 1.573699,
+        "traction_high_candidate": 1.76
+      },
+      {
+        "model": "DAD5745B",
+        "name": "phoenix",
+        "course": "course_-6784_2386_c41",
+        "online_grip": 1.0515,
+        "held": 9,
+        "slid": 0,
+        "slide_fraction": 0.0,
+        "max_g": 1.250914,
+        "roadest_avg_lat_g": 1.307389,
+        "traction_high_candidate": 1.49
+      }
+    ]
+  },
+  "user_read_ui_bar_sanity_check": {
+    "caveat": "Six cars read by eye from in-game screenshots; mods or trim may affect displayed bars. Used only as an external direction check.",
+    "rows": [
+      {
+        "name": "elegy",
+        "reported_asphalt_handling_bar": 6.8,
+        "max_g": 1.654992,
+        "roadest_avg_lat_g": 1.606204,
+        "traction_high_candidate": 1.85,
+        "ratings_road_handling": 487.071838
+      },
+      {
+        "name": "chavosxs",
+        "reported_asphalt_handling_bar": 6.7,
+        "max_g": 1.520721,
+        "roadest_avg_lat_g": 1.607978,
+        "traction_high_candidate": 1.74,
+        "ratings_road_handling": 398.516388
+      },
+      {
+        "name": "buffalo6",
+        "reported_asphalt_handling_bar": 6.5,
+        "max_g": 1.545659,
+        "roadest_avg_lat_g": 1.691847,
+        "traction_high_candidate": 1.84,
+        "ratings_road_handling": 471.7547
+      },
+      {
+        "name": "emerus",
+        "reported_asphalt_handling_bar": 9.0,
+        "max_g": 2.224227,
+        "roadest_avg_lat_g": 2.510772,
+        "traction_high_candidate": 2.67,
+        "ratings_road_handling": 845.563354
+      },
+      {
+        "name": "furia",
+        "reported_asphalt_handling_bar": 8.4,
+        "max_g": 2.063767,
+        "roadest_avg_lat_g": 2.271873,
+        "traction_high_candidate": 2.41,
+        "ratings_road_handling": 735.165527
+      },
+      {
+        "name": "comet7",
+        "reported_asphalt_handling_bar": 8.2,
+        "max_g": 1.988268,
+        "roadest_avg_lat_g": 2.241125,
+        "traction_high_candidate": 2.36,
+        "ratings_road_handling": 722.780518
+      }
+    ]
+  }
+}

@@ -1,14 +1,14 @@
 {
-  "schema": "gta6-track-research-bundle-v2",
+  "schema": "gta6-game-research-bundle-v3",
   "source_build": "GTA VI Xbox Series 1.0.2.1",
-  "file_count_excluding_manifest": 1623,
-  "total_bytes_excluding_manifest": 160416317,
+  "file_count_excluding_manifest": 1638,
+  "total_bytes_excluding_manifest": 179691469,
   "files_by_area": {
     "derived": 1,
     "derived/empirical_tracks": 3,
     "derived/game_seeds": 12,
     "derived/racetrack_catalog": 142,
-    "docs": 2,
+    "docs": 3,
     "map/collision": 6,
     "map/navmesh": 64,
     "map/world": 1,
@@ -16,7 +16,9 @@
     "race/racetracks_xml": 136,
     "race/waypoint_recordings": 1247,
     "README.md": 1,
-    "tools": 7
+    "tools": 8,
+    "vehicles/catalog": 7,
+    "vehicles/source": 6
   },
   "files": [
     {
@@ -818,6 +820,11 @@
       "path": "docs/GAME_FILE_TRACK_SOURCES.md",
       "bytes": 19138,
       "sha256": "42151f6f39e1514e3e57138d14fb211e77cbc6bddfcd87d08b428fc62db0948b"
+    },
+    {
+      "path": "docs/VEHICLE_GRIP_FROM_ASSETS.md",
+      "bytes": 10505,
+      "sha256": "e1947dfaba1426d03143d29d5ff17991d9cea2af152ba74e8cbbf69e567cb163"
     },
     {
       "path": "map/collision/local_probes/lo_rtrk_02_barrier_full_loop_01.zdr.glb",
@@ -8096,8 +8103,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8499,
-      "sha256": "360baff8a18b695eaf8495b606b62d0c72becb6be478c2a6317cb8c2b427817e"
+      "bytes": 11257,
+      "sha256": "eda1a508b9f102d15e12be78c3090156432c1c9f585dd093994c8b0014bf1f85"
     },
     {
       "path": "tools/analyze_game_navmesh.py",
@@ -8130,9 +8137,79 @@
       "sha256": "8e29163d1bdc08462b7d7b50d38c3c0daaf1ae7a587ff971f401713deb35b9af"
     },
     {
+      "path": "tools/extract_game_vehicle_assets.py",
+      "bytes": 21725,
+      "sha256": "8e84ffda0ecf92c664c0efb15acaf1512c9e7e6e6c13f2f836c2728d54e20334"
+    },
+    {
       "path": "tools/extract_race_menu_catalog.py",
       "bytes": 6943,
       "sha256": "9e3d83dfcf66f595552f1285b0eb4a8d88f93dd51c72ba43032504d259e6f5b7"
+    },
+    {
+      "path": "vehicles/catalog/grip_analysis.json",
+      "bytes": 12374,
+      "sha256": "158d75783f9b9ba56fb609865b54d692230ac08504f24bdda1d9f2f638ac3b36"
+    },
+    {
+      "path": "vehicles/catalog/grip_priors.csv",
+      "bytes": 38119,
+      "sha256": "a9da93f0754ec13fe5f0e95ac031dc4a0bdaed0bc6bf61b8a5c2c81e93a8c5ea"
+    },
+    {
+      "path": "vehicles/catalog/grip_priors.json",
+      "bytes": 535279,
+      "sha256": "e7f270d0bfd0e0177d8b4cf862d1defdc2b05c81ac5acb6733f0fcfe52e02b3e"
+    },
+    {
+      "path": "vehicles/catalog/handling_numeric.json",
+      "bytes": 5876343,
+      "sha256": "026e5b82a5d2c8bf945c5b1f0e4fccdc8406f570e584b6e1bd2c92e3e039cb5a"
+    },
+    {
+      "path": "vehicles/catalog/README.md",
+      "bytes": 1584,
+      "sha256": "60de814247bec03a8ea8edf33e024ea969273ca4e18f04e6bc655ab5afc2b1e6"
+    },
+    {
+      "path": "vehicles/catalog/tyre_compounds.json",
+      "bytes": 67663,
+      "sha256": "240d1d0a8a7e99742b7e251ffb7b858f28abacc402b1aed597879102ee54bfbd"
+    },
+    {
+      "path": "vehicles/catalog/vehicle_catalog.json",
+      "bytes": 499815,
+      "sha256": "35b736840d9bd77438ec81ba5c3cddf6c78469b1a6eb31b6780103007376668d"
+    },
+    {
+      "path": "vehicles/source/tyredata.meta",
+      "bytes": 76685,
+      "sha256": "f5e157caf86dd6d4423e7b5072b58530f6e4362723cbd88174f7cb7e68849329"
+    },
+    {
+      "path": "vehicles/source/vehicle_name_manifest.zmt.xml",
+      "bytes": 11110,
+      "sha256": "377cfb01445a08f7e8203506d49146a539b54d10bd5582eeeb1ff9397bd6f156"
+    },
+    {
+      "path": "vehicles/source/vehiclehandling.zmt.xml",
+      "bytes": 11635208,
+      "sha256": "98cbbf59ee542b3fa5f6dc7499ddee2a75466f819abb8efcf67ef0bdbc549edc"
+    },
+    {
+      "path": "vehicles/source/vehicleperformancedata_nonwater.meta",
+      "bytes": 117808,
+      "sha256": "2dc2ce1323e3787527a697db94ea8ad989cf8ba22c79fb06eebba29c1352e044"
+    },
+    {
+      "path": "vehicles/source/vehicleperformancedata_water.meta",
+      "bytes": 16040,
+      "sha256": "eb3aebb5066fa66333e11582fccb20949dc336372aa9e4b3e86d40e0b09e8d63"
+    },
+    {
+      "path": "vehicles/source/vehicleratingsandestimatesbase.meta",
+      "bytes": 352136,
+      "sha256": "a795258c15a2a2a3c6f3a1fe23854402ddb73d7e9192b96df4758a545f074447"
     }
   ]
 }
