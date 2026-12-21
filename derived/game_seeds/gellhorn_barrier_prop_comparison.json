@@ -1,0 +1,28 @@
+{
+  "schema": "gta6-gellhorn-basicloop-barrier-props-v1",
+  "source": "vicerpf map export from the game's map files",
+  "scanned_entities": 2628003,
+  "observed_track": "course_-6823_2338_c13",
+  "selection": "HD prop archetypes containing racing_barrier or lo_rtrk_02_metal_fence_01_cln, with centre within 20 m of the empirical centerline",
+  "near_track_entity_count": 183,
+  "model_counts": {
+    "lo_rtrk_02_metal_fence_01_cln": 23,
+    "prop_am_racing_barrier_01a": 2,
+    "prop_am_racing_barrier_02a": 7,
+    "prop_am_racing_barrier_07a": 38,
+    "prop_am_racing_barrier_07b": 2,
+    "prop_am_racing_barrier_07c": 46,
+    "prop_am_racing_barrier_07d": 61,
+    "prop_am_racing_barrier_07h": 2,
+    "prop_am_racing_barrier_07j": 1,
+    "prop_am_racing_barrier_07l": 1
+  },
+  "entities_inside_empirical_driven_corridor": 0,
+  "authored_line_to_nearest_mapped_barrier_centre_m": {
+    "min": 5.748,
+    "p5": 8.117,
+    "median": 22.811,
+    "p95": 154.053
+  },
+  "caveat": "Centres and archetypes only; rotations and collision shapes are absent. Not every barrier or wall is a prop. This corroborates placement but is not an exact wall reconstruction."
+}

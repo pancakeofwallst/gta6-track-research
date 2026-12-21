@@ -1,0 +1,10 @@
+id,kind,closed,drive,length_m,samples,checkpoints,total_width_min_m,total_width_median_m,total_width_max_m,grade_min,grade_max,min_radius_m,observed_speed_min_mps,observed_speed_max_mps
+gellhorn-v024-fit,game_fitted_circuit,True,True,1908.672,954,5,8.0,8.4,10.9,-0.0503,0.0716,41.4,29.8927,58.0
+course_-6652_1983_c61,game_learned_circuit,True,True,6136.762,3068,12,4.0,6.1,12.2,-0.1435,0.0773,38.81,33.94,55.81
+course_-6784_2386_c41,game_learned_circuit,True,True,4097.612,2049,8,4.0,6.2,10.9,-0.077,0.1312,20.68,25.45,53.59
+course_-6823_2338_c13,game_learned_circuit,True,False,1348.7,674,4,5.7,8.4,13.0,-0.0025,0.0029,43.46,35.8,62.85
+chicane,simulator_fixture,True,True,768.824,384,14,14.0,14.0,14.0,0.0,0.0,4.19,9.5116,58.0
+club-circuit,simulator_fixture,True,True,828.065,414,19,13.0,13.0,13.0,0.0,0.0,5.8,11.1841,58.0
+hairpin-long-straight,simulator_fixture,True,True,758.928,379,13,14.0,14.0,14.0,0.0,0.0,18.39,19.9219,58.0
+open-road,simulator_fixture,False,True,409.549,206,9,10.0,11.531,13.5,0.0,0.0,145.57,56.0504,58.0
+oval,simulator_fixture,True,True,490.362,245,16,14.0,14.0,14.0,0.0,0.0,28.63,24.8562,58.0

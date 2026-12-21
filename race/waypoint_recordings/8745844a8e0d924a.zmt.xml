@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<!-- PSO resource data (vicerpf): values may be edited, items added to an array or a map (copy an <Item>, set n; mark it new="1" to put it in where it is, not at the end) or taken out (<Item delete="1">); references may not change -->
+<_0xC90D1C34 type="_0xC90D1C34" block="1">
+  <_0xF0609B59 n="3">
+    <Item type="_0xFC3DBC38">
+      <_0x32302F9A>1156.3369, -35.58893, 3.941078, 1156.3369</_0x32302F9A>
+      <_0x3822A63D>-1.075163</_0x3822A63D>
+      <_0x1DCF3AFE>0.99</_0x1DCF3AFE>
+      <_0xE63580E5>15.811766</_0xE63580E5>
+      <_0x1560D7B9>0</_0x1560D7B9>
+      <_0xDF12B8CA>0</_0xDF12B8CA>
+      <_0x3C983499>-1</_0x3C983499>
+      <_0xFA1FD94E>1</_0xFA1FD94E>
+      <_0x58DC0971 hex="1">1000000000000000</_0x58DC0971>
+      <_0x74AE05D7>-1</_0x74AE05D7>
+      <_0x78D3C03F>-1</_0x78D3C03F>
+    </Item>
+    <Item type="_0xFC3DBC38">
+      <_0x32302F9A>1158.9247, -34.19153, 3.941078, 1158.9247</_0x32302F9A>
+      <_0x3822A63D>-1.075134</_0x3822A63D>
+      <_0x1DCF3AFE>0.99</_0x1DCF3AFE>
+      <_0xE63580E5>15.811766</_0xE63580E5>
+      <_0x1560D7B9>0</_0x1560D7B9>
+      <_0xDF12B8CA>0</_0xDF12B8CA>
+      <_0x3C983499>-1</_0x3C983499>
+      <_0xFA1FD94E>1</_0xFA1FD94E>
+      <_0x58DC0971 hex="1">1000000000000000</_0x58DC0971>
+      <_0x74AE05D7>-1</_0x74AE05D7>
+      <_0x78D3C03F>-1</_0x78D3C03F>
+    </Item>
+    <Item type="_0xFC3DBC38">
+      <_0x32302F9A>1165.396, -30.996582, 3.941078, 1165.396</_0x32302F9A>
+      <_0x3822A63D>-1.075167</_0x3822A63D>
+      <_0x1DCF3AFE>0.99</_0x1DCF3AFE>
+      <_0xE63580E5>15.811766</_0xE63580E5>
+      <_0x1560D7B9>0</_0x1560D7B9>
+      <_0xDF12B8CA>0</_0xDF12B8CA>
+      <_0x3C983499>-1</_0x3C983499>
+      <_0xFA1FD94E>1</_0xFA1FD94E>
+      <_0x58DC0971 hex="1">1000000000000000</_0x58DC0971>
+      <_0x74AE05D7>-1</_0x74AE05D7>
+      <_0x78D3C03F>-1</_0x78D3C03F>
+    </Item>
+  </_0xF0609B59>
+  <_0x3F921999 n="0" />
+  <_0x58DC0971 hex="1">0100000000000000</_0x58DC0971>
+</_0xC90D1C34>

@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<!-- PSO resource data (vicerpf): values may be edited, items added to an array or a map (copy an <Item>, set n; mark it new="1" to put it in where it is, not at the end) or taken out (<Item delete="1">); references may not change -->
+<_0xC90D1C34 type="_0xC90D1C34" block="1">
+  <_0xF0609B59 n="4">
+    <Item type="_0xFC3DBC38">
+      <_0x32302F9A>-6434.2466, 2601.6155, 16.668365, -6434.2466</_0x32302F9A>
+      <_0x3822A63D>1.826711</_0x3822A63D>
+      <_0x1DCF3AFE>0.046875</_0x1DCF3AFE>
+      <_0xE63580E5>1.4</_0xE63580E5>
+      <_0x1560D7B9>2</_0x1560D7B9>
+      <_0xDF12B8CA>2</_0xDF12B8CA>
+      <_0x3C983499>-1</_0x3C983499>
+      <_0xFA1FD94E>1</_0xFA1FD94E>
+      <_0x58DC0971 hex="1">1000000000000000</_0x58DC0971>
+      <_0x74AE05D7>-1</_0x74AE05D7>
+      <_0x78D3C03F>-1</_0x78D3C03F>
+    </Item>
+    <Item type="_0xFC3DBC38">
+      <_0x32302F9A>-6441.987, 2599.5315, 16.683514, -6441.987</_0x32302F9A>
+      <_0x3822A63D>1.826601</_0x3822A63D>
+      <_0x1DCF3AFE>0.15625</_0x1DCF3AFE>
+      <_0xE63580E5>1.4</_0xE63580E5>
+      <_0x1560D7B9>2</_0x1560D7B9>
+      <_0xDF12B8CA>2</_0xDF12B8CA>
+      <_0x3C983499>-1</_0x3C983499>
+      <_0xFA1FD94E>1</_0xFA1FD94E>
+      <_0x58DC0971 hex="1">1000000000000000</_0x58DC0971>
+      <_0x74AE05D7>-1</_0x74AE05D7>
+      <_0x78D3C03F>-1</_0x78D3C03F>
+    </Item>
+    <Item type="_0xFC3DBC38">
+      <_0x32302F9A>-6442.8223, 2599.312, 16.683514, -6442.8223</_0x32302F9A>
+      <_0x3822A63D>1.826793</_0x3822A63D>
+      <_0x1DCF3AFE>0.046875</_0x1DCF3AFE>
+      <_0xE63580E5>1.4</_0xE63580E5>
+      <_0x1560D7B9>2</_0x1560D7B9>
+      <_0xDF12B8CA>2</_0xDF12B8CA>
+      <_0x3C983499>-1</_0x3C983499>
+      <_0xFA1FD94E>1</_0xFA1FD94E>
+      <_0x58DC0971 hex="1">1000000000000000</_0x58DC0971>
+      <_0x74AE05D7>-1</_0x74AE05D7>
+      <_0x78D3C03F>-1</_0x78D3C03F>
+    </Item>
+    <Item type="_0xFC3DBC38">
+      <_0x32302F9A>-6443.998, 2599.22, 16.668365, -6443.998</_0x32302F9A>
+      <_0x3822A63D>1.827462</_0x3822A63D>
+      <_0x1DCF3AFE>0.046875</_0x1DCF3AFE>
+      <_0xE63580E5>1.4</_0xE63580E5>
+      <_0x1560D7B9>2</_0x1560D7B9>
+      <_0xDF12B8CA>2</_0xDF12B8CA>
+      <_0x3C983499>-1</_0x3C983499>
+      <_0xFA1FD94E>1</_0xFA1FD94E>
+      <_0x58DC0971 hex="1">1000000000000000</_0x58DC0971>
+      <_0x74AE05D7>-1</_0x74AE05D7>
+      <_0x78D3C03F>-1</_0x78D3C03F>
+    </Item>
+  </_0xF0609B59>
+  <_0x3F921999 n="0" />
+  <_0x58DC0971 hex="1">0100000000000000</_0x58DC0971>
+</_0xC90D1C34>

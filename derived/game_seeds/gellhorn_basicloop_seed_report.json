@@ -1,0 +1,86 @@
+{
+  "schema": "gta6-gellhorn-basicloop-seed-report-v1",
+  "source_recording_candidates": "tracks/game_seeds/gellhorn_waypoint_candidates.json",
+  "observed_track": "course_-6823_2338_c13",
+  "unique_recordings": 2,
+  "recording_groups": [
+    {
+      "canonical_id": "613db64e51b16f04",
+      "duplicate_ids": [
+        "ae9707409f2cb90f"
+      ],
+      "expected_laps": 3,
+      "steady_lap_start_index": 161,
+      "steady_lap_end_index": 323,
+      "endpoint_gap_m": 0.48,
+      "endpoint_speed_jump_mps": 1.378,
+      "polyline_length_m": 1337.7,
+      "smoothed_length_m": 1337.393
+    },
+    {
+      "canonical_id": "9b5169afb8337f06",
+      "duplicate_ids": [
+        "b3fbf948ddf8730d"
+      ],
+      "expected_laps": 3,
+      "steady_lap_start_index": 158,
+      "steady_lap_end_index": 321,
+      "endpoint_gap_m": 0.75,
+      "endpoint_speed_jump_mps": 0.128,
+      "polyline_length_m": 1334.275,
+      "smoothed_length_m": 1333.757
+    }
+  ],
+  "group_alignments": [
+    {
+      "reference": "613db64e51b16f04",
+      "recording": "9b5169afb8337f06",
+      "phase_shift_m": 57.622,
+      "residual_median_m": 0.953,
+      "residual_p95_m": 3.944,
+      "speed_correlation": 0.9343
+    }
+  ],
+  "consensus_authored_line": {
+    "length_m": 1334.436,
+    "sample_count": 667,
+    "spacing_m": 2.000653,
+    "raw_speed_min_mps": 26.22,
+    "raw_speed_max_mps": 49.004,
+    "raw_speed_mean_mps": 38.847,
+    "lateral_offset_from_observed_m": {
+      "min": -7.971,
+      "median": -5.038,
+      "max": 10.944
+    },
+    "nearest_observed_center_distance_m": {
+      "median": 5.694,
+      "p95": 7.897,
+      "max": 10.95
+    }
+  },
+  "comparison_to_empirical": {
+    "empirical_centerline_length_m": 1348.7,
+    "recorded_lap_length_ratio": 0.9894,
+    "raw_speed_vs_observed_fastest_tenth_correlation": 0.8298,
+    "speed_mean_scale_to_observed": 1.3578,
+    "calibrated_speed_vs_observed_rmse_mps": 4.714,
+    "authored_position_outside_empirical_driven_corridor_fraction": 0.5549,
+    "maximum_extension_beyond_empirical_right_m": 3.722,
+    "maximum_extension_beyond_empirical_left_m": 4.056,
+    "corridor_width_before_m": {
+      "min": 5.7,
+      "median": 8.4,
+      "max": 13.0
+    },
+    "corridor_width_after_m": {
+      "min": 5.7,
+      "median": 10.165,
+      "max": 17.056
+    },
+    "corridor_center_shift_abs_m": {
+      "median": 0.9,
+      "max": 2.764
+    }
+  }
+}

@@ -1,0 +1,474 @@
+{
+  "schema": "game-navmesh-coverage-comparison-v2",
+  "method": {
+    "region_tiles_x": [
+      200,
+      206
+    ],
+    "region_tiles_y": [
+      270,
+      276
+    ],
+    "pixels_per_m": 4,
+    "pixel_area_m2": 0.0625,
+    "coverage": "Union occupancy of horizontal triangle footprints; Basic Loop override tiles replace their matching base tiles.",
+    "area": "Sum of absolute horizontal triangle areas. It is a triangulation diagnostic, not a union; overlapping or layered triangles can make it exceed the tile footprint."
+  },
+  "caveat": "Coverage outside the converted region is unknown; c61 extends beyond it. Raster coverage and projected triangle area do not test height or separate navigation layers.",
+  "observed_tracks": [
+    {
+      "id": "gellhorn-v024-fit",
+      "points": 954,
+      "base_navmesh_covered_fraction": 1.0,
+      "basicloop_overlay_covered_fraction": 1.0
+    },
+    {
+      "id": "course_-6652_1983_c61",
+      "points": 3068,
+      "base_navmesh_covered_fraction": 0.4788,
+      "basicloop_overlay_covered_fraction": 0.4788
+    },
+    {
+      "id": "course_-6784_2386_c41",
+      "points": 2049,
+      "base_navmesh_covered_fraction": 1.0,
+      "basicloop_overlay_covered_fraction": 1.0
+    },
+    {
+      "id": "course_-6823_2338_c13",
+      "points": 674,
+      "base_navmesh_covered_fraction": 1.0,
+      "basicloop_overlay_covered_fraction": 1.0
+    }
+  ],
+  "gellhorn_waypoint_candidates": [
+    {
+      "id": "06ddc6cec6473f93",
+      "points": 50,
+      "length_m": 385.897,
+      "base_fraction": 0.8,
+      "basicloop_fraction": 0.8
+    },
+    {
+      "id": "1a88b0365c83ad54",
+      "points": 6,
+      "length_m": 34.15,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "21be6eec89b1ad2e",
+      "points": 69,
+      "length_m": 549.81,
+      "base_fraction": 0.7246,
+      "basicloop_fraction": 0.7246
+    },
+    {
+      "id": "2ae73101eedce3f4",
+      "points": 57,
+      "length_m": 433.06,
+      "base_fraction": 0.8772,
+      "basicloop_fraction": 0.8772
+    },
+    {
+      "id": "30214e8ab48aada6",
+      "points": 52,
+      "length_m": 396.322,
+      "base_fraction": 1.0,
+      "basicloop_fraction": 1.0
+    },
+    {
+      "id": "3352654863b11e56",
+      "points": 49,
+      "length_m": 377.377,
+      "base_fraction": 0.8163,
+      "basicloop_fraction": 0.8163
+    },
+    {
+      "id": "58f31513cfde2910",
+      "points": 12,
+      "length_m": 84.163,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "603cc8a1ab042766",
+      "points": 16,
+      "length_m": 109.279,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "613db64e51b16f04",
+      "points": 482,
+      "length_m": 3999.59,
+      "base_fraction": 1.0,
+      "basicloop_fraction": 1.0
+    },
+    {
+      "id": "65959184a8539647",
+      "points": 8,
+      "length_m": 39.473,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "67c50a3f394ec05d",
+      "points": 75,
+      "length_m": 625.307,
+      "base_fraction": 0.8,
+      "basicloop_fraction": 0.8
+    },
+    {
+      "id": "68bd4df1bcfee36f",
+      "points": 7,
+      "length_m": 45.911,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "709c21555f83aac2",
+      "points": 5,
+      "length_m": 31.487,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "73e24d7f55edf063",
+      "points": 69,
+      "length_m": 558.928,
+      "base_fraction": 0.7246,
+      "basicloop_fraction": 0.7246
+    },
+    {
+      "id": "7523d633f6bdfbe0",
+      "points": 178,
+      "length_m": 1380.428,
+      "base_fraction": 1.0,
+      "basicloop_fraction": 1.0
+    },
+    {
+      "id": "7775234ba3b36b8f",
+      "points": 5,
+      "length_m": 31.416,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "7ce1f02d2f57a233",
+      "points": 2,
+      "length_m": 6.056,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "804514379991ffae",
+      "points": 75,
+      "length_m": 625.231,
+      "base_fraction": 0.8133,
+      "basicloop_fraction": 0.8133
+    },
+    {
+      "id": "97ac5ddb09943022",
+      "points": 6,
+      "length_m": 31.891,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "99bdf1356624eb7c",
+      "points": 7,
+      "length_m": 41.962,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "9b5169afb8337f06",
+      "points": 490,
+      "length_m": 3972.253,
+      "base_fraction": 1.0,
+      "basicloop_fraction": 1.0
+    },
+    {
+      "id": "a69e7590548dd31a",
+      "points": 4,
+      "length_m": 10.059,
+      "base_fraction": 1.0,
+      "basicloop_fraction": 1.0
+    },
+    {
+      "id": "ae9707409f2cb90f",
+      "points": 482,
+      "length_m": 3973.905,
+      "base_fraction": 1.0,
+      "basicloop_fraction": 1.0
+    },
+    {
+      "id": "b3fbf948ddf8730d",
+      "points": 490,
+      "length_m": 3996.573,
+      "base_fraction": 1.0,
+      "basicloop_fraction": 1.0
+    },
+    {
+      "id": "b65f70e12c14e1ee",
+      "points": 68,
+      "length_m": 552.508,
+      "base_fraction": 0.7353,
+      "basicloop_fraction": 0.7353
+    },
+    {
+      "id": "d09d1cccb1a96f5d",
+      "points": 19,
+      "length_m": 133.845,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "d31ccce01c24567b",
+      "points": 51,
+      "length_m": 391.92,
+      "base_fraction": 1.0,
+      "basicloop_fraction": 1.0
+    },
+    {
+      "id": "e7cacfa2680d8a20",
+      "points": 68,
+      "length_m": 543.664,
+      "base_fraction": 0.7353,
+      "basicloop_fraction": 0.7353
+    },
+    {
+      "id": "e7dbeed398db7961",
+      "points": 5,
+      "length_m": 32.192,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "f150a926cfc8b2b7",
+      "points": 15,
+      "length_m": 103.969,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "f1560e0b18949e1b",
+      "points": 7,
+      "length_m": 46.067,
+      "base_fraction": 0.0,
+      "basicloop_fraction": 0.0
+    },
+    {
+      "id": "ff93e36425b9c287",
+      "points": 50,
+      "length_m": 385.678,
+      "base_fraction": 0.78,
+      "basicloop_fraction": 0.78
+    }
+  ],
+  "basicloop_override": {
+    "tile_count": 12,
+    "raster_added_pixels_total": 9,
+    "raster_removed_pixels_total": 805,
+    "raster_added_area_m2_at_raster_resolution": 0.562,
+    "raster_removed_area_m2_at_raster_resolution": 50.312,
+    "base_summed_projected_triangle_area_m2": 212180.953,
+    "override_summed_projected_triangle_area_m2": 212111.344,
+    "summed_projected_triangle_area_change_m2": -69.609,
+    "tiles": [
+      {
+        "tile": [
+          201,
+          271
+        ],
+        "base_vertices": 6816,
+        "override_vertices": 6816,
+        "base_triangle_indices": 31635,
+        "override_triangle_indices": 31635,
+        "raster_added_pixels_at_4px_per_m": 0,
+        "raster_removed_pixels_at_4px_per_m": 0,
+        "raster_net_change_m2_at_raster_resolution": 0.0,
+        "base_summed_projected_triangle_area_m2": 16755.167,
+        "override_summed_projected_triangle_area_m2": 16755.167,
+        "summed_projected_triangle_area_change_m2": 0.0
+      },
+      {
+        "tile": [
+          201,
+          272
+        ],
+        "base_vertices": 8702,
+        "override_vertices": 11761,
+        "base_triangle_indices": 42483,
+        "override_triangle_indices": 60660,
+        "raster_added_pixels_at_4px_per_m": 0,
+        "raster_removed_pixels_at_4px_per_m": 0,
+        "raster_net_change_m2_at_raster_resolution": 0.0,
+        "base_summed_projected_triangle_area_m2": 16302.362,
+        "override_summed_projected_triangle_area_m2": 16302.255,
+        "summed_projected_triangle_area_change_m2": -0.107
+      },
+      {
+        "tile": [
+          201,
+          273
+        ],
+        "base_vertices": 10317,
+        "override_vertices": 12470,
+        "base_triangle_indices": 48630,
+        "override_triangle_indices": 61494,
+        "raster_added_pixels_at_4px_per_m": 2,
+        "raster_removed_pixels_at_4px_per_m": 1,
+        "raster_net_change_m2_at_raster_resolution": 0.062,
+        "base_summed_projected_triangle_area_m2": 16695.428,
+        "override_summed_projected_triangle_area_m2": 16695.383,
+        "summed_projected_triangle_area_change_m2": -0.045
+      },
+      {
+        "tile": [
+          201,
+          274
+        ],
+        "base_vertices": 5065,
+        "override_vertices": 5065,
+        "base_triangle_indices": 28695,
+        "override_triangle_indices": 28701,
+        "raster_added_pixels_at_4px_per_m": 0,
+        "raster_removed_pixels_at_4px_per_m": 0,
+        "raster_net_change_m2_at_raster_resolution": 0.0,
+        "base_summed_projected_triangle_area_m2": 16175.686,
+        "override_summed_projected_triangle_area_m2": 16175.688,
+        "summed_projected_triangle_area_change_m2": 0.002
+      },
+      {
+        "tile": [
+          202,
+          271
+        ],
+        "base_vertices": 8692,
+        "override_vertices": 9822,
+        "base_triangle_indices": 41802,
+        "override_triangle_indices": 48528,
+        "raster_added_pixels_at_4px_per_m": 0,
+        "raster_removed_pixels_at_4px_per_m": 3,
+        "raster_net_change_m2_at_raster_resolution": -0.188,
+        "base_summed_projected_triangle_area_m2": 16868.581,
+        "override_summed_projected_triangle_area_m2": 16868.709,
+        "summed_projected_triangle_area_change_m2": 0.127
+      },
+      {
+        "tile": [
+          202,
+          272
+        ],
+        "base_vertices": 11007,
+        "override_vertices": 11397,
+        "base_triangle_indices": 53976,
+        "override_triangle_indices": 56238,
+        "raster_added_pixels_at_4px_per_m": 3,
+        "raster_removed_pixels_at_4px_per_m": 2,
+        "raster_net_change_m2_at_raster_resolution": 0.062,
+        "base_summed_projected_triangle_area_m2": 17760.075,
+        "override_summed_projected_triangle_area_m2": 17759.943,
+        "summed_projected_triangle_area_change_m2": -0.133
+      },
+      {
+        "tile": [
+          202,
+          273
+        ],
+        "base_vertices": 13864,
+        "override_vertices": 13937,
+        "base_triangle_indices": 71346,
+        "override_triangle_indices": 71778,
+        "raster_added_pixels_at_4px_per_m": 0,
+        "raster_removed_pixels_at_4px_per_m": 0,
+        "raster_net_change_m2_at_raster_resolution": 0.0,
+        "base_summed_projected_triangle_area_m2": 18095.795,
+        "override_summed_projected_triangle_area_m2": 18096.043,
+        "summed_projected_triangle_area_change_m2": 0.248
+      },
+      {
+        "tile": [
+          202,
+          274
+        ],
+        "base_vertices": 6858,
+        "override_vertices": 6861,
+        "base_triangle_indices": 34437,
+        "override_triangle_indices": 34431,
+        "raster_added_pixels_at_4px_per_m": 3,
+        "raster_removed_pixels_at_4px_per_m": 0,
+        "raster_net_change_m2_at_raster_resolution": 0.188,
+        "base_summed_projected_triangle_area_m2": 16532.156,
+        "override_summed_projected_triangle_area_m2": 16532.177,
+        "summed_projected_triangle_area_change_m2": 0.021
+      },
+      {
+        "tile": [
+          203,
+          271
+        ],
+        "base_vertices": 5830,
+        "override_vertices": 5831,
+        "base_triangle_indices": 30960,
+        "override_triangle_indices": 30966,
+        "raster_added_pixels_at_4px_per_m": 0,
+        "raster_removed_pixels_at_4px_per_m": 0,
+        "raster_net_change_m2_at_raster_resolution": 0.0,
+        "base_summed_projected_triangle_area_m2": 16153.765,
+        "override_summed_projected_triangle_area_m2": 16153.789,
+        "summed_projected_triangle_area_change_m2": 0.023
+      },
+      {
+        "tile": [
+          203,
+          272
+        ],
+        "base_vertices": 12982,
+        "override_vertices": 12806,
+        "base_triangle_indices": 60315,
+        "override_triangle_indices": 59853,
+        "raster_added_pixels_at_4px_per_m": 0,
+        "raster_removed_pixels_at_4px_per_m": 799,
+        "raster_net_change_m2_at_raster_resolution": -49.938,
+        "base_summed_projected_triangle_area_m2": 20249.927,
+        "override_summed_projected_triangle_area_m2": 20180.341,
+        "summed_projected_triangle_area_change_m2": -69.586
+      },
+      {
+        "tile": [
+          203,
+          273
+        ],
+        "base_vertices": 18461,
+        "override_vertices": 19188,
+        "base_triangle_indices": 84546,
+        "override_triangle_indices": 88833,
+        "raster_added_pixels_at_4px_per_m": 1,
+        "raster_removed_pixels_at_4px_per_m": 0,
+        "raster_net_change_m2_at_raster_resolution": 0.062,
+        "base_summed_projected_triangle_area_m2": 23069.813,
+        "override_summed_projected_triangle_area_m2": 23069.719,
+        "summed_projected_triangle_area_change_m2": -0.094
+      },
+      {
+        "tile": [
+          203,
+          274
+        ],
+        "base_vertices": 10856,
+        "override_vertices": 10902,
+        "base_triangle_indices": 57135,
+        "override_triangle_indices": 57390,
+        "raster_added_pixels_at_4px_per_m": 0,
+        "raster_removed_pixels_at_4px_per_m": 0,
+        "raster_net_change_m2_at_raster_resolution": 0.0,
+        "base_summed_projected_triangle_area_m2": 17522.199,
+        "override_summed_projected_triangle_area_m2": 17522.133,
+        "summed_projected_triangle_area_change_m2": -0.066
+      }
+    ]
+  }
+}

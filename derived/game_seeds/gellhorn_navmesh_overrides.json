@@ -1,0 +1,4858 @@
+{
+  "schema": "gellhorn-game-navmesh-overrides-v1",
+  "source": "game/navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf",
+  "decode_hint": "vicerpf convert <entry> -o <out>; converted .znv becomes glTF (.glb)",
+  "caveat": "Navmesh is navigation surface, not physical wall/collision geometry.",
+  "layout_count": 12,
+  "override_file_count": 342,
+  "layouts": {
+    "gellhornraceway_alternateloop": {
+      "tile_count": 72,
+      "tiles": [
+        {
+          "x": 199,
+          "y": 266,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[199][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][266].znv"
+        },
+        {
+          "x": 199,
+          "y": 267,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[199][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][267].znv"
+        },
+        {
+          "x": 199,
+          "y": 268,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[199][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][268].znv"
+        },
+        {
+          "x": 199,
+          "y": 269,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[199][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][269].znv"
+        },
+        {
+          "x": 199,
+          "y": 270,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[199][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][270].znv"
+        },
+        {
+          "x": 199,
+          "y": 271,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[199][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][271].znv"
+        },
+        {
+          "x": 199,
+          "y": 272,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[199][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][272].znv"
+        },
+        {
+          "x": 199,
+          "y": 273,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[199][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][273].znv"
+        },
+        {
+          "x": 199,
+          "y": 274,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[199][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][274].znv"
+        },
+        {
+          "x": 200,
+          "y": 266,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[200][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][266].znv"
+        },
+        {
+          "x": 200,
+          "y": 267,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[200][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][267].znv"
+        },
+        {
+          "x": 200,
+          "y": 268,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[200][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][268].znv"
+        },
+        {
+          "x": 200,
+          "y": 269,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[200][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][269].znv"
+        },
+        {
+          "x": 200,
+          "y": 270,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[200][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][270].znv"
+        },
+        {
+          "x": 200,
+          "y": 271,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[200][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][271].znv"
+        },
+        {
+          "x": 200,
+          "y": 272,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[200][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][272].znv"
+        },
+        {
+          "x": 200,
+          "y": 273,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[200][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][273].znv"
+        },
+        {
+          "x": 200,
+          "y": 274,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[200][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][274].znv"
+        },
+        {
+          "x": 201,
+          "y": 266,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[201][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][266].znv"
+        },
+        {
+          "x": 201,
+          "y": 267,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[201][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][267].znv"
+        },
+        {
+          "x": 201,
+          "y": 268,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[201][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][268].znv"
+        },
+        {
+          "x": 201,
+          "y": 269,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[201][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][269].znv"
+        },
+        {
+          "x": 201,
+          "y": 270,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[201][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][270].znv"
+        },
+        {
+          "x": 201,
+          "y": 271,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[201][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][271].znv"
+        },
+        {
+          "x": 201,
+          "y": 272,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[201][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][272].znv"
+        },
+        {
+          "x": 201,
+          "y": 273,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[201][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][273].znv"
+        },
+        {
+          "x": 201,
+          "y": 274,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[201][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][274].znv"
+        },
+        {
+          "x": 202,
+          "y": 266,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[202][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][266].znv"
+        },
+        {
+          "x": 202,
+          "y": 267,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[202][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][267].znv"
+        },
+        {
+          "x": 202,
+          "y": 268,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[202][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][268].znv"
+        },
+        {
+          "x": 202,
+          "y": 269,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[202][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][269].znv"
+        },
+        {
+          "x": 202,
+          "y": 270,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[202][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][270].znv"
+        },
+        {
+          "x": 202,
+          "y": 271,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[202][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][271].znv"
+        },
+        {
+          "x": 202,
+          "y": 272,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[202][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][272].znv"
+        },
+        {
+          "x": 202,
+          "y": 273,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[202][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][273].znv"
+        },
+        {
+          "x": 202,
+          "y": 274,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[202][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][274].znv"
+        },
+        {
+          "x": 203,
+          "y": 266,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[203][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][266].znv"
+        },
+        {
+          "x": 203,
+          "y": 267,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[203][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][267].znv"
+        },
+        {
+          "x": 203,
+          "y": 268,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[203][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][268].znv"
+        },
+        {
+          "x": 203,
+          "y": 269,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[203][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][269].znv"
+        },
+        {
+          "x": 203,
+          "y": 270,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[203][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][270].znv"
+        },
+        {
+          "x": 203,
+          "y": 271,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[203][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][271].znv"
+        },
+        {
+          "x": 203,
+          "y": 272,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[203][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][272].znv"
+        },
+        {
+          "x": 203,
+          "y": 273,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[203][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][273].znv"
+        },
+        {
+          "x": 203,
+          "y": 274,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[203][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][274].znv"
+        },
+        {
+          "x": 204,
+          "y": 266,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[204][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][266].znv"
+        },
+        {
+          "x": 204,
+          "y": 267,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[204][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][267].znv"
+        },
+        {
+          "x": 204,
+          "y": 268,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[204][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][268].znv"
+        },
+        {
+          "x": 204,
+          "y": 269,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[204][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][269].znv"
+        },
+        {
+          "x": 204,
+          "y": 270,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[204][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][270].znv"
+        },
+        {
+          "x": 204,
+          "y": 271,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[204][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][271].znv"
+        },
+        {
+          "x": 204,
+          "y": 272,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[204][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][272].znv"
+        },
+        {
+          "x": 204,
+          "y": 273,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[204][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][273].znv"
+        },
+        {
+          "x": 204,
+          "y": 274,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[204][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][274].znv"
+        },
+        {
+          "x": 205,
+          "y": 266,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[205][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][266].znv"
+        },
+        {
+          "x": 205,
+          "y": 267,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[205][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][267].znv"
+        },
+        {
+          "x": 205,
+          "y": 268,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[205][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][268].znv"
+        },
+        {
+          "x": 205,
+          "y": 269,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[205][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][269].znv"
+        },
+        {
+          "x": 205,
+          "y": 270,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[205][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][270].znv"
+        },
+        {
+          "x": 205,
+          "y": 271,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[205][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][271].znv"
+        },
+        {
+          "x": 205,
+          "y": 272,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[205][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][272].znv"
+        },
+        {
+          "x": 205,
+          "y": 273,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[205][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][273].znv"
+        },
+        {
+          "x": 205,
+          "y": 274,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[205][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][274].znv"
+        },
+        {
+          "x": 206,
+          "y": 266,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[206][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][266].znv"
+        },
+        {
+          "x": 206,
+          "y": 267,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[206][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][267].znv"
+        },
+        {
+          "x": 206,
+          "y": 268,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[206][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][268].znv"
+        },
+        {
+          "x": 206,
+          "y": 269,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[206][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][269].znv"
+        },
+        {
+          "x": 206,
+          "y": 270,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[206][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][270].znv"
+        },
+        {
+          "x": 206,
+          "y": 271,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[206][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][271].znv"
+        },
+        {
+          "x": 206,
+          "y": 272,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[206][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][272].znv"
+        },
+        {
+          "x": 206,
+          "y": 273,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[206][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][273].znv"
+        },
+        {
+          "x": 206,
+          "y": 274,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_alternateloop_navmesh[206][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][274].znv"
+        }
+      ]
+    },
+    "gellhornraceway_basicloop": {
+      "tile_count": 12,
+      "tiles": [
+        {
+          "x": 201,
+          "y": 271,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_basicloop_navmesh[201][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][271].znv"
+        },
+        {
+          "x": 201,
+          "y": 272,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_basicloop_navmesh[201][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][272].znv"
+        },
+        {
+          "x": 201,
+          "y": 273,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_basicloop_navmesh[201][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][273].znv"
+        },
+        {
+          "x": 201,
+          "y": 274,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_basicloop_navmesh[201][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][274].znv"
+        },
+        {
+          "x": 202,
+          "y": 271,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_basicloop_navmesh[202][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][271].znv"
+        },
+        {
+          "x": 202,
+          "y": 272,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_basicloop_navmesh[202][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][272].znv"
+        },
+        {
+          "x": 202,
+          "y": 273,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_basicloop_navmesh[202][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][273].znv"
+        },
+        {
+          "x": 202,
+          "y": 274,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_basicloop_navmesh[202][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][274].znv"
+        },
+        {
+          "x": 203,
+          "y": 271,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_basicloop_navmesh[203][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][271].znv"
+        },
+        {
+          "x": 203,
+          "y": 272,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_basicloop_navmesh[203][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][272].znv"
+        },
+        {
+          "x": 203,
+          "y": 273,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_basicloop_navmesh[203][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][273].znv"
+        },
+        {
+          "x": 203,
+          "y": 274,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_basicloop_navmesh[203][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][274].znv"
+        }
+      ]
+    },
+    "gellhornraceway_fullloop": {
+      "tile_count": 72,
+      "tiles": [
+        {
+          "x": 199,
+          "y": 266,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[199][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][266].znv"
+        },
+        {
+          "x": 199,
+          "y": 267,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[199][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][267].znv"
+        },
+        {
+          "x": 199,
+          "y": 268,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[199][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][268].znv"
+        },
+        {
+          "x": 199,
+          "y": 269,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[199][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][269].znv"
+        },
+        {
+          "x": 199,
+          "y": 270,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[199][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][270].znv"
+        },
+        {
+          "x": 199,
+          "y": 271,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[199][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][271].znv"
+        },
+        {
+          "x": 199,
+          "y": 272,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[199][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][272].znv"
+        },
+        {
+          "x": 199,
+          "y": 273,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[199][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][273].znv"
+        },
+        {
+          "x": 199,
+          "y": 274,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[199][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][274].znv"
+        },
+        {
+          "x": 200,
+          "y": 266,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[200][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][266].znv"
+        },
+        {
+          "x": 200,
+          "y": 267,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[200][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][267].znv"
+        },
+        {
+          "x": 200,
+          "y": 268,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[200][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][268].znv"
+        },
+        {
+          "x": 200,
+          "y": 269,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[200][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][269].znv"
+        },
+        {
+          "x": 200,
+          "y": 270,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[200][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][270].znv"
+        },
+        {
+          "x": 200,
+          "y": 271,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[200][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][271].znv"
+        },
+        {
+          "x": 200,
+          "y": 272,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[200][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][272].znv"
+        },
+        {
+          "x": 200,
+          "y": 273,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[200][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][273].znv"
+        },
+        {
+          "x": 200,
+          "y": 274,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[200][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][274].znv"
+        },
+        {
+          "x": 201,
+          "y": 266,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[201][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][266].znv"
+        },
+        {
+          "x": 201,
+          "y": 267,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[201][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][267].znv"
+        },
+        {
+          "x": 201,
+          "y": 268,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[201][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][268].znv"
+        },
+        {
+          "x": 201,
+          "y": 269,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[201][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][269].znv"
+        },
+        {
+          "x": 201,
+          "y": 270,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[201][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][270].znv"
+        },
+        {
+          "x": 201,
+          "y": 271,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[201][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][271].znv"
+        },
+        {
+          "x": 201,
+          "y": 272,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[201][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][272].znv"
+        },
+        {
+          "x": 201,
+          "y": 273,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[201][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][273].znv"
+        },
+        {
+          "x": 201,
+          "y": 274,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[201][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][274].znv"
+        },
+        {
+          "x": 202,
+          "y": 266,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[202][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][266].znv"
+        },
+        {
+          "x": 202,
+          "y": 267,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[202][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][267].znv"
+        },
+        {
+          "x": 202,
+          "y": 268,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[202][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][268].znv"
+        },
+        {
+          "x": 202,
+          "y": 269,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[202][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][269].znv"
+        },
+        {
+          "x": 202,
+          "y": 270,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[202][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][270].znv"
+        },
+        {
+          "x": 202,
+          "y": 271,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[202][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][271].znv"
+        },
+        {
+          "x": 202,
+          "y": 272,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[202][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][272].znv"
+        },
+        {
+          "x": 202,
+          "y": 273,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[202][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][273].znv"
+        },
+        {
+          "x": 202,
+          "y": 274,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[202][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][274].znv"
+        },
+        {
+          "x": 203,
+          "y": 266,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[203][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][266].znv"
+        },
+        {
+          "x": 203,
+          "y": 267,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[203][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][267].znv"
+        },
+        {
+          "x": 203,
+          "y": 268,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[203][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][268].znv"
+        },
+        {
+          "x": 203,
+          "y": 269,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[203][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][269].znv"
+        },
+        {
+          "x": 203,
+          "y": 270,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[203][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][270].znv"
+        },
+        {
+          "x": 203,
+          "y": 271,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[203][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][271].znv"
+        },
+        {
+          "x": 203,
+          "y": 272,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[203][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][272].znv"
+        },
+        {
+          "x": 203,
+          "y": 273,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[203][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][273].znv"
+        },
+        {
+          "x": 203,
+          "y": 274,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[203][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][274].znv"
+        },
+        {
+          "x": 204,
+          "y": 266,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[204][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][266].znv"
+        },
+        {
+          "x": 204,
+          "y": 267,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[204][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][267].znv"
+        },
+        {
+          "x": 204,
+          "y": 268,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[204][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][268].znv"
+        },
+        {
+          "x": 204,
+          "y": 269,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[204][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][269].znv"
+        },
+        {
+          "x": 204,
+          "y": 270,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[204][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][270].znv"
+        },
+        {
+          "x": 204,
+          "y": 271,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[204][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][271].znv"
+        },
+        {
+          "x": 204,
+          "y": 272,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[204][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][272].znv"
+        },
+        {
+          "x": 204,
+          "y": 273,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[204][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][273].znv"
+        },
+        {
+          "x": 204,
+          "y": 274,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[204][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][274].znv"
+        },
+        {
+          "x": 205,
+          "y": 266,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[205][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][266].znv"
+        },
+        {
+          "x": 205,
+          "y": 267,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[205][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][267].znv"
+        },
+        {
+          "x": 205,
+          "y": 268,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[205][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][268].znv"
+        },
+        {
+          "x": 205,
+          "y": 269,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[205][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][269].znv"
+        },
+        {
+          "x": 205,
+          "y": 270,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[205][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][270].znv"
+        },
+        {
+          "x": 205,
+          "y": 271,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[205][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][271].znv"
+        },
+        {
+          "x": 205,
+          "y": 272,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[205][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][272].znv"
+        },
+        {
+          "x": 205,
+          "y": 273,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[205][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][273].znv"
+        },
+        {
+          "x": 205,
+          "y": 274,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[205][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][274].znv"
+        },
+        {
+          "x": 206,
+          "y": 266,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[206][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][266].znv"
+        },
+        {
+          "x": 206,
+          "y": 267,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[206][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][267].znv"
+        },
+        {
+          "x": 206,
+          "y": 268,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[206][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][268].znv"
+        },
+        {
+          "x": 206,
+          "y": 269,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[206][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][269].znv"
+        },
+        {
+          "x": 206,
+          "y": 270,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[206][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][270].znv"
+        },
+        {
+          "x": 206,
+          "y": 271,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[206][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][271].znv"
+        },
+        {
+          "x": 206,
+          "y": 272,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[206][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][272].znv"
+        },
+        {
+          "x": 206,
+          "y": 273,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[206][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][273].znv"
+        },
+        {
+          "x": 206,
+          "y": 274,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_fullloop_navmesh[206][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][274].znv"
+        }
+      ]
+    },
+    "gellhornraceway_intermediateloop": {
+      "tile_count": 35,
+      "tiles": [
+        {
+          "x": 200,
+          "y": 270,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[200][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][270].znv"
+        },
+        {
+          "x": 200,
+          "y": 271,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[200][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][271].znv"
+        },
+        {
+          "x": 200,
+          "y": 272,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[200][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][272].znv"
+        },
+        {
+          "x": 200,
+          "y": 273,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[200][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][273].znv"
+        },
+        {
+          "x": 200,
+          "y": 274,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[200][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][274].znv"
+        },
+        {
+          "x": 201,
+          "y": 270,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[201][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][270].znv"
+        },
+        {
+          "x": 201,
+          "y": 271,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[201][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][271].znv"
+        },
+        {
+          "x": 201,
+          "y": 272,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[201][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][272].znv"
+        },
+        {
+          "x": 201,
+          "y": 273,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[201][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][273].znv"
+        },
+        {
+          "x": 201,
+          "y": 274,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[201][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][274].znv"
+        },
+        {
+          "x": 202,
+          "y": 270,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[202][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][270].znv"
+        },
+        {
+          "x": 202,
+          "y": 271,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[202][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][271].znv"
+        },
+        {
+          "x": 202,
+          "y": 272,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[202][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][272].znv"
+        },
+        {
+          "x": 202,
+          "y": 273,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[202][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][273].znv"
+        },
+        {
+          "x": 202,
+          "y": 274,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[202][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][274].znv"
+        },
+        {
+          "x": 203,
+          "y": 270,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[203][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][270].znv"
+        },
+        {
+          "x": 203,
+          "y": 271,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[203][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][271].znv"
+        },
+        {
+          "x": 203,
+          "y": 272,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[203][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][272].znv"
+        },
+        {
+          "x": 203,
+          "y": 273,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[203][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][273].znv"
+        },
+        {
+          "x": 203,
+          "y": 274,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[203][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][274].znv"
+        },
+        {
+          "x": 204,
+          "y": 270,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[204][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][270].znv"
+        },
+        {
+          "x": 204,
+          "y": 271,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[204][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][271].znv"
+        },
+        {
+          "x": 204,
+          "y": 272,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[204][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][272].znv"
+        },
+        {
+          "x": 204,
+          "y": 273,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[204][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][273].znv"
+        },
+        {
+          "x": 204,
+          "y": 274,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[204][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][274].znv"
+        },
+        {
+          "x": 205,
+          "y": 270,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[205][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][270].znv"
+        },
+        {
+          "x": 205,
+          "y": 271,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[205][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][271].znv"
+        },
+        {
+          "x": 205,
+          "y": 272,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[205][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][272].znv"
+        },
+        {
+          "x": 205,
+          "y": 273,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[205][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][273].znv"
+        },
+        {
+          "x": 205,
+          "y": 274,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[205][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][274].znv"
+        },
+        {
+          "x": 206,
+          "y": 270,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[206][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][270].znv"
+        },
+        {
+          "x": 206,
+          "y": 271,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[206][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][271].znv"
+        },
+        {
+          "x": 206,
+          "y": 272,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[206][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][272].znv"
+        },
+        {
+          "x": 206,
+          "y": 273,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[206][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][273].znv"
+        },
+        {
+          "x": 206,
+          "y": 274,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_intermediateloop_navmesh[206][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][274].znv"
+        }
+      ]
+    },
+    "gellhornraceway_introduction": {
+      "tile_count": 6,
+      "tiles": [
+        {
+          "x": 201,
+          "y": 271,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_introduction_navmesh[201][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][271].znv"
+        },
+        {
+          "x": 201,
+          "y": 272,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_introduction_navmesh[201][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][272].znv"
+        },
+        {
+          "x": 201,
+          "y": 273,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_introduction_navmesh[201][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][273].znv"
+        },
+        {
+          "x": 202,
+          "y": 271,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_introduction_navmesh[202][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][271].znv"
+        },
+        {
+          "x": 202,
+          "y": 272,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_introduction_navmesh[202][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][272].znv"
+        },
+        {
+          "x": 202,
+          "y": 273,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_introduction_navmesh[202][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][273].znv"
+        }
+      ]
+    },
+    "gellhornraceway_keepitpghubenabled": {
+      "tile_count": 4,
+      "tiles": [
+        {
+          "x": 202,
+          "y": 273,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_keepitpghubenabled_navmesh[202][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][273].znv"
+        },
+        {
+          "x": 202,
+          "y": 274,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_keepitpghubenabled_navmesh[202][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][274].znv"
+        },
+        {
+          "x": 203,
+          "y": 273,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_keepitpghubenabled_navmesh[203][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][273].znv"
+        },
+        {
+          "x": 203,
+          "y": 274,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_keepitpghubenabled_navmesh[203][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][274].znv"
+        }
+      ]
+    },
+    "gellhornraceway_longloop": {
+      "tile_count": 72,
+      "tiles": [
+        {
+          "x": 199,
+          "y": 266,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[199][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][266].znv"
+        },
+        {
+          "x": 199,
+          "y": 267,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[199][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][267].znv"
+        },
+        {
+          "x": 199,
+          "y": 268,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[199][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][268].znv"
+        },
+        {
+          "x": 199,
+          "y": 269,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[199][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][269].znv"
+        },
+        {
+          "x": 199,
+          "y": 270,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[199][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][270].znv"
+        },
+        {
+          "x": 199,
+          "y": 271,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[199][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][271].znv"
+        },
+        {
+          "x": 199,
+          "y": 272,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[199][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][272].znv"
+        },
+        {
+          "x": 199,
+          "y": 273,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[199][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][273].znv"
+        },
+        {
+          "x": 199,
+          "y": 274,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[199][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][274].znv"
+        },
+        {
+          "x": 200,
+          "y": 266,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[200][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][266].znv"
+        },
+        {
+          "x": 200,
+          "y": 267,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[200][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][267].znv"
+        },
+        {
+          "x": 200,
+          "y": 268,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[200][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][268].znv"
+        },
+        {
+          "x": 200,
+          "y": 269,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[200][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][269].znv"
+        },
+        {
+          "x": 200,
+          "y": 270,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[200][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][270].znv"
+        },
+        {
+          "x": 200,
+          "y": 271,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[200][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][271].znv"
+        },
+        {
+          "x": 200,
+          "y": 272,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[200][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][272].znv"
+        },
+        {
+          "x": 200,
+          "y": 273,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[200][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][273].znv"
+        },
+        {
+          "x": 200,
+          "y": 274,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[200][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][274].znv"
+        },
+        {
+          "x": 201,
+          "y": 266,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[201][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][266].znv"
+        },
+        {
+          "x": 201,
+          "y": 267,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[201][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][267].znv"
+        },
+        {
+          "x": 201,
+          "y": 268,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[201][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][268].znv"
+        },
+        {
+          "x": 201,
+          "y": 269,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[201][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][269].znv"
+        },
+        {
+          "x": 201,
+          "y": 270,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[201][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][270].znv"
+        },
+        {
+          "x": 201,
+          "y": 271,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[201][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][271].znv"
+        },
+        {
+          "x": 201,
+          "y": 272,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[201][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][272].znv"
+        },
+        {
+          "x": 201,
+          "y": 273,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[201][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][273].znv"
+        },
+        {
+          "x": 201,
+          "y": 274,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[201][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][274].znv"
+        },
+        {
+          "x": 202,
+          "y": 266,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[202][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][266].znv"
+        },
+        {
+          "x": 202,
+          "y": 267,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[202][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][267].znv"
+        },
+        {
+          "x": 202,
+          "y": 268,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[202][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][268].znv"
+        },
+        {
+          "x": 202,
+          "y": 269,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[202][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][269].znv"
+        },
+        {
+          "x": 202,
+          "y": 270,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[202][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][270].znv"
+        },
+        {
+          "x": 202,
+          "y": 271,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[202][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][271].znv"
+        },
+        {
+          "x": 202,
+          "y": 272,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[202][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][272].znv"
+        },
+        {
+          "x": 202,
+          "y": 273,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[202][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][273].znv"
+        },
+        {
+          "x": 202,
+          "y": 274,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[202][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][274].znv"
+        },
+        {
+          "x": 203,
+          "y": 266,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[203][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][266].znv"
+        },
+        {
+          "x": 203,
+          "y": 267,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[203][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][267].znv"
+        },
+        {
+          "x": 203,
+          "y": 268,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[203][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][268].znv"
+        },
+        {
+          "x": 203,
+          "y": 269,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[203][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][269].znv"
+        },
+        {
+          "x": 203,
+          "y": 270,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[203][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][270].znv"
+        },
+        {
+          "x": 203,
+          "y": 271,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[203][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][271].znv"
+        },
+        {
+          "x": 203,
+          "y": 272,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[203][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][272].znv"
+        },
+        {
+          "x": 203,
+          "y": 273,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[203][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][273].znv"
+        },
+        {
+          "x": 203,
+          "y": 274,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[203][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][274].znv"
+        },
+        {
+          "x": 204,
+          "y": 266,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[204][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][266].znv"
+        },
+        {
+          "x": 204,
+          "y": 267,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[204][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][267].znv"
+        },
+        {
+          "x": 204,
+          "y": 268,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[204][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][268].znv"
+        },
+        {
+          "x": 204,
+          "y": 269,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[204][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][269].znv"
+        },
+        {
+          "x": 204,
+          "y": 270,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[204][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][270].znv"
+        },
+        {
+          "x": 204,
+          "y": 271,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[204][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][271].znv"
+        },
+        {
+          "x": 204,
+          "y": 272,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[204][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][272].znv"
+        },
+        {
+          "x": 204,
+          "y": 273,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[204][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][273].znv"
+        },
+        {
+          "x": 204,
+          "y": 274,
+          "world_box_x_m": [
+            -6656,
+            -6528
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[204][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[204][274].znv"
+        },
+        {
+          "x": 205,
+          "y": 266,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[205][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][266].znv"
+        },
+        {
+          "x": 205,
+          "y": 267,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[205][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][267].znv"
+        },
+        {
+          "x": 205,
+          "y": 268,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[205][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][268].znv"
+        },
+        {
+          "x": 205,
+          "y": 269,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[205][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][269].znv"
+        },
+        {
+          "x": 205,
+          "y": 270,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[205][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][270].znv"
+        },
+        {
+          "x": 205,
+          "y": 271,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[205][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][271].znv"
+        },
+        {
+          "x": 205,
+          "y": 272,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[205][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][272].znv"
+        },
+        {
+          "x": 205,
+          "y": 273,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[205][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][273].znv"
+        },
+        {
+          "x": 205,
+          "y": 274,
+          "world_box_x_m": [
+            -6528,
+            -6400
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[205][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[205][274].znv"
+        },
+        {
+          "x": 206,
+          "y": 266,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1280,
+            1408
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[206][266].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][266].znv"
+        },
+        {
+          "x": 206,
+          "y": 267,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1408,
+            1536
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[206][267].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][267].znv"
+        },
+        {
+          "x": 206,
+          "y": 268,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1536,
+            1664
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[206][268].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][268].znv"
+        },
+        {
+          "x": 206,
+          "y": 269,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[206][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][269].znv"
+        },
+        {
+          "x": 206,
+          "y": 270,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[206][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][270].znv"
+        },
+        {
+          "x": 206,
+          "y": 271,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[206][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][271].znv"
+        },
+        {
+          "x": 206,
+          "y": 272,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[206][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][272].znv"
+        },
+        {
+          "x": 206,
+          "y": 273,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[206][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][273].znv"
+        },
+        {
+          "x": 206,
+          "y": 274,
+          "world_box_x_m": [
+            -6400,
+            -6272
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_longloop_navmesh[206][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[206][274].znv"
+        }
+      ]
+    },
+    "gellhornraceway_rallycrossanticlockwise": {
+      "tile_count": 20,
+      "tiles": [
+        {
+          "x": 199,
+          "y": 269,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[199][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][269].znv"
+        },
+        {
+          "x": 199,
+          "y": 270,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[199][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][270].znv"
+        },
+        {
+          "x": 199,
+          "y": 271,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[199][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][271].znv"
+        },
+        {
+          "x": 199,
+          "y": 272,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[199][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][272].znv"
+        },
+        {
+          "x": 199,
+          "y": 273,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[199][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][273].znv"
+        },
+        {
+          "x": 200,
+          "y": 269,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[200][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][269].znv"
+        },
+        {
+          "x": 200,
+          "y": 270,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[200][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][270].znv"
+        },
+        {
+          "x": 200,
+          "y": 271,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[200][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][271].znv"
+        },
+        {
+          "x": 200,
+          "y": 272,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[200][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][272].znv"
+        },
+        {
+          "x": 200,
+          "y": 273,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[200][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][273].znv"
+        },
+        {
+          "x": 201,
+          "y": 269,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[201][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][269].znv"
+        },
+        {
+          "x": 201,
+          "y": 270,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[201][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][270].znv"
+        },
+        {
+          "x": 201,
+          "y": 271,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[201][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][271].znv"
+        },
+        {
+          "x": 201,
+          "y": 272,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[201][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][272].znv"
+        },
+        {
+          "x": 201,
+          "y": 273,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[201][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][273].znv"
+        },
+        {
+          "x": 202,
+          "y": 269,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[202][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][269].znv"
+        },
+        {
+          "x": 202,
+          "y": 270,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[202][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][270].znv"
+        },
+        {
+          "x": 202,
+          "y": 271,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[202][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][271].znv"
+        },
+        {
+          "x": 202,
+          "y": 272,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[202][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][272].znv"
+        },
+        {
+          "x": 202,
+          "y": 273,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossanticlockwise_navmesh[202][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][273].znv"
+        }
+      ]
+    },
+    "gellhornraceway_rallycrossclockwise": {
+      "tile_count": 20,
+      "tiles": [
+        {
+          "x": 199,
+          "y": 269,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[199][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][269].znv"
+        },
+        {
+          "x": 199,
+          "y": 270,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[199][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][270].znv"
+        },
+        {
+          "x": 199,
+          "y": 271,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[199][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][271].znv"
+        },
+        {
+          "x": 199,
+          "y": 272,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[199][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][272].znv"
+        },
+        {
+          "x": 199,
+          "y": 273,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[199][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][273].znv"
+        },
+        {
+          "x": 200,
+          "y": 269,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[200][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][269].znv"
+        },
+        {
+          "x": 200,
+          "y": 270,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[200][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][270].znv"
+        },
+        {
+          "x": 200,
+          "y": 271,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[200][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][271].znv"
+        },
+        {
+          "x": 200,
+          "y": 272,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[200][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][272].znv"
+        },
+        {
+          "x": 200,
+          "y": 273,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[200][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][273].znv"
+        },
+        {
+          "x": 201,
+          "y": 269,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[201][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][269].znv"
+        },
+        {
+          "x": 201,
+          "y": 270,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[201][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][270].znv"
+        },
+        {
+          "x": 201,
+          "y": 271,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[201][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][271].znv"
+        },
+        {
+          "x": 201,
+          "y": 272,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[201][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][272].znv"
+        },
+        {
+          "x": 201,
+          "y": 273,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[201][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][273].znv"
+        },
+        {
+          "x": 202,
+          "y": 269,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1664,
+            1792
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[202][269].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][269].znv"
+        },
+        {
+          "x": 202,
+          "y": 270,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[202][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][270].znv"
+        },
+        {
+          "x": 202,
+          "y": 271,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[202][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][271].znv"
+        },
+        {
+          "x": 202,
+          "y": 272,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[202][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][272].znv"
+        },
+        {
+          "x": 202,
+          "y": 273,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_rallycrossclockwise_navmesh[202][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][273].znv"
+        }
+      ]
+    },
+    "gellhornraceway_shortloop": {
+      "tile_count": 25,
+      "tiles": [
+        {
+          "x": 199,
+          "y": 270,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[199][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][270].znv"
+        },
+        {
+          "x": 199,
+          "y": 271,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[199][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][271].znv"
+        },
+        {
+          "x": 199,
+          "y": 272,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[199][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][272].znv"
+        },
+        {
+          "x": 199,
+          "y": 273,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[199][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][273].znv"
+        },
+        {
+          "x": 199,
+          "y": 274,
+          "world_box_x_m": [
+            -7296,
+            -7168
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[199][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[199][274].znv"
+        },
+        {
+          "x": 200,
+          "y": 270,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[200][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][270].znv"
+        },
+        {
+          "x": 200,
+          "y": 271,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[200][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][271].znv"
+        },
+        {
+          "x": 200,
+          "y": 272,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[200][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][272].znv"
+        },
+        {
+          "x": 200,
+          "y": 273,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[200][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][273].znv"
+        },
+        {
+          "x": 200,
+          "y": 274,
+          "world_box_x_m": [
+            -7168,
+            -7040
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[200][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes2.rpf/navmesh[200][274].znv"
+        },
+        {
+          "x": 201,
+          "y": 270,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[201][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][270].znv"
+        },
+        {
+          "x": 201,
+          "y": 271,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[201][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][271].znv"
+        },
+        {
+          "x": 201,
+          "y": 272,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[201][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][272].znv"
+        },
+        {
+          "x": 201,
+          "y": 273,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[201][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][273].znv"
+        },
+        {
+          "x": 201,
+          "y": 274,
+          "world_box_x_m": [
+            -7040,
+            -6912
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[201][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[201][274].znv"
+        },
+        {
+          "x": 202,
+          "y": 270,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[202][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][270].znv"
+        },
+        {
+          "x": 202,
+          "y": 271,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[202][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][271].znv"
+        },
+        {
+          "x": 202,
+          "y": 272,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[202][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][272].znv"
+        },
+        {
+          "x": 202,
+          "y": 273,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[202][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][273].znv"
+        },
+        {
+          "x": 202,
+          "y": 274,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[202][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][274].znv"
+        },
+        {
+          "x": 203,
+          "y": 270,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1792,
+            1920
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[203][270].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][270].znv"
+        },
+        {
+          "x": 203,
+          "y": 271,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            1920,
+            2048
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[203][271].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][271].znv"
+        },
+        {
+          "x": 203,
+          "y": 272,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[203][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][272].znv"
+        },
+        {
+          "x": 203,
+          "y": 273,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[203][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][273].znv"
+        },
+        {
+          "x": 203,
+          "y": 274,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2304,
+            2432
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_shortloop_navmesh[203][274].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][274].znv"
+        }
+      ]
+    },
+    "gellhornraceway_superbikeshubenabled": {
+      "tile_count": 2,
+      "tiles": [
+        {
+          "x": 202,
+          "y": 273,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_superbikeshubenabled_navmesh[202][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][273].znv"
+        },
+        {
+          "x": 203,
+          "y": 273,
+          "world_box_x_m": [
+            -6784,
+            -6656
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_superbikeshubenabled_navmesh[203][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[203][273].znv"
+        }
+      ]
+    },
+    "gellhornraceway_supercarshubenabled": {
+      "tile_count": 2,
+      "tiles": [
+        {
+          "x": 202,
+          "y": 272,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2048,
+            2176
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_supercarshubenabled_navmesh[202][272].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][272].znv"
+        },
+        {
+          "x": 202,
+          "y": 273,
+          "world_box_x_m": [
+            -6912,
+            -6784
+          ],
+          "world_box_y_m": [
+            2176,
+            2304
+          ],
+          "game_override_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes_swaps.rpf/gellhornraceway_supercarshubenabled_navmesh[202][273].znv",
+          "game_base_entry": "navmeshes.rpf/levels/americas/navmeshes/navmeshes3.rpf/navmesh[202][273].znv"
+        }
+      ]
+    }
+  }
+}
